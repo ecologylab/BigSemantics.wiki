@@ -1,0 +1,32 @@
+People use meta-metadata for different purposes. Librarians and information curators may author their own ''meta-metadata wrappers''. Application developers may write their own programs in addition to authoring wrappers.
+
+This tutorial is organized in 2 parts: wrapper authoring and compiling, and application development. The first part explains what you need to prepare for authoring new wrappers, the meta-metadata language, and how you integrate new wrappers with the system by compiling. The second part includes code examples for application developers to show how to use meta-metadata in your own programs.
+
+== Wrapper Authoring and Compiling ==
+Prior to authoring your own wrappers, you need to [[Metametadata#wiki-Development_Environment |set up a development environment]] using Java and Eclipse. You will author your own wrappers in Eclipse, in the form of XML files, and compile them into code in a target language (e.g. Java or C#) for use.
+
+The core of the meta-metadata language is a cross-language type system that represents semantics in different systems and programming languages, with the support of [[s.im.pl-main-page | S.IM.PL]]. With meta-metadata language, application developers, information curators, librarians, and power users author ''meta-metadata wrappers'' to specify data structure, extraction rules, semantic actions, presentation rules, and other aspects of semantics.
+
+Follow the following pages through examples to learn how to write your own wrappers in meta-metadata language:
+
+* [[Meta-Metadata-Tutorial-on-Data-Definition| data definition]]
+* [[Meta-Metadata-Tutorial-on-Information-Extraction| information extraction]]
+* [[Meta-Metadata-Tutorial-on-Semantic-Actions| semantic actions]]
+* [[Meta-Metadata-Tutorial-on-Advanced-Topics| advanced topics (nested type definition, generics, etc.)]]
+
+After authoring your own wrappers, you need to compile them into a target programming language, such as Java or C#, so that the meta-metadata and/or your application can use them. Remember that you need to setup the environment using Java and Eclipse to use the compiler.
+
+MetaMetadata compiler compiles meta-metadata repository into metadata class declarations in a target programming language, with the same type hierarchy. The compilers themselves are written in Java, in the Java project ''simplTranslators'', in the package ''ecologylab.semantics.compiler''.
+
+Currently, the entry class for the meta-metadata-to-Java compiler is
+''MetaMetadataJavaTranslator''. For C#, the entry class is ''MetaMetadataDotNetTranslator''.
+
+For your convenience, two launch files have been added to the project:
+* Run ''CompileMmdToJava.launch'' to compile to Java.
+* Run ''CompileMmdToCSharp.launch'' to compile to C#.
+You can launch these shortcuts from Eclipse by right clicking it and select Run, as shown below:
+<img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/runCompiler.png />=
+
+The compiler generates metadata class declarations in default locations:
+* For Java, it is the '''ecologylabGeneratedSemantics''' project.
+* For C#/.NET, it assumes that your workspace is in the same level with your Eclipse workspace, and with the name '''ecologylabSemantics.NET''' for the solution folder. (See environment setup for the recommended layout)
