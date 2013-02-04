@@ -1,5 +1,7 @@
 ==Introduction==
 
+BigSemantics provides a systematic support for defining, extracting, manipulating, exchanging, and presenting structured, semantic data on the web in desktop, mobile, and cloud applications. It also enables librarians, curators, and power users without programming experiences to add new information sources to collection representation applications. Our methodology is different from, yet inter-operable with, more mainstream semantic web approaches in that BigSemantics is designed first to facilitate semantic data structure specification, extraction, and presentation, rather than for predicate logic like RDF. BigSemantics enables mash-ups of heterogeneous information sources.
+
 ==Scenarios==
 
 ==Principles==
