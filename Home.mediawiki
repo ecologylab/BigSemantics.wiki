@@ -58,24 +58,16 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 ===Prerequisites===
 
 ;XML
-
-A basic understanding of XML is needed because meta-metadata is an XML based language. If needed please see an [http://www.w3schools.com/xml/default.asp XML tutorial].
-<br>
+: A basic understanding of XML is needed because meta-metadata is an XML based language. If needed please see an [http://www.w3schools.com/xml/default.asp XML tutorial].
 
 ;XPath
-
-The ability to form XPath expressions is necessary. These expressions are heavily used to retrieve data from HTML pages. [http://www.w3schools.com/xpath/default.asp XPath tutorial].
-<br>
+: The ability to form XPath expressions is necessary. These expressions are heavily used to retrieve data from HTML pages. [http://www.w3schools.com/xpath/default.asp XPath tutorial].
 
 ;Regular Expression
-
-Regular expression are used often in meta-metadata for specifying either URLs or parts of text. [http://gnosis.cx/publish/programming/regular_expressions.html Regex tutorial].
-<br>
+: Regular expression are used often in meta-metadata for specifying either URLs or parts of text. [http://gnosis.cx/publish/programming/regular_expressions.html Regex tutorial].
 
 ;S.IM.PL
-
-For a deeper understanding of how Meta-Metadata works, it might be helpful to understand some of the core concepts behind [http://link-goes-here S.IM.PL serialization]. 
-<br>
+: For a deeper understanding of how Meta-Metadata works, it might be helpful to understand some of the core concepts behind [http://link-goes-here S.IM.PL serialization]. 
 
 ;Recommended Tools
 
@@ -83,12 +75,11 @@ For a deeper understanding of how Meta-Metadata works, it might be helpful to un
 * Download and use the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] Firefox plugin.
 * [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] plugin
 
+:These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions.
 
-These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions. 
+:Specifically, I use the Firebug inspect tool to help identify the parts of the HTML code which contain the information I want. Then I use XPather to help write a correct and concise XPath expression. 
 
-Specifically, I use the Firebug inspect tool to help identify the parts of the HTML code which contain the information I want. Then I use XPather to help write a correct and concise XPath expression. 
-
-Before there is an XPather upgrade for the latest Firefox, an alternative is the [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug] plugin.
+:Before there is an XPather upgrade for the latest Firefox, an alternative is the [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug] plugin.
 
 ===Tutorials===
 
