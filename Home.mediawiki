@@ -70,8 +70,6 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 : For a deeper understanding of how Meta-Metadata works, it might be helpful to understand some of the core concepts behind [http://link-goes-here S.IM.PL serialization]. 
 
 ;Recommended Tools
-
-
 * Use [http://www.mozilla.org/en-US/firefox/new/ Firefox]
 * Download and use the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] Firefox plugin.
 * [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] plugin
