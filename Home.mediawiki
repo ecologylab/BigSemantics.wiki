@@ -70,6 +70,7 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 : For a deeper understanding of how Meta-Metadata works, it might be helpful to understand some of the core concepts behind [http://link-goes-here S.IM.PL serialization]. 
 
 ;Recommended Tools
+
 * Use [http://www.mozilla.org/en-US/firefox/new/ Firefox]
 * Download and use the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] Firefox plugin.
 * [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] plugin
@@ -80,11 +81,23 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 
 : Before there is an XPather upgrade for the latest Firefox, an alternative is the [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug] plugin.
 
-
 ===Tutorials===
+
+* [http://link-here Check out code and set up development environment]
+* [http://link-here Write wrappers to define data structure and extract semantic data]
+* [http://link-here Exchange semantic data across system boundaries]
+* [http://link-here Use BigSemantics service]
 
 ===Code Samples===
 
+* [http://link-here Weather data collector]
+* [http://link-here Search multiple engines]
+* [http://link-here Link semantic data from different web sites]
+
 ===Specifications===
 
+* [http://link-here Meta-Metadata language specification]
+
 ==Support==
+
+TBD
