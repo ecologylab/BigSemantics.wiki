@@ -72,7 +72,7 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 ;Recommended Tools
 : These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions:
 
-
+<br>
 * Use [http://www.mozilla.org/en-US/firefox/new/ Firefox]
 * Download and use the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] Firefox plugin.
 * [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] plugin
