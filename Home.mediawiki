@@ -2,15 +2,93 @@
 
 BigSemantics provides a systematic support for defining, extracting, manipulating, exchanging, and presenting structured, semantic data on the web in desktop, mobile, and cloud applications. It also enables librarians, curators, and power users without programming experiences to add new information sources to collection representation applications. Our methodology is different from, yet inter-operable with, more mainstream semantic web approaches in that BigSemantics is designed first to facilitate semantic data structure specification, extraction, and presentation, rather than for predicate logic like RDF. BigSemantics enables mash-ups of heterogeneous information sources.
 
+Meta-metadata enables authoring application independent, reusable template wrapper descriptions that enable the extraction and processing of metadata from any information source that publishes XML or HTML in a consistent form. The architecture, implemented as an open source compiler and library, is designed to facilitate utilizing these meta-metadata descriptions in diverse collection representation applications, including information visualization and personal information management tools, web crawlers, automatic metadata extraction systems, search engines, and digital library repositories.
+
 ==Scenarios==
+
+Here is an incomplete list of scenarios where you will find BigSemantics useful:
+
+* Use structured, semantic data from templated pages published by web sites and services;
+
+* Operate on many, heterogeneous semantic types (and potentially new ones), interdependent on each other;
+
+* Work with many (and potentially new) web sites and services;
+
+* Exchange heterogeneous semantic data across system boundaries, such as from cloud to mobile devices;
+
+* Present heterogeneous semantic data to users;
+
+* ...
 
 ==Principles==
 
+'''Meta? Meta? Data?'''
+
+Metadata is defined as data about data...
+so meta-metadata is data about metadata. 
+
+Suppose you had a library of music as a data set. The songs themselves would be considered data. Things such as genre and artist would be considered metadata because they are information about the data. Information that describes the metadata fields, what their datatypes are, and how to extract values of these fields from, say, an Amazon page or an MTV page, these descriptions about metadata we define as meta-metadata. Note that artist, itself, could be a multi-field object, including first name, last name, home town, biography, influences, and MySpace page. 
+
+In this sense we use the meta-metadata language to define data structures and specify retrieval methods for collecting information off the web.
+
+'''Meta-Metadata addresses 4 stages: data structure definition, information extraction, semantic actions, and presentation.'''
+
+;Metadata Definition
+: Meta-Metadata authoring begins with specifying the data structures that internally represent a particular type of metadata object. This structure consists of a set of meta-metadata fields which will hold the processed information. The structures are strongly typed, and may be nested, as per the needs of use. Structure re-use, as in object-oriented programming, is also possible, so that the artist description above could be used both for musicians and, say, also for actors.
+
+;Information Extraction
+: Information extraction describes how to populate instances of metadata from information sources. Thus, we can specify patterns, using XPath and regular expressions, for saying just how to extract the musician info from an MTV artist page.
+
+;Semantic Actions
+: Semantic actions are the tasks to perform with the now processed information. Using these actions you can perform "bridge functions," which connect to the collection representation applications, such as to gather and crawl links, and present information to the user. You can also specify control structures, as in a typical programming language.
+
+;Presentation
+: Presentation rules enable specifying CSS styles for particular fields, the order they are displayed in, whether some fields are hidden, and whether some serve as navigation links.
+
+This image describes the lifecycle of meta-metadata and metadata:
+
+<img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/meta-metadataPipeline5-1.png />
+
 ===Research===
+
+For publications related to BigSemantics (previously known as meta-metadata), see [http://ecologylab.net/research/simplGuide/metaMetadata/index.html our research page].
 
 ==Getting Started==
 
 ===Prerequisites===
+
+;XML
+
+A basic understanding of XML is needed because meta-metadata is an XML based language. If needed please see an [http://www.w3schools.com/xml/default.asp XML tutorial].
+<br>
+
+;XPath
+
+The ability to form XPath expressions is necessary. These expressions are heavily used to retrieve data from HTML pages. [http://www.w3schools.com/xpath/default.asp XPath tutorial].
+<br>
+
+;Regular Expression
+
+Regular expression are used often in meta-metadata for specifying either URLs or parts of text. [http://gnosis.cx/publish/programming/regular_expressions.html Regex tutorial].
+<br>
+
+;S.IM.PL
+
+For a deeper understanding of how Meta-Metadata works, it might be helpful to understand some of the core concepts behind [http://link-goes-here S.IM.PL serialization]. 
+<br>
+
+;Recommended Tools
+
+* Use [http://www.mozilla.org/en-US/firefox/new/ Firefox]
+* Download and use the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] Firefox plugin.
+* [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] plugin
+
+
+These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions. 
+
+Specifically, I use the Firebug inspect tool to help identify the parts of the HTML code which contain the information I want. Then I use XPather to help write a correct and concise XPath expression. 
+
+Before there is an XPather upgrade for the latest Firefox, an alternative is the [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug] plugin.
 
 ===Tutorials===
 
