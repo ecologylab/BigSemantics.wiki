@@ -67,7 +67,7 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 : Regular expression are used often in meta-metadata for specifying either URLs or parts of text. [http://gnosis.cx/publish/programming/regular_expressions.html Regex tutorial].
 
 ;S.IM.PL
-: For a deeper understanding of how Meta-Metadata works, it might be helpful to understand some of the core concepts behind [http://link-goes-here S.IM.PL serialization]. 
+: For a deeper understanding of how Meta-Metadata works, it might be helpful to understand some of the core concepts behind [[S.IM.PL serialization]].
 
 ;Recommended Tools
 
@@ -83,20 +83,20 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 
 ===Tutorials===
 
-* [http://link-here Check out code and set up development environment]
-* [http://link-here Write wrappers to define data structure and extract semantic data]
-* [http://link-here Exchange semantic data across system boundaries]
-* [http://link-here Use BigSemantics service]
+* [[Check out code and set up development environment]]
+* [[Write wrappers to define data structure and extract semantic data]]
+* [[Exchange semantic data across system boundaries]]
+* [[Use BigSemantics service]]
 
 ===Code Samples===
 
-* [http://link-here Weather data collector]
-* [http://link-here Search multiple engines]
-* [http://link-here Link semantic data from different web sites]
+* [[Weather data collector]]
+* [[Search multiple engines]]
+* [[Link semantic data from different web sites]]
 
 ===Specifications===
 
-* [http://link-here Meta-Metadata language specification]
+* [[Meta-Metadata language specification]]
 
 ==Support==
 
