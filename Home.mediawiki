@@ -71,15 +71,17 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 
 ;Recommended Tools
 
+
 * Use [http://www.mozilla.org/en-US/firefox/new/ Firefox]
 * Download and use the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] Firefox plugin.
 * [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] plugin
 
-:These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions.
+: These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions.
 
-:Specifically, I use the Firebug inspect tool to help identify the parts of the HTML code which contain the information I want. Then I use XPather to help write a correct and concise XPath expression. 
+: Specifically, I use the Firebug inspect tool to help identify the parts of the HTML code which contain the information I want. Then I use XPather to help write a correct and concise XPath expression. 
 
-:Before there is an XPather upgrade for the latest Firefox, an alternative is the [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug] plugin.
+: Before there is an XPather upgrade for the latest Firefox, an alternative is the [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug] plugin.
+
 
 ===Tutorials===
 
