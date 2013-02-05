@@ -91,9 +91,9 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 
 ===Code Samples===
 
-* [[Weather data collector]]
-* [[Search multiple engines]]
-* [[Link semantic data from different web sites]]
+* [[Code-samples#Weather-Data-Collector|Weather data collector]]
+* [[Code-samples#Search-Multiple-Engines|Search multiple engines]]
+* [[Code-samples#Linking-Semantics|Link semantic data from different web sites]]
 
 ===Specifications===
 
