@@ -2,7 +2,7 @@
 
 BigSemantics provides a systematic support for defining, extracting, manipulating, exchanging, and presenting structured, semantic data on the web in desktop, mobile, and cloud applications. It also enables librarians, curators, and power users without programming experiences to add new information sources to collection representation applications. Our methodology is different from, yet inter-operable with, more mainstream semantic web approaches in that BigSemantics is designed first to facilitate semantic data structure specification, extraction, and presentation, rather than for predicate logic like RDF. BigSemantics enables mash-ups of heterogeneous information sources.
 
-Meta-metadata enables authoring application independent, reusable template wrapper descriptions that enable the extraction and processing of metadata from any information source that publishes XML or HTML in a consistent form. The architecture, implemented as an open source compiler and library, is designed to facilitate utilizing these meta-metadata descriptions in diverse collection representation applications, including information visualization and personal information management tools, web crawlers, automatic metadata extraction systems, search engines, and digital library repositories.
+BigSemantics enables authoring application independent, reusable ''wrappers'' that enable the extraction and processing of ''metadata'' from any information source that publishes HTML or XML in a consistent form. The architecture, implemented as open source software, is designed to facilitate utilizing these semantic data in diverse collection representation applications, including information visualization and personal information management tools, web crawlers, automatic metadata extraction systems, search engines, and digital library repositories.
 
 ==Scenarios==
 
@@ -24,10 +24,12 @@ Here is an incomplete list of scenarios where you will find BigSemantics useful:
 
 '''Meta? Meta? Data?'''
 
-Metadata is defined as data about data...
+Metadata is defined as data about data. Suppose you had a library of music as a data set. The songs themselves would be considered data. Things such as genre and artist would be considered metadata because they are information about the data. 
+
+
 so meta-metadata is data about metadata. 
 
-Suppose you had a library of music as a data set. The songs themselves would be considered data. Things such as genre and artist would be considered metadata because they are information about the data. Information that describes the metadata fields, what their datatypes are, and how to extract values of these fields from, say, an Amazon page or an MTV page, these descriptions about metadata we define as meta-metadata. Note that artist, itself, could be a multi-field object, including first name, last name, home town, biography, influences, and MySpace page. 
+Information that describes the metadata fields, what their datatypes are, and how to extract values of these fields from, say, an Amazon page or an MTV page, these descriptions about metadata we define as meta-metadata. Note that artist, itself, could be a multi-field object, including first name, last name, home town, biography, influences, and MySpace page. 
 
 In this sense we use the meta-metadata language to define data structures and specify retrieval methods for collecting information off the web.
 
