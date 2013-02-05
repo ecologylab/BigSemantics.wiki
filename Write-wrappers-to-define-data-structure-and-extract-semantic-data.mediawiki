@@ -14,7 +14,7 @@ Follow the following pages through examples to learn how to write your own wrapp
 * [[Tutorial on semantic actions| semantic actions]]
 * [[Tutorial on compiling wrappers | compiling wrappers]]
 * [[Tutorial on running MmTest | running MmTest]]
-* [[Tutorial on frequent questions on wrapper authoring | frequent questions on wrapper authoring]]
+* [[Tutorial on common problems with wrapper authoring | common problems with wrapper authoring]]
 * [[Tutorial on advanced wrapper features | advanced wrapper features]]
 
 After authoring your own wrappers, you need to compile them into a target programming language, such as Java or C#, so that the meta-metadata and/or your application can use them. Remember that you need to setup the environment using Java and Eclipse to use the compiler.
