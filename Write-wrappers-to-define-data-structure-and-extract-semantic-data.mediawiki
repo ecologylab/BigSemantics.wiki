@@ -9,7 +9,7 @@ The core of the meta-metadata language is a cross-language type system that repr
 
 Follow the following pages through examples to learn how to write your own wrappers in meta-metadata language:
 
-* [[Meta-Metadata-Tutorial-on-Data-Definition| data definition]]
+* [[Tutorial: wrapper: data definition | data definition]]
 * [[Meta-Metadata-Tutorial-on-Information-Extraction| information extraction]]
 * [[Meta-Metadata-Tutorial-on-Semantic-Actions| semantic actions]]
 * [[Meta-Metadata-Tutorial-on-Advanced-Topics| advanced topics (nested type definition, generics, etc.)]]
