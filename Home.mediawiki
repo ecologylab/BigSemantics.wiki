@@ -80,6 +80,7 @@ Before there is an XPather upgrade for the latest Firefox, an alternative is the
 
 * [[Check out code and set up development environment]]
 * [[Write wrappers to define data structure and extract semantic data]]
+* [[Use extracted metadata in program]]
 * [[Exchange semantic data across system boundaries]]
 * [[Use BigSemantics service]]
 
