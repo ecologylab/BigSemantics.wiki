@@ -12,7 +12,7 @@ The following sections elaborate the above steps in detail.
 
 ==Getting the Code and Set Up Development Environment==
 
-===Checking Out the Wrapper Repository===
+===Wrapper Repository===
 
 Since the Interface Ecology Lab hosts its projects on GitHub, you'll first need to fork the ''BigSemanticsWrapperRepository'' from the [https://github.com/ecologylab/BigSemanticsWrapperRepository repository page].
 This creates your own personal fork of the ''BigSemanticsWrapperRepository'' project.
@@ -31,7 +31,7 @@ For managing your GitHub repositories, we recommending using the [http://windows
 
 <img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/crossPlatformSemanticsLayout.png />
 
-===Checking Out the Core Module===
+===Core Module===
 
 BigSemantics requires ''Java SE 1.6 development environment (JDK 1.6)'' or greater. Download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page].
 
@@ -39,7 +39,7 @@ After installing JDK, you'll need to fork the ''BigSemanticsJava'' from the [htt
 
 Then, in GitHub application, clone ''BigSemanticsJava'' to your local machine for development.
 
-===Setting Up Java Development Environment (Java SE/EE, Android)===
+===Java (Java SE/EE, Android)===
 
 '''''Currently, we recommend that all developers working with BigSemantics set up a Java development environment. This may be unnecessary in the near future as we improve the toolset for BigSemantics.'''''
 
@@ -83,7 +83,7 @@ Keep the VM arguments (arguments to the Java Virtual Machine) as:
 
 This ensures that the program has sufficient memory to run.
 
-===Setting Up C# Development Environment (.NET, WinRT, Windows App Store)===
+===C# (.NET, WinRT, Windows App Store)===
 
 '''This section is obsolete now.'''
 
@@ -111,7 +111,7 @@ If you still have problems, uninstall all <ins>Visual Studio related</ins> hotfi
 <br>
 <img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/postBuildEvent.png /> <br>
 
-==JavaScript==
+===JavaScript===
 
 TBD
 
