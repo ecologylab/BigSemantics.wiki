@@ -10,7 +10,7 @@ To set up your environment:
 
 The following sections elaborate the above steps in detail.
 
-==Getting the Code and Set Up Development Environment==
+==Getting the Code and Setting Up Development Environment==
 
 ===Wrapper Repository===
 
