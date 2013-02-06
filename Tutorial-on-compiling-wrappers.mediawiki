@@ -1,4 +1,3 @@
-
 After authoring your own wrappers, you need to compile them into a target programming language, such as Java or C#, so that the meta-metadata and/or your application can use them. Remember that you need to setup the environment using Java and Eclipse to use the compiler.
 
 MetaMetadata compiler compiles meta-metadata repository into metadata class declarations in a target programming language, with the same type hierarchy. The compilers themselves are written in Java, in the Java project ''simplTranslators'', in the package ''ecologylab.semantics.compiler''.
