@@ -1,28 +1,50 @@
 ==Overview==
 
-This page explains how to set up a cross-platform development environment for meta-metadata. Currently, meta-metadata supports development in Java and .NET (C#), among several other targeting languages. For any questions or feedback, feel free to contact the community.
+This page explains how to set up a development environment for BigSemantics. BigSemantics supports using and exchanging semantic data across multiple platforms and programming languages, therefore it is organized in multiple git repositories and projects.
 
-To setup your environment, first of all you need to [[MetaMetadata#wiki-Checking_Out_the_Environment | check out the environment]] which contains the meta-metadata wrapper repository and related projects. If you plan to primarily develop in Java, refer to the [[MetaMetadata#wiki-Java | Java section]] to setup your Eclipse workspace. If you plan to primarily develop in .NET (C#), refer to the [[MetaMetadata#wiki-NET_C | .NET (C#) section]] to setup your Visual Studio solution.
+To set up your environment:
 
-==Checking Out the Environment==
+# Check out the wrapper repository;
+# Check out the core module and SDK, written in Java;
+# If you develop in languages other than Java, check out corresponding supporting libraries in those languages. Currently, we support Android, C#, and JavaScript clients.
 
-Since the Interface Ecology Lab hosts its projects on GitHub, you'll first need to fork the ''crossPlatformSemantics'' from the [https://github.com/ecologylab/crossPlatformSemantics repository page].
-This creates your own personal fork of the ''crossPlatformSemantics'' project.
+The following sections elaborate the above steps in detail.
+
+==Checking Out the Wrapper Repository==
+
+Since the Interface Ecology Lab hosts its projects on GitHub, you'll first need to fork the ''BigSemanticsWrapperRepository'' from the [https://github.com/ecologylab/BigSemanticsWrapperRepository repository page].
+This creates your own personal fork of the ''BigSemanticsWrapperRepository'' project.
 
 For managing your GitHub repositories, we recommending using the [http://windows.github.com official GitHub application for Windows] or [http://mac.github.com for Mac].
 
-1. Open the GitHub application and login. You'll then people able to see all your GitHub repositories.
+# Open the GitHub application and login. You'll then be able to see all your GitHub repositories.
 
-2. Select the ''crossPlatformSemantics'' repository and click "Clone"
+# Select the ''BigSemanticsWrapperRepository'' repository and click "Clone".
 
-3. Let the application clone the repository to your machine. This may take a bit since ''crossPlatormSemantics'' contains a few sub-repositories. 
+# Let the application clone the repository to your machine.
 
-4. When the clone is finished, you can right-click on the repository and click "View in Explorer" to view all the files.
+# When the clone is finished, you can right-click on the repository and click "View in Explorer" to view all the files.
 
-5. In the folder, you should see subfolders including ''MetaMetadataRepository'', ''Java'', and ''CSharp'', as shown below.
+# In the folder, you should see subfolders including ''BigSemanticsWrappers'', ''BigSemanticsGeneratedClassesJava'', and ''BigSemantics.GeneratedClassesJava'', as shown below.
+
 <img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/crossPlatformSemanticsLayout.png />
 
-==Java==
+==Checking out the Core Module==
+
+BigSemantics requires ''Java SE 1.6 development environment (JDK 1.6)'' or greater. Download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page].
+
+After installing JDK, you'll need to fork the ''BigSemanticsJava'' from the [https://github.com/ecologylab/BigSemanticsJava repository page]. Similarly, this creates your own personal fork of the ''BigSemanticsJava'' project.
+
+Then, in GitHub application, clone ''BigSemanticsJava'' to your local machine for development.
+
+==Setting up Java development environment==
+
+'''''Currently, we recommend that all developers working with BigSemantics set up a Java development environment. This may be unnecessary in the near future as we improve the toolset for BigSemantics.'''''
+
+Make sure that JDK 1.6 or greater is installed (see [[Check-out-code-and-set-up-development-environment#wiki-Checking_out_the_Core_Module|Checking out the Core Module]]).
+
+A good IDE can increase your productivity with Java greatly. In the lab we prefer to use [http://eclipse.org/ Eclipse]. Some parts of the tutorials will be Eclipse specific.
+
 
 Meta-metadata works with [http://www.oracle.com/technetwork/java/javase/downloads/jdk6u37-downloads-1859587.html Java SE 1.6 development environment] (JDK 1.6) or greater. If you do not have it in your machine, you should follow the link, download and install it.
 
@@ -80,4 +102,3 @@ If you still have problems, uninstall all <ins>Visual Studio related</ins> hotfi
 ==JavaScript==
 
 TBD
-
