@@ -43,37 +43,51 @@ Then, in GitHub application, clone ''BigSemanticsJava'' to your local machine fo
 
 Make sure that JDK 1.6 or greater is installed (see [[Check-out-code-and-set-up-development-environment#wiki-Checking_out_the_Core_Module|Checking out the Core Module]]).
 
-A good IDE can increase your productivity with Java greatly. In the lab we prefer to use [http://eclipse.org/ Eclipse]. Some parts of the tutorials will be Eclipse specific.
+A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse]. Some parts of the tutorials will be Eclipse specific.
 
+To set up a Java development environment for BigSemantics, you will need to create 2 ''workspaces'' for the 2 GitHub repositories you cloned in the last section. Each workspace groups several related ''projects'' together.
 
-Meta-metadata works with [http://www.oracle.com/technetwork/java/javase/downloads/jdk6u37-downloads-1859587.html Java SE 1.6 development environment] (JDK 1.6) or greater. If you do not have it in your machine, you should follow the link, download and install it.
+# Start Eclipse, and choose a folder as the workspace for ''BigSemanticsJava''. It can be the ''BigSemanticsJava'' folder you cloned, but it is not required.
 
-In the lab we prefer to use [http://eclipse.org/ Eclipse] and some parts of the tutorials will be Eclipse specific.
+# Select ''File'' -> ''Import'', and then select ''Existing Projects into Workspace'' from ''General'' in the tree view. Then click ''Next''.
 
-1. Start Eclipse, and choose ''crossPlatformSemantics/Java'' as the workspace folder.
+# In the dialog, choose ''Select root directory'', and use ''Browse'' to select the ''BigSemanticsJava'' folder you cloned. Several projects should then be listed below. Select all of them; if you are not doing Android development, deselect "BigSemanticsAndroidSpecifics". Then click ''Finish''.
 
-2. Select ''File -> Import'', and then select ''Existing Projects into Workspace'' from ''General'' in the tree view. Then click ''Next''.
+Now your Eclipse workspace should compile (no red 'x' or exclamatory mark in Package Explorer). The next step is to create a workspace for ''BigSemanticsWrapperRepository'' too:
 
-3. In the dialog, choose ''Select root directory'', and use ''Browse'' to select the ''crossPlatformSemantics'' folder. Several projects should then be listed below. Select all of them; if you are not doing Android development, deselect those ended with "Android" (e.g. ''ecologylabFundamentalAndroid'' and ''ecologylabSemanticsSun''). Then click ''Finish''.
+# In Eclipse, select ''File'' -> ''Switch Workspace'' -> ''Other'', and select another folder as the workspace for ''BigSemanticsWrapperRepository''. Again, it can be the ''BigSemanticsWrapperRepository'' you cloned, but it is not required.
 
-Now your Eclipse workspace should compile (no red 'x' or exclamatory mark in Package Explorer).
+# Similarly, import all existing projects in ''BigSemanticsWrapperRepository'' folder you cloned into this workspace.
 
-4. Locate the ''NewMmTest.launch'' file in project ''ecologylabSemanticsExample'', right click on it and run it as Java application. You should be able the see extracted semantics from the console output, in the form of serialized XML.
+# Import the ''BigSemanticsCore'' project in the ''BigSemanticsJava'' folder into this workspace, too.
 
-Eclipse allows you to configure the launch file in a dialog box. In the ''Program Arguments'' pane, you can try other URLs to invoke and test existing wrappers, such as:
+# Wait for seconds for the workspace to compile. It should show no red 'x' or exclamatory mark in Package Explorer.
+
+Now let's try BigSemantics for the first time:
+
+# In Eclipse, switch back to the workspace for ''BigSemanticsJava''.
+
+# Locate the ''MmTest.launch'' file in project ''BigSemanticsSDK''. Right click on it and select ''Run as Java Application''. You should be able the see extracted semantics from the console output, in the form of serialized XML.
+
+Eclipse allows you to configure the launch file in a dialog box by right clicking on the file and selecting ''Run as Java Application ...'' (note the ellipsis). In the ''Program Arguments'' pane, you can try other URLs to invoke and test existing wrappers, such as:
+
 * http://www.google.com/search?q=interface+ecology+lab
 * http://remodelista.com/products/victoria-and-albert-wessex-bath
 * http://www.informaworld.com/smpp/content~db=all?content=10.1080/10447310802142243
 
 Keep the VM arguments (arguments to the Java Virtual Machine) as:
- -Xms320m -Xmx320m -Xincgc -XX:NewSize=128M -XX:MaxNewSize=128M
-Try it out. For code samples, check out [[Metametadata#wiki-Code_Samples_for_Application_Developers|this section]].
+
+<code>-Xms320m -Xmx320m -Xincgc -XX:NewSize=128M -XX:MaxNewSize=128M</code>
+
+This ensures that the program has sufficient memory to run.
 
 ==Android==
 
 TBD
 
 ==.NET (C#)==
+
+'''This section is obsolete now.'''
 
 1. You will need Visual Studio 2010 + Service Package 1. Visual Studio 2010 can be obtained through MSDN Academic Alliance or Dreamspark if you are qualified. Service Package 1 can be downloaded [http://www.microsoft.com/download/en/details.aspx?id=23691 here].
 
@@ -100,5 +114,9 @@ If you still have problems, uninstall all <ins>Visual Studio related</ins> hotfi
 <img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/postBuildEvent.png /> <br>
 
 ==JavaScript==
+
+TBD
+
+==Recommended Folder Layout==
 
 TBD
