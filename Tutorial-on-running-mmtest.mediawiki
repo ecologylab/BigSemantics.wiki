@@ -1,1 +1,24 @@
+[[MmTest]] is a command-line program that accepts a list of URLs, and outputs the extracted metadata from those URLs in XML (in the same order as the input). It also saves the extracted metadata to a temporary file so that you can open it in an XML formatter. Developers and wrapper authors use MmTest to validate the output of a wrapper and inspect  possible problems.
+
+==Running MmTest==
+
+;Before running MmTest
+:Make sure that you have compiled the new wrapper and integrated it into the project for generated classes, or MmTest may report errors.
+
+;MmTest arguments
+:MmTest accepts a list of URLs, separated by whitespace characters (whitespace, tab, newline, etc). It processes URLs in the argument list one by one, in order, until the end or a special combination, "//" (double slashes), is encountered.
+
+:For example, if the argument list contains "<URL1> <URL2>", MmTest will process the 2 URLs. If the argument list contains "<URL1> // <URL2>", MmTest will stop after processing the first URL.
+
+;Eclipse launch files
+:One can use Eclipse launch files, such as MmTest.launch, to run MmTest. The argument list can be specified and stored in the launch files. To run a launch file, right click it, and select "Run as Application".
+
+;MmTest output
+:The program will output logs to the console, most of which is runtime information. In the end of the output, the program prints extracted metadata in XML in the same order as the input URLs. Besides, it will try to write those XMLs into a temporary file, located at $TMP/mmTest.xml or %TEMP%/mmTest.xml, that one can open in an XML formatter later.
+
+==Common problems==
+
 TBD
+
+(memory reclaim)
+(compound document)
