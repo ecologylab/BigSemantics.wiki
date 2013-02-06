@@ -10,7 +10,9 @@ To set up your environment:
 
 The following sections elaborate the above steps in detail.
 
-==Checking Out the Wrapper Repository==
+==Getting the Code and Set Up Development Environment==
+
+===Checking Out the Wrapper Repository===
 
 Since the Interface Ecology Lab hosts its projects on GitHub, you'll first need to fork the ''BigSemanticsWrapperRepository'' from the [https://github.com/ecologylab/BigSemanticsWrapperRepository repository page].
 This creates your own personal fork of the ''BigSemanticsWrapperRepository'' project.
@@ -29,7 +31,7 @@ For managing your GitHub repositories, we recommending using the [http://windows
 
 <img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/crossPlatformSemanticsLayout.png />
 
-==Checking out the Core Module==
+===Checking Out the Core Module===
 
 BigSemantics requires ''Java SE 1.6 development environment (JDK 1.6)'' or greater. Download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page].
 
@@ -37,7 +39,7 @@ After installing JDK, you'll need to fork the ''BigSemanticsJava'' from the [htt
 
 Then, in GitHub application, clone ''BigSemanticsJava'' to your local machine for development.
 
-==Setting up Java development environment==
+===Setting Up Java Development Environment (Java SE/EE, Android)===
 
 '''''Currently, we recommend that all developers working with BigSemantics set up a Java development environment. This may be unnecessary in the near future as we improve the toolset for BigSemantics.'''''
 
@@ -51,7 +53,7 @@ To set up a Java development environment for BigSemantics, you will need to crea
 
 # Select ''File'' -> ''Import'', and then select ''Existing Projects into Workspace'' from ''General'' in the tree view. Then click ''Next''.
 
-# In the dialog, choose ''Select root directory'', and use ''Browse'' to select the ''BigSemanticsJava'' folder you cloned. Several projects should then be listed below. Select all of them; if you are not doing Android development, deselect "BigSemanticsAndroidSpecifics". Then click ''Finish''.
+# In the dialog, choose ''Select root directory'', and use ''Browse'' to select the ''BigSemanticsJava'' folder you cloned. Several projects should then be listed below. If you are developing with Java SE/EE, select ''BigSemanticsSunSpecifics'' but not ''BigSemanticsAndroidSpecifics'', or vice versa if you are developing with Android. Then click ''Finish''.
 
 Now your Eclipse workspace should compile (no red 'x' or exclamatory mark in Package Explorer). The next step is to create a workspace for ''BigSemanticsWrapperRepository'' too:
 
@@ -81,11 +83,7 @@ Keep the VM arguments (arguments to the Java Virtual Machine) as:
 
 This ensures that the program has sufficient memory to run.
 
-==Android==
-
-TBD
-
-==.NET (C#)==
+===Setting Up C# Development Environment (.NET, WinRT, Windows App Store)===
 
 '''This section is obsolete now.'''
 
