@@ -1,8 +1,11 @@
-People use meta-metadata for different purposes. Librarians and information curators may author their own ''meta-metadata wrappers''. Application developers may write their own programs in addition to authoring wrappers.
+As explained in [[Principles]], '''wrappers''' are code blocks that are written in the ''meta-metadata'' language to describe the structure of and associated information for extracting and using metadata. Librarians and information curators may author their own wrappers to add new information sources to a collection representation application built-on BigSemantics, without the need of learning programming. Developers may also use wrappers in program to guide presentation of extracted semantics.
 
-This tutorial is organized in 2 parts: wrapper authoring and compiling, and application development. The first part explains what you need to prepare for authoring new wrappers, the meta-metadata language, and how you integrate new wrappers with the system by compiling. The second part includes code examples for application developers to show how to use meta-metadata in your own programs.
+This tutorial will guide you through the process of authoring a new wrapper, compiling it into programming language data structures, and running the test program to inspect the metadata extracted using your new wrapper. We will also talk about common problems with wrapper authoring.
 
-== Wrapper Authoring and Compiling ==
+Before start, make sure that you have [[a working development environment set up]], and it conforms to the [[recommended folder layout]].
+
+==Wrapper Authoring, Compiling, and Testing==
+
 Prior to authoring your own wrappers, you need to [[Metametadata#wiki-Development_Environment |set up a development environment]] using Java and Eclipse. You will author your own wrappers in Eclipse, in the form of XML files, and compile them into code in a target language (e.g. Java or C#) for use.
 
 The core of the meta-metadata language is a cross-language type system that represents semantics in different systems and programming languages, with the support of [[s.im.pl-main-page | S.IM.PL]]. With meta-metadata language, application developers, information curators, librarians, and power users author ''meta-metadata wrappers'' to specify data structure, extraction rules, semantic actions, presentation rules, and other aspects of semantics.
@@ -17,3 +20,10 @@ Follow the following pages through examples to learn how to write your own wrapp
 * [[Tutorial on common problems with wrapper authoring | common problems with wrapper authoring]]
 * [[Tutorial on advanced wrapper features | advanced wrapper features]]
 
+Next, learn about:
+
+* [[Using wrappers in your program]]
+* [[Exchanging extracted semantics across systems]]
+* [[Using the BigSemantics service]]
+
+For code examples, see [[Code examples]].
