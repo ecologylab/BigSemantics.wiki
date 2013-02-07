@@ -90,4 +90,4 @@ These tools are not necessary but we have found them helpful in authoring meta-m
 
 ==Support==
 
-For general support, please contact us at [metametadata@googlegroups.com].
+For general support, please contact us at [mailto:&#109;&#101;&#116;&#97;&#109;&#101;&#116;&#97;&#100;&#97;&#116;&#97;&#64;&#103;&#111;&#111;&#103;&#108;&#101;&#103;&#114;&#111;&#117;&#112;&#115;&#46;&#99;&#111;&#109; metametadata (at) googlegroups.com].
