@@ -82,7 +82,7 @@ The next step is to create a workspace for <code>BigSemanticsWrapperRepository</
 
 * Wait for a few seconds for the workspace to compile. It should show no red 'x' or exclamatory mark in Package Explorer.
 
-Now let's try BigSemantics for the first time:
+'''''Now let's try BigSemantics for the first time:'''''
 
 * In Eclipse, switch back to the workspace for <code>BigSemanticsJava</code>.
 
