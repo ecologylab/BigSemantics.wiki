@@ -3,7 +3,7 @@
 ==Running MmTest==
 
 ;Before running MmTest
-:Make sure that you have compiled the new wrapper and integrated it into the project for generated classes, or MmTest may report errors.
+:Make sure that you [[Tutorial-on-compiling-wrappers have compiled the repository with your new wrappers]], otherwise MmTest may report errors.
 
 ;MmTest arguments
 :MmTest accepts a list of URLs, separated by whitespace characters (whitespace, tab, newline, etc). It processes URLs in the argument list one by one, in order, until the end or a special combination, "//" (double slashes), is encountered.
@@ -11,14 +11,20 @@
 :For example, if the argument list contains "<URL1> <URL2>", MmTest will process the 2 URLs. If the argument list contains "<URL1> // <URL2>", MmTest will stop after processing the first URL.
 
 ;Eclipse launch files
-:One can use Eclipse launch files, such as MmTest.launch, to run MmTest. The argument list can be specified and stored in the launch files. To run a launch file, right click it, and select "Run as Application".
+:One can use Eclipse launch files, such as MmTest.launch, to run MmTest. To run MmTest.launch, right click it, and select ''Run as'' -> ''MmTest''.
+
+:The argument list can be specified and stored in the launch files. To edit a launch file, right click it, and select ''Run as'' -> ''Run Configurations...'', then find and select the right launch file name from the left sidebar.
 
 ;MmTest output
-:The program will output logs to the console, most of which is runtime information. In the end of the output, the program prints extracted metadata in XML in the same order as the input URLs. Besides, it will try to write those XMLs into a temporary file, located at $TMP/mmTest.xml or %TEMP%/mmTest.xml, that one can open in an XML formatter later.
+
+:The program will output logs to the console, most of which is just runtime information. Near the end of the output, the program prints extracted metadata in XML in the same order as the input URLs. Besides, it will try to write those XMLs into a temporary file, located at <code>$TMP/mmTest.xml</code> or <code>%TEMP%/mmTest.xml</code>, that one can open in an XML formatter later.
 
 ==Common problems==
 
-TBD
+;I'm not getting the semantic data I want, but a <code><compound_document></code> element.
 
-(memory reclaim)
-(compound document)
+:The most common reason of this is that your new wrapper lacks a '''selector''', or the selector does not match with the input URL, therefore BigSemantics failed to find the right wrapper to extract information. Read about [[wrapper authoring]] to learn how to use selectors. Use the [[selector testing tool]] to test your selector against a given URL.
+
+;I'm getting several messages starting with <code>Memory.reclaim(DownloadMonitor...</code> and the program hangs.
+
+:Please make sure that you are using JVM parameters to assign enough heap memory to the program. The default size of the heap memory may be insufficient. We recommend to use at least 256m for the heap, (<code>-Xms256m</code>).
