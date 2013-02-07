@@ -3,7 +3,7 @@
 ==Running MmTest==
 
 ;Before running MmTest
-:Make sure that you [[Tutorial-on-compiling-wrappers have compiled the repository with your new wrappers]], otherwise MmTest may report errors.
+:Make sure that you [[Tutorial-on-compiling-wrappers|have compiled the repository with your new wrappers]], otherwise MmTest may report errors.
 
 ;MmTest arguments
 :MmTest accepts a list of URLs, separated by whitespace characters (whitespace, tab, newline, etc). It processes URLs in the argument list one by one, in order, until the end or a special combination, "//" (double slashes), is encountered.
