@@ -8,26 +8,35 @@ To set up your environment:
 # Check out the core module and SDK, written in Java;
 # If you develop in languages other than Java, check out corresponding supporting libraries in those languages. Currently, we support Android, C#, and JavaScript clients.
 
-The following sections elaborate the above steps in detail.
+===Conventional folder layout===
 
-==Getting the Code and Setting Up Development Environment==
+BigSemantics consists of different components written in different languages. To avoid verbose configurations, we use a conventional folder layout that we recommend you conform:
+
+<pre>
+/GitHub (or any other folder)
+    /BigSemanticsWrapperRepository
+    /BigSemanticsJava
+    /BigSemanticsCSharp
+    /BigSemanticsService
+    /BigSemanticsJavaScript
+</pre>
+
+You may not use all the components shown above, but making sure that the components you do use are in that layout will help development.
+
+==Steps==
 
 ===Wrapper Repository===
 
-Since the Interface Ecology Lab hosts its projects on GitHub, you'll first need to fork the ''BigSemanticsWrapperRepository'' from the [https://github.com/ecologylab/BigSemanticsWrapperRepository repository page].
-This creates your own personal fork of the ''BigSemanticsWrapperRepository'' project.
+Since the Interface Ecology Lab hosts its projects on GitHub, you'll first need to fork the <code>BigSemanticsWrapperRepository</code> from the [https://github.com/ecologylab/BigSemanticsWrapperRepository repository page].
+This creates your own personal fork of the <code>BigSemanticsWrapperRepository</code> project.
 
 For managing your GitHub repositories, we recommending using the [http://windows.github.com official GitHub application for Windows] or [http://mac.github.com for Mac].
 
 # Open the GitHub application and login. You'll then be able to see all your GitHub repositories.
-
-# Select the ''BigSemanticsWrapperRepository'' repository and click "Clone".
-
+# Select the <code>BigSemanticsWrapperRepository</code> repository and click "Clone".
 # Let the application clone the repository to your machine.
-
 # When the clone is finished, you can right-click on the repository and click "View in Explorer" to view all the files.
-
-# In the folder, you should see subfolders including ''BigSemanticsWrappers'', ''BigSemanticsGeneratedClassesJava'', and ''BigSemantics.GeneratedClassesJava'', as shown below.
+# In the folder, you should see subfolders including <code>BigSemanticsWrappers</code>, <code>BigSemanticsGeneratedClassesJava</code>, and <code>BigSemantics.GeneratedClassesJava</code>, as shown below.
 
 <img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/crossPlatformSemanticsLayout.png />
 
@@ -35,13 +44,15 @@ For managing your GitHub repositories, we recommending using the [http://windows
 
 BigSemantics requires ''Java SE 1.6 development environment (JDK 1.6)'' or greater. Download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page].
 
-After installing JDK, you'll need to fork the ''BigSemanticsJava'' from the [https://github.com/ecologylab/BigSemanticsJava repository page]. Similarly, this creates your own personal fork of the ''BigSemanticsJava'' project.
+After installing JDK, you'll need to fork the <code>BigSemanticsJava</code> from the [https://github.com/ecologylab/BigSemanticsJava repository page]. Similarly, this creates your own personal fork of the <code>BigSemanticsJava</code> project.
 
-Then, in GitHub application, clone ''BigSemanticsJava'' to your local machine for development.
+Then, in the GitHub application on your computer, clone <code>BigSemanticsJava</code> to your local machine for development.
+
+You may want to make sure that you are using the <a href="#Conventional_folder_layout">conventional folder layout</a>.
 
 ===Java (Java SE/EE, Android)===
 
-'''''Currently, we recommend that all developers working with BigSemantics set up a Java development environment. This may be unnecessary in the near future as we improve the toolset for BigSemantics.'''''
+'''''Currently, we recommend that all developers working with BigSemantics set up a Java development environment. This may be unnecessary in the near future as we improve the development toolset for BigSemantics.'''''
 
 Make sure that JDK 1.6 or greater is installed (see [[Check-out-code-and-set-up-development-environment#wiki-Checking_out_the_Core_Module|Checking out the Core Module]]).
 
