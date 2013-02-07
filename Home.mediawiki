@@ -30,10 +30,12 @@ In this sense, '''meta-metadata''' generally refers to data about metadata. In t
 
 In BigSemantics, we use '''meta-metadata''' to refer to the specific language that is used to describe metadata. We use the meta-metadata language to define data structures and specify retrieval methods for collecting information off the web. The code blocks written in meta-metadata are called '''wrappers'''.
 
-'''Meta-Metadata addresses 4 stages: data structure definition, information extraction, semantic actions, and presentation.'''
+BigSemantics addresses different stages of the life cycle of metadata: data structure definition, information extraction, semantic actions, and presentation:
+
+<img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/meta-metadataPipeline5-1.png />
 
 ;Metadata Definition
-: Meta-Metadata authoring begins with specifying the data structures that internally represent a particular type of metadata object. This structure consists of a set of meta-metadata fields which will hold the processed information. The structures are strongly typed, and may be nested, as per the needs of use. Structure re-use, as in object-oriented programming, is also possible, so that the artist description above could be used both for musicians and, say, also for actors.
+: Using BigSemantics begins with authoring '''wrappers''' in the meta-metadata language, first to specify the data structures that internally represent a particular type of metadata. This structure consists of a set of field declarations. The structures are strongly typed, and may be nested, as per the needs of use. Structure re-use, as in object-oriented programming, is also possible, so that the artist description above could be used both for musicians and, say, also for actors.
 
 ;Information Extraction
 : Information extraction describes how to populate instances of metadata from information sources. Thus, we can specify patterns, using XPath and regular expressions, for saying just how to extract the musician info from an MTV artist page.
@@ -43,10 +45,6 @@ In BigSemantics, we use '''meta-metadata''' to refer to the specific language th
 
 ;Presentation
 : Presentation rules enable specifying CSS styles for particular fields, the order they are displayed in, whether some fields are hidden, and whether some serve as navigation links.
-
-This image describes the lifecycle of meta-metadata and metadata:
-
-<img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/meta-metadataPipeline5-1.png />
 
 ===Research===
 
@@ -68,13 +66,9 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 
 These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions:
 
-* Use [http://www.mozilla.org/en-US/firefox/new/ Firefox]
-* Download and use the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] Firefox plugin.
-* [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] plugin
-
-Specifically, I use the Firebug inspect tool to help identify the parts of the HTML code which contain the information I want. Then I use XPather to help write a correct and concise XPath expression. 
-
-Before there is an XPather upgrade for the latest Firefox, an alternative is the [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug] plugin.
+* Use [http://www.mozilla.org/en-US/firefox/new/ Firefox].
+* Download and use the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] Firefox plugin to help identify the parts of the HTML code which contain the information you need.
+* Use [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] or [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug] plugin to identify, write, and verify XPath expression on the target page. 
 
 ===Tutorials===
 
@@ -96,4 +90,4 @@ Before there is an XPather upgrade for the latest Firefox, an alternative is the
 
 ==Support==
 
-TBD
+For general support, please contact us at [metametadata@googlegroups.com].
