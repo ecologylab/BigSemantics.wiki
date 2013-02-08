@@ -35,7 +35,8 @@ The new wrapper will contain all the fields we defined for in <code>restaurant</
 ```
 
 The following key changes were made from the previous tutorial:
-* Two new elements, ''selector'' and ''example_url'', are added. We will address them in this tutorial after explaining extraction rules.
+* Element ''selector'' is added. We will address it in this tutorial after explaining extraction rules.
+* Element ''example_url'' provides a way for attaching an exemplar input URL for this wrapper. Multiple ''example_url'' elements are allowed. It is a good practice to attach exemplar URLs to authored wrappers, since they help testing and maintenance.
 * Attribute ''type'' is used instead of ''extends'', which means using the data structure defined by that wrapper (<code>restaurant</code> in the example) directly and only (in terms of its attributes and fields), without defining any new fields. In other words, this wrapper does not define an actually new type; it is only reusing an existing type.
 * Attribute ''parser="xpath"'' means this wrapper will use the XPath parser to extract metadata from the raw HTML. When the data is presented as XML, such as RSS or a web service API, direct binding (''parser="direct"'') can be used to directly map XML tree to metadata;
 
@@ -133,7 +134,7 @@ There is still a problem unresolved: given that many wrappers in the repository,
 
 The solution is a delicate structure called ''selectors'' that helps BigSemantics automatically pick the appropriate wrapper for an input URL. The involving factors that BigSemantics considers to make this choice includes URL patterns, MIME types, and suffixes.
 
-One wrapper can have multiple selectors. If the input URL matches '''''any''''' of the selectors for a wrapper, the wrapper will be used.
+One wrapper can have multiple selectors, to specify multiple situations that this wrapper should be used. If the input URL matches '''''any''''' of the selectors for a wrapper, the wrapper will be used.
 
 ===Using URL Patterns===
 
@@ -182,18 +183,46 @@ Selectors can also select by MIME types or suffixes. For example, the following 
 </selector>
 ```
 
-
-
-for now the XPaths will be left blank. The ''selector'' specifies how this meta-metadata is selected when parsing documents. In this tutorial, we use the ''url_path_tree'' attribute of selector to define a base URL path for all documents that will use this meta-metadata. 
-
-* Added ''selector'' with attribute ''url_path_tree="http://www.urbanspoon.com/r/"'' - This is the URL path that all UrbanSpoon restaurant pages start with, therefore all pages with a mathcing URL path will be mapped to this ''meta_metadata'' object;
-* there are other ways for specifying URL pattern in a ''selector''. A ''url_stripped'' specifies the non-query part (the part before '?') in a URL. A ''url_regex'' allows using regular expression for URL pattern; an attribute ''domain'' will be needed together with ''url_regex'' for performance, e.g. ''domain="urbanspoon.com"''.
-* multiple ''selector'' is allowed if there is more than one way to select the same wrapper. 
-
 ==URL filtering==
 
+Some websites attaches extra URL query parameters in their links, to facilitate session management and tracking. This usually makes it hard to compare URLs, because two URLs with different session IDs or tracking information may actually point to the same information resource.
+
+BigSemantics allows you use ''location filters'' for a wrapper to filter out those query parameters. This happens after an input URL is matched with the wrapper, but before any other processing.
+
+Location filters support the following actions:
+
+* ''set_param'': Adding or setting a query parameter with a specific name, and optionally a specific value.
+* ''strip_param'': Removing unwanted query parameters by name.
+* ''regex'': Matching and replacing arbitrary strings in the URL. This is really flexible.
+* ''alternative_host'': Specifying that the same information resource can be addressed by alternative hosts.
+
+For example, here shows the location filter for ACM Digital Libraries:
+
+```xml
+<filter_location>
+  <strip_param name="coll" />
+  <strip_param name="dl" />
+  <strip_param name="CFID" />
+  <strip_param name="CFTOKEN" />
+  <set_param name="preflayout" value="flat" />
+  <regex match="id=\d+\.(\d+)" replace="id=$1" />
+  <alternative_host>portal.acm.org</alternative_host>
+  <alternative_host>dl.acm.org</alternative_host>
+</filter_location>
+```
+
+Considering an input URL <u>http://portal.acm.org/citation.cfm?id=1871437.1871580&coll=DL&dl=ACM&CFID=178910658&CFTOKEN=90231150</u> is matched with this wrapper, and is being filtered now:
+* First, parameters such as "coll", "dl", "CFID", and "CFTOKEN" will be removed, resulting in <u>http://portal.acm.org/citation.cfm?id=1871437.1871580</u>
+* Then, a parameter "preflayout" will be set to "flat", resulting in <u>http://portal.acm.org/citation.cfm?id=1871437.1871580'''&preflayout=flat'''</u>
+* The numeric ID matches with the regular expression, thus will be replaced, resulting in <u>http://portal.acm.org/citation.cfm?'''id=1871580'''&preflayout=flat</u>
+* Finally, the system acknowledges that a different host, dl.acm.org, may be used to address the same information resource. That is essentially to say: if you see http://'''dl'''.acm.org/citation.cfm?id=1871580&preflayout=flat later, it is the same thing.
+
+Note that the order of operations are not guaranteed, thus they must be independent on each other.
+
 -----
-Now you've learned how to create data definitions (types, schemas, data models, or whatever you would like to call them) and attach extraction rules for specific information sources using meta-metadata. If you are a developer, you can now take a look at [[MetaMetadata#wiki-Code_Samples_for_Application_Developers | code samples]], especially the NewMmTest program to see if your wrappers work correctly. 
 
+Now you've learned how to create data definitions (types, schemas, data models, or whatever you would like to call them) and attach extraction rules for specific information sources using wrappers.
 
-The [[Tutorial-on-semantic-actions | next part]] of the tutorial will explain how to use semantic actions to implement control flows on extracted metadata, and connect them to your own application.
+If you are a developer, you can now take a look at [[Tutorial-on-compiling-wrappers|compiling wrappers]] and [[Tutorial-on-running-mmtest|running MmTest]] to see how it works.
+
+The [[Tutorial-on-semantic-actions|next tutorial]] will explain how to use semantic actions to implement control flows on extracted metadata, and connect them to your own application.
