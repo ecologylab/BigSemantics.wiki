@@ -33,7 +33,7 @@ Each repository file must contain a root element <code>meta_metadata_repository<
 Now your <code>urbanSpoon.xml</code> will contain:
 
 ```xml
-<meta_metadata_repository name="urban_spoon" package="ecologylab.semantics.generated.library.tutorial.urbanspoon">
+<meta_metadata_repository name="urban_spoon" package="ecologylab.bigsemantics.generated.library.tutorial.urbanspoon">
 
 </meta_metadata_repository> 
 ```
