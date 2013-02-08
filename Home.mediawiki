@@ -80,9 +80,11 @@ These tools are not necessary but we have found them helpful in authoring meta-m
 
 ===Code Samples===
 
-* [[Code-samples#Weather-Data-Collector|Weather data collector]]
-* [[Code-samples#Search-Multiple-Engines|Search multiple engines]]
-* [[Code-samples#Linking-Semantics|Link semantic data from different web sites]]
+Code samples can be found <a href="https://github.com/ecologylab/BigSemanticsJava/tree/master/BigSemanticsSDK/src/ecologylab/bigsemantics/example">in the <code>BigSemanticsSDK</code> project</a>.
+
+* [[Code-samples#wiki-Weather_Data_Collector|Weather data collector]]
+* [[Code-samples#wiki-Search_Multiple_Engines|Search multiple engines]]
+* [[Code-samples#wiki-Linking_Semantics|Link semantic data from different web sites]]
 
 ===Specifications===
 
