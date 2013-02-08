@@ -1,5 +1,29 @@
 ==Weather Data Collector==
 
+Collects weather data from [http://wunderground.com Weather Underground] for several Texas cities.
+
+* '''Code''': [https://github.com/ecologylab/BigSemanticsJava/tree/master/BigSemanticsSDK/src/ecologylab/bigsemantics/example/weatherdata]
+
+* '''Input''': (None)
+
+* '''Output''': A CSV file containing weather data.
+
 ==Search Multiple Engines==
 
+Searches multiple search engines for the same query (''meta-search''), interleaves results, and renders in HTML. It shows how a base class, <code>Search</code>, is used to process search results from different sources in a consistent way, maximizing code reuse.
+
+* '''Code''': [https://github.com/ecologylab/BigSemanticsJava/tree/master/BigSemanticsSDK/src/ecologylab/bigsemantics/example/metasearch]
+
+* '''Input''': A list of search URLs, each should correspond with a wrapper derived from <code>&lt;search&gt;</code>.
+
+* '''Output''': A HTML page showing interleaved search results.
+
 ==Linking Semantics==
+
+Automatically links metadata for the same entity from multiple resources. ''This feature is still under development.''
+
+* '''Code''': [https://github.com/ecologylab/BigSemanticsJava/tree/master/BigSemanticsSDK/src/ecologylab/bigsemantics/example/linking]
+
+* '''Input''': One URL corresponding to a metadata object, or a list of such URLs. The wrapper for this metadata object should use <code>&lt;link_with&gt;</code> and <code>&lt;url_generator&gt;</code> to specify links to metadata from other sources.
+
+* '''Output''': A HTML page showing linked metadata.
