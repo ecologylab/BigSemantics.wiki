@@ -1,3 +1,5 @@
+This page lists some small examples that we include in the <code>BigSemanticsSDK</code> project. For projects that use BigSemantics, see [[Projects using BigSemantics|projects]].
+
 ==Weather Data Collector==
 
 Collects weather data from [http://wunderground.com Weather Underground] for several Texas cities.
