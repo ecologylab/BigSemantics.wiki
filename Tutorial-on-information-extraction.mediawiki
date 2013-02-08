@@ -1,175 +1,199 @@
-====This tutorial will show you how to create a ''meta_metadata'' object specific to [http://www.urbanspoon.com/c/114/College-Station-restaurants.html UrbanSpoon], complete with the necessary information extraction rules.====
+==Overview==
 
-We will start with a new ''meta_metadata'' object named ''urban_spoon_restaurant''. The object will be of the ''restaurant'' type we created in the [[Meta-Metadata-Tutorial-on-Data-Definition | last tutorial]], and can be placed in the same file after ''restaurant''. 
+This tutorial will show you how to create a wrapper specific to [http://www.urbanspoon.com/c/114/College-Station-restaurants.html UrbanSpoon], completing with the necessary information extraction rules.
 
-The object will contain all of the data fields we defined for the ''restaurant'' object, for now the XPaths will be left blank. The ''selector'' specifies how this meta-metadata is selected when parsing documents. In this tutorial, we use the ''url_path_tree'' attribute of selector to define a base URL path for all documents that will use this meta-metadata. 
+==Attaching Extraction Rules==
+
+We will create a new wrapper named <code>urban_spoon_restaurant</code> that inherits from the "restaurant" type we created in the [[Tutorial-on-data-structure-definition | last tutorial]].
+
+This key idea here is that, we can have one base wrapper (<code>restaurant</code>) that defines the generic data structure for all kinds of restaurants, and then derive different wrappers from that base wrapper for different websites, since we will need different extraction rules for each one of them -- each website will use its unique visual styles and page layout.
+
+More abstractly, this strategy '''separates data structure definitions from site-specific extraction rules'''. This separation of concerns promotes reusability and maintainability in practice.
+
+The new wrapper can be placed in the same file after wrapper <code>restaurant</code>.
+
+The new wrapper will contain all the fields we defined for in <code>restaurant</code>, as well as fields inherited from base types such as <code>compound_document</code> since we want to apply extraction rules for them. It will look like this, with blank XPath expressions for now:
 
 ```xml
-<meta_metadata_repository name="urban_spoon" package="ecologylab.semantics.generated.library.tutorial.urbanspoon" > 
-
-
-<meta_metadata name="urban_spoon_restaurant" type="restaurant" parser="xpath" comment="UrbanSpoon restaurant description page" > 
-
-
-<selector url_path_tree="http://www.urbanspoon.com/r/"  /> 
-
-<scalar name="title" xpath=""  /> 
-
-<scalar name="phone" xpath=""  /> 
-
-<scalar name="pic" xpath=""  /> 
-
-<scalar name="link" xpath=""  /> 
-
-<scalar name="rating" xpath=""  /> 
-
-<scalar name="price_range" xpath=""  /> 
-
-<scalar name="map" xpath=""  /> 
-
-<collection name="genres" xpath=""  > 
-
-
-<scalar name="title" xpath=""  /> 
-
-<scalar name="location" xpath=""  /> 
-
-
-</collection> 
-
-</meta_metadata> 
-</meta_metadata_repository>
+<meta_metadata name="urban_spoon_restaurant" type="restaurant" parser="xpath"
+  comment="UrbanSpoon restaurant description page">
+  <selector url_path_tree="http://www.urbanspoon.com/r/" />
+  <example_url url="http://www.urbanspoon.com/r/114/875031/restaurant/College-Station/Christophers-World-Grill-Bryan" />
+  
+  <scalar name="title" xpath="" />
+  <scalar name="phone" xpath="" />
+  <scalar name="pic" xpath="" />
+  <scalar name="link" xpath="" />
+  <scalar name="rating" xpath="" />
+  <scalar name="price_range" xpath="" />
+  <scalar name="map" xpath="" />
+  <collection name="genres" xpath="">
+    <scalar name="title" xpath="" />
+    <scalar name="location" xpath="" />
+  </collection>
+</meta_metadata>
 ```
 
 The following key changes were made from the previous tutorial:
-* we use ''type'' instead of ''extends'', which means use that meta_metadata directly (in terms of its attributes and subfields) without defining any new fields;
-* for ''meta_metadata'', ''parser="xpath"'' means this object will use the XPath parser to extract the data from the raw HTML. When the data is presented as XML such as RSS or a web service API, direct binding (''parser="direct"'') can be used to directly map data to a XML tree;
-* added ''selector'' with attribute ''url_path_tree="http://www.urbanspoon.com/r/"'' - This is the URL path that all UrbanSpoon restaurant pages start with, therefore all pages with a mathcing URL path will be mapped to this ''meta_metadata'' object;
-* there are other ways for specifying URL pattern in a ''selector''. A ''url_stripped'' specifies the non-query part (the part before '?') in a URL. A ''url_regex'' allows using regular expression for URL pattern; an attribute ''domain'' will be needed together with ''url_regex'' for performance, e.g. ''domain="urbanspoon.com"''.
-* multiple ''selector'' is allowed if there is more than one way to select the same wrapper. 
+* Two new elements, ''selector'' and ''example_url'', are added. We will address them in this tutorial after explaining extraction rules.
+* Attribute ''type'' is used instead of ''extends'', which means using the data structure defined by that wrapper (<code>restaurant</code> in the example) directly and only (in terms of its attributes and fields), without defining any new fields. In other words, this wrapper does not define an actually new type; it is only reusing an existing type.
+* Attribute ''parser="xpath"'' means this wrapper will use the XPath parser to extract metadata from the raw HTML. When the data is presented as XML, such as RSS or a web service API, direct binding (''parser="direct"'') can be used to directly map XML tree to metadata;
 
-Note that when a ''meta_metadata'' is reusing another one directly through ''type'', one cannot define new fields, or use ''nested meta-metadata'' or ''generic fields'' in it. In those cases one will need to use ''extends'' to create a new type. We will talk about the two advanced topic later. 
+Note that when a wrapper is reusing another one directly through ''type'', one cannot define new fields, or use ''nested meta-metadata'' or ''generic fields'' in it. In those cases one will need to use ''extends'' to create a new type. We will talk about the two advanced topics later.
 
-Also note that there are now two new fields contained within ''genres''. Remember that ''genres'' was defined with ''child_type = document''. These are the fields from the ''document'' type that we will be using: ''title - String'' and ''location - ParsedURL'', to store the name of the food genre and a link to respective UrbanSpoon search page. 
-
-----------
+Also note that there are now two fields in ''genres''. Remember that ''genres'' was defined with ''child_type="compound_document"''. These are the fields from the ''compound_document'' type that we will be using, ''title - String'' and ''location - ParsedURL'', to store the name of the food genre and a link to the respective UrbanSpoon search page.
 
 ===XPath Expressions===
-If you are not familiar with XPath expressions please visit this [http://www.w3schools.com/xpath/default.asp tutorial]. 
+
+If you are not familiar with XPath expressions please visit [http://www.w3schools.com/xpath/default.asp this tutorial].
 
 We will look closely at the XPath for three distinct elements: ''title'', ''pic'', and ''genres''. 
 
 Using Firebug we can see that the restaurant's title in the HTML: 
 ```html
 <div class='hreview-aggregate' id='directory'>
-
- <div class='item'>
-
-
-<h1 class='page_title fn org'>Christopher's World Grill</h1> 
-… 
+  <div class='item'>
+  <h1 class='page_title fn org'>Christopher's World Grill</h1>
+  ...
 ```
 
-Therefore a correct XPath expression for extracting the restaurant title would be: 
-<pre>//div[@id='directory']/div/h1</pre>
+Therefore a correct XPath expression for extracting the restaurant title would be: <pre>//div[@id='directory']/div/h1</pre>
+
+; Strategy 1: Using the ''class'' and ''id'' attributes to precisely specify the piece of information you want.
+: Many websites uses meaningful ''class'' and ''id'' attributes to layout their web pages. Proper use of them can make your XPath expressions more accurate and succinct, and more possible to endure visual style changes made by the website.
 
 Now we will look at extracting an image source URL. 
 ```html
 <a href="/rph/114/875031/27276/college-station-christopher-s-world-grill-christopher-s-world-grill-photo">
-
-<img alt="Christopher's World Grill" height="130" src='/images/1/blank.gif' srcd="http://a1.urbancdn.com/w/s/ht/n1Pc0RahTuNJQK-130.jpg" width="130" />
+  <img alt="Christopher's World Grill" height="130" src='/images/1/blank.gif' srcd="http://a1.urbancdn.com/w/s/ht/n1Pc0RahTuNJQK-130.jpg" width="130" />
 </a>
 ```
 
-There are many images on the page and none of the 'div id's or 'class' names are very helpful. Instead of forming a path like the previous one I used xPather to help me deduce the correct expression: 
+There are many images on the page and none of the &lt;div&gt;'s ''class'' or ''id'' attributes are very helpful. Instead of forming a path like the previous one I used XPather to help me deduce the correct expression:
 <pre>
 //div[@id='aside']/div[@class='list photos']/ul[1]/li[1]/ div[@class='photo']/div[@class='image']/a/img/@srcd
 </pre> 
-Be sure when setting the XPath expressions for images to specifiy the ''src'' attribute. 
+Note the ''srcd'' attribute is what we really need.
 
-The last XPath we will explore will be for ''genres''. Because the ''genres'' field is collection the XPath will need to be for a list of nodes. 
-
-Looking through the HTML and using xPather I have formulated a correct expression.
+The last XPath we will explore will be for ''genres''. Because the ''genres'' field is a collection, the XPath will need to be for a list of nodes. Looking through the HTML and using XPather I have formulated a correct expression:
 <pre>
 //div[@id='secondary']/div[@class='cuisines']/fieldset/a 
 </pre>
-It returns three nodes, one for each of the listed genres. For each genre we want the name as a ''String'' and the link to its respective search page as a ''ParsedURL''. 
 
-The XPaths for ''title'' and ''location'' inside ''genres'' can be applied to the nodes marked by the expression for ''genres''. Or in other words, we can use relative XPaths for fields nested in a composite or collection field, though global XPaths are still allowed. Here these XPaths will be: 
+It returns three nodes, one for each of the listed genres.
+
+For each genre we want the name as a ''String'' and the link to its respective search page as a ''ParsedURL''. We can use relative XPaths for fields nested in a composite or collection field, though global XPaths are still allowed. Here these XPaths will be:
 <pre>
-./text() 
+./text()
+</pre>
 and
- ./@href
-</pre> 
-The XPath expressions for ''title'' and ''phone'' begin with the same sequence. We define a variable to store the common component of the XPath expressions to reduce repetition and assist maintenance. We use the ''def_var'' tag to define a variable of type ''node'' with the common XPath component. 
-```xml
-<def_var name="main_block" type="node" 
-xpath="./div/h1"  /> 
+<pre>
+./@href
+</pre>
 
-<def_var name="primary" type="node" 
-xpath="//div[@id='primary']"  />  
+The XPath expressions for ''title'' and ''phone'' begin with the same sequence (that is, the two nodes are inside a common parent node). We can define a variable to store the common component of the XPath expressions to reduce repetition and assist maintenance. We use the ''def_var'' tag to define a variable of type ''node'' with the common XPath component. 
+```xml
+<def_var name="main_block" type="node" xpath="//div[@id='center']/div[1]" />
 ```
 
-We can then reference this variable in the ''context_node'' attribute for ''title'' and ''phone'', and shorten the XPath expressions for these fields to contain only the unique ending. 
+We can then reference this variable in the ''context_node'' attribute for ''title'' and ''phone'', and shorten the XPath expressions for these fields to contain only the unique ending:
 ```xml
-<scalar name="title" context_node="main_block" 
-xpath="./div/h1"  /> 
-
-<scalar name="phone" context_node="primary" xpath="./h3"  />  
+<scalar name="title" context_node="main_block" xpath="./h1" />
+<scalar name="phone" context_node="main_block" xpath="./h3" />
 ```
 
-====''urban_spoon_restaurant meta_metadata'' object complete with XPath expressions:====
+Here shows the full wrapper:
 ```xml
-<meta_metadata_repository name="urban_spoon" package="ecologylab.semantics.generated.library.tutorial.urbanspoon" > 
-
-<meta_metadata name="urban_spoon_restaurant" type="restaurant" parser="xpath" comment="UrbanSpoon restaurant description page">
-
-
-<selector url_path_tree="http://www.urbanspoon.com/r/" /> 
-
-<def_var name="main_block" type="node" 
-xpath="//div[@id='directory']" /> 
-
-<def_var name="primary" type="node" 
-xpath="//div[@id='primary']" /> 
-
-<scalar name="title" context_node="main_block" 
-xpath="./div/h1" /> 
-
-<scalar name="phone" context_node="primary" xpath="./h3" /> 
-
-<scalar name="pic" xpath="//div[@id='aside']/
-div[@class='list photos']/ul[1]/li[1]/
-div[@class='photo']/div[@class='image']/a/img/@srcd"  /> 
-
-<scalar name="link" context_node="primary" xpath="./p[@class='website']/a[@class='ext']/@href"  /> 
-
-<scalar name="rating" xpath="//div[@id='vote_block']/
-div[@class='score up']/div[@class='number']/
-span[@class='digits percent-text rating average']" /> 
-
-<scalar name="price_range" xpath="//div[@id='secondary']/div[@class='menu']/fieldset/
-div[@class='price']/span[@class='pricerange']" /> 
-
-<scalar name="map" context_node="primary" xpath="./div[@class='address adr']/a[1]/@href" /> 
-
-<collection name="genres" xpath="//div[@id='secondary']/div[@class='cuisines']/fieldset/a" > 
-
-
-<scalar name="title" xpath="./text()" /> 
-
-<scalar name="location" xpath="./@href" /> 
-
-
-</collection> 
-
-
-</meta_metadata> 
-</meta_metadata_repository>
+<meta_metadata name="urban_spoon_restaurant" type="restaurant" parser="xpath"
+  comment="UrbanSpoon restaurant description page">
+  <selector url_path_tree="http://www.urbanspoon.com/r/" />
+  <example_url url="http://www.urbanspoon.com/r/114/875031/restaurant/College-Station/Christophers-World-Grill-Bryan" />
+  
+  <def_var name="main_block" type="node" xpath="//div[@id='center']/div[1]" />
+  
+  <scalar name="title" context_node="main_block" xpath="./h1" />
+  <scalar name="phone" context_node="primary" xpath="./h3" />
+  <scalar name="pic" xpath="//div[@id='aside']/div[@class='list photos']/ul[1]/li[1]/div[@class='photo']/div[@class='image']/a/img/@srcd" />
+  <scalar name="link" context_node="primary" xpath="./p[@class='website']/a[@class='ext']/@href" />
+  <scalar name="rating" xpath="//div[@id='vote_block']/div[@class='score up']/div[@class='number']/span[@class='digits percent-text rating average']" />
+  <scalar name="price_range" xpath="//div[@id='secondary']/div[@class='menu']/fieldset/div[@class='price']/span[@class='pricerange']" />
+  <scalar name="map" context_node="primary" xpath="./div[@class='address adr']/a[1]/@href" />
+  <collection name="genres" xpath="//div[@id='secondary']/div[@class='cuisines']/fieldset/a">
+    <scalar name="title" xpath="./text()" />
+    <scalar name="location" xpath="./@href" />
+  </collection>
+</meta_metadata>
 ```
 
-Note that XPaths may need change because websites may update their layout. 
+Note that XPaths may need change because websites may update their layout.
 
+==Using Selectors==
+
+There is still a problem unresolved: given that many wrappers in the repository, how BigSemantics knows which to use for a specific information resource?
+
+The solution is a delicate structure called ''selectors'' that helps BigSemantics automatically pick the appropriate wrapper for an input URL. The involving factors that BigSemantics considers to make this choice includes URL patterns, MIME types, and suffixes.
+
+One wrapper can have multiple selectors. If the input URL matches '''''any''''' of the selectors for a wrapper, the wrapper will be used.
+
+===Using URL Patterns===
+
+The most widely used selectors specify the URL pattern for information resources that a wrapper should handle. There are 3 types of patterns:
+
+; ''url_stripped''
+: This matches against the part of the URL without queries (the part before question mark).
+
+; ''url_path_tree''
+: This matches against the beginning part of the hierarchy in a URL. This has been used in the example with UrbanSpoon.
+
+; ''url_regex'' and ''url_regex_fragment''
+: These allow you to write a Regular Expression to match against the input URL. The former must match the whole input URL, while the latter can match a fragment of the input URL. When these are used, you must specify the ''domain'' attribute for the selector to limit matching for a specific domain, for performance considerations.
+
+When ''url_stripped'' or ''url_regex'' is used, the selector can use inner element ''param'' to further matches URL query parameters. For example:
+
+```xml
+<selector url_stripped="http://www.nsf.gov/awardsearch/advancedSearchResult">
+  <param name="PILastName" />
+</selector>
+```
+matches URLs with the specified trunk '''''and''''' with a parameter named "PILastName" in its query part.
+
+```xml
+<selector url_regex="https?://www.google.com/search\?.*" domain="google.com">
+  <param name="tbm" value="isch" />
+</selector>
+```
+matches URLs with the specified regular expression '''''and''''' with a parameter "tbm", whose value is "isch", in its query part.
+
+===Using MIME Type or Suffix===
+
+Selectors can also select by MIME types or suffixes. For example, the following selector matches common image formats:
+
+```xml
+<selector>
+  <mime_type>image/jpeg</mime_type>
+  <mime_type>image/png</mime_type>
+  <mime_type>image/gif</mime_type>
+  <mime_type>image/bmp</mime_type>
+  <suffix>jpg</suffix>
+  <suffix>jpeg</suffix>
+  <suffix>gif</suffix>
+  <suffix>png</suffix>
+  <suffix>bmp</suffix>
+</selector>
+```
+
+
+
+for now the XPaths will be left blank. The ''selector'' specifies how this meta-metadata is selected when parsing documents. In this tutorial, we use the ''url_path_tree'' attribute of selector to define a base URL path for all documents that will use this meta-metadata. 
+
+* Added ''selector'' with attribute ''url_path_tree="http://www.urbanspoon.com/r/"'' - This is the URL path that all UrbanSpoon restaurant pages start with, therefore all pages with a mathcing URL path will be mapped to this ''meta_metadata'' object;
+* there are other ways for specifying URL pattern in a ''selector''. A ''url_stripped'' specifies the non-query part (the part before '?') in a URL. A ''url_regex'' allows using regular expression for URL pattern; an attribute ''domain'' will be needed together with ''url_regex'' for performance, e.g. ''domain="urbanspoon.com"''.
+* multiple ''selector'' is allowed if there is more than one way to select the same wrapper. 
+
+==URL filtering==
+
+-----
 Now you've learned how to create data definitions (types, schemas, data models, or whatever you would like to call them) and attach extraction rules for specific information sources using meta-metadata. If you are a developer, you can now take a look at [[MetaMetadata#wiki-Code_Samples_for_Application_Developers | code samples]], especially the NewMmTest program to see if your wrappers work correctly. 
 
-The [[Meta-Metadata-Tutorial-on-Semantic-Actions | next part]] of the tutorial will explain how to use semantic actions to implement control flows on extracted metadata, and connect them to your own application. 
+
+The [[Tutorial-on-semantic-actions | next part]] of the tutorial will explain how to use semantic actions to implement control flows on extracted metadata, and connect them to your own application.
