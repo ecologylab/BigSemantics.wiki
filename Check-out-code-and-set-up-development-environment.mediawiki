@@ -42,7 +42,7 @@ For managing your GitHub repositories, we recommending using the [http://windows
 
 * In the folder, you should see subfolders including <code>BigSemanticsWrappers</code>, <code>BigSemanticsGeneratedClassesJava</code>, and <code>BigSemantics.GeneratedClassesJava</code>, as shown below.
 
-<img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/crossPlatformSemanticsLayout.png />
+<img src="https://raw.github.com/ecologylab/BigSemantics/master/BigSemanticsWrapperRepositoryFolderStructure.png" width="284" alt="Image showing the folder structure for the project BigSemanticsWrapperRepository" />
 
 ===Core Module===
 
