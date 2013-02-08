@@ -1,10 +1,30 @@
-====For the tutorials we will create a meta_metadata object for the site UrbanSpoon====
+==Overview==
 
-There are many different types of information pages on UrbanSpoon. When writing ''meta-metadata'' for a site it's best practice to start with the lowest level of information page and then work up. For that reason this object will be specifically for a UrbanSpoon [http://www.urbanspoon.com/r/114/875031/restaurant/College-Station/Christophers-World-Grill-Bryan restaurant information page]. 
+'''Wrappers''' conjoin information about different aspects of metadata: data structure, extraction rules, semantic actions, and presentation rules.
+
+BigSemantics comes with a repository of wrappers for popular websites, including Google Search, Amazon products, and IMDB movies. However, there are still millions of websites that are not addressed by the existing wrappers, and you may want to use semantic data from one of them. To do that, you can author new wrappers for the website.
+
+The process of writing a wrapper is usually iterative, adding pieces of information step by step: first determining what type to reuse and defining the data structure, then attaching extraction rules, then applying semantic actions and presentation rules if necessary. In this series of tutorials, we will go through this process and create a '''wrapper''' in the meta-metadata language for the site [http://www.urbanspoon.com UrbanSpoon].
+
+'''NOTE''': You may need to delete ''mmdrepository/powerUser/urbanSpoon.xml'' and ''mmdrepository/repositorySources/restaurant.xml'' to prevent some conflicts. After getting through the tutorials, you can use <code>git reset</code> to revert local changes to get them back.
+
+==Information Resources and Types==
+
+There are many different types of information pages on UrbanSpoon: pages for individual restaurants, pages for places, pages for user profiles, and so on.
+
+We call the data structure about a restaurant or a user profile as an '''information resource'''. It is essentially metadata about a real world entity, just like a library catalog for a real book. The difference between restaurants and user profiles is characterized by '''types''', that is, there could be a type for restaurants which includes restaurant name, genre, cuisines, and ratings, while there could be another type for user profiles which includes name, photos, favorites, and reviews.
+
+;Inheritance
+
+Information resource types are related to each other. Restaurants and hotels are different, yet sharing a lot of properties: location, price, service quality, reviews, and so on. Conceptually, either of them is a specific type of service; in other words, type "restaurant" and type "hotel" are both '''subtypes''' of type "service" which is associated with the common properties. The idea of inheritance roots here.
+
+Therefore, when creating a new wrapper, <u>the first step is to determine the ''information resource type'' that your wrapper will address, and which base type it can inherit from</u>. Determining the base type can help reuse fields already defined, and promote interoperability. For example, an application working with "service" can automatically work with "restaurant" or "hotel" since the latter two share common properties with "service".
+
+The best practice is to start with the lowest level of information page, and work up. For our example with UrbanSpoon, we will start with restaurant information pages such as [http://www.urbanspoon.com/r/114/875031/restaurant/College-Station/Christophers-World-Grill-Bryan this one]. 
+
+==Adding an Repository File==
 
 The first step is to create a new XML file for your meta-metadata definitions and place it in the ''mmdrepository/repositorySources'' package in the MetaMetadataRepository project. Alternatively, you can add your definitions to an existing file in that folder if one already exists for your information source. You will need to define a ''meta_metadata_repository'' tag as the root element of the new XML file. 
-
-'''NOTE''': You may need to delete ''mmdrepository/powerUser/urbanSpoon.xml'' and ''mmdrepository/repositorySources/restaurant.xml'' to prevent some conflicts. After getting through the tutorials, you can use SVN to revert local changes to get them back. 
 
 The tag must have the following attributes:
 * ''name'' -The name of the repository.
@@ -15,6 +35,8 @@ The tag must have the following attributes:
 
 </meta_metadata_repository> 
 ```
+
+==Adding a Meta-Metadata==
 
 Next, you will need to create a ''meta_metadata'' object. All other tags for this object will be nested inside this. The tag must have the following attributes: 
 * ''name'' - A unique name for the object.
@@ -36,7 +58,7 @@ Here we are defining a generic ''meta_metadata'' type for all kinds of restauran
 
 Because this is the generic restaurant class the ''parser attribute'' is excluded -- different sources may use different extraction methods. It will be added later when we create a ''meta_metadata'' object specific to UrbanSpoon. 
 
-------
+==Adding Fields==
 
 Now that the object is defined, we will create some information fields. These fields will be things like the name of the restaurant, its user rating, an image of the restaurant, etc. Fields are defined using one of three tags:
 * ''scalar'' for scalar fields, such as strings, integers, or URLs
