@@ -104,31 +104,7 @@ This ensures that the program has sufficient memory to run.
 
 ===C# (.NET, WinRT, Windows App Store)===
 
-'''This section is obsolete now.'''
-
-1. You will need Visual Studio 2010 + Service Package 1. Visual Studio 2010 can be obtained through MSDN Academic Alliance or Dreamspark if you are qualified. Service Package 1 can be downloaded [http://www.microsoft.com/download/en/details.aspx?id=23691 here].
-
-2. Install [http://www.microsoft.com/download/en/details.aspx?id=9983 Visual Studio Async CTP (SP1 Refresh)]. This extension enables language support for making asynchronous calls, and will be part of Visual Studio 2012.
-
-3. Install [http://www.microsoft.com/download/en/details.aspx?id=26716 Microsoft Surface 2.0 SDK and Runtime] (you may need to install [http://www.microsoft.com/download/en/details.aspx?id=20914 Microsoft XNA Framework Redistributable 4.0] which is required by Surface 2.0 SDK).
-
-4. Install [http://www.microsoft.com/download/en/details.aspx?id=10801 Microsoft Expression Blend SDK for .NET ]
-
-5. Click the solution file (.sln) in ''crossPlatformSemantics/CSharp'' to launch the workspace with Visual Studio. You should be able to see a list of projects in the solution.
-
-6. Build the solutions. <ins>If there is compilation error about Async CTP (SP1 Refresh), such as failing to recognize ''async'' as a keyword, follow this link to correct your Async CTP installation.</ins> Note that ''Windows Phone Dev Tools'' and ''VB for phone developers'' are optional depending on your needs for development. 
-
-Make sure that your ''csc.exe'', ''vbc.exe'', ''msvbide.dll'', ''AsyncCtpLibrary_Phone.dll'' are at least not older than listed in that article, if you do have the file. 
-
-If you still have problems, uninstall all <ins>Visual Studio related</ins> hotfixes and updates (Control Panel -> Uninstall a program -> View installed updates), and reinstall Async CTP (SP1 Refresh).
-
-7. Create your own application! Note to refer to relevant projects when needed (Visual Studio does not add references for you automatically, even the referred project is in the same solution).
-
-'''Special Tips on Debugging''': Visual Studio by default does not break when Common Language Runtime exceptions (such as NullPointerException or IndexOutOfRangeException). To make Visual Studio break correctly at the line in your code where such an error occurs, go to the ''Debug > Exceptions''. Ensure that the ''Common Language Runtime Exceptions'' is checked under the ''Thrown'' column.
-
-8. Add a reference to ''AsyncCtpLibrary.dll'' in your application. You will also need Awesomium related DLLs in project ''AwesomiumSharp''; you can automate copying these dependencies using Post-Build Event: Right click on project ''MmTest'', select ''Properties -> Build Events'', and copy the script into the same place in your project (see illustration below).
-<br>
-<img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/postBuildEvent.png /> <br>
+TBD
 
 ===JavaScript===
 
