@@ -92,4 +92,4 @@ Code samples can be found <a href="https://github.com/ecologylab/BigSemanticsJav
 
 ==Support==
 
-For general support, please contact us at <a href="mailto:&#109;&#101;&#116;&#97;&#109;&#101;&#116;&#97;&#100;&#97;&#116;&#97;&#64;&#103;&#111;&#111;&#103;&#108;&#101;&#103;&#114;&#111;&#117;&#112;&#115;&#46;&#99;&#111;&#109;">metametadata (at) googlegroups.com</a>.
+For general support, please contact us at '''mailto:&#109;&#101;&#116;&#97;&#109;&#101;&#116;&#97;&#100;&#97;&#116;&#97;&#64;&#103;&#111;&#111;&#103;&#108;&#101;&#103;&#114;&#111;&#117;&#112;&#115;&#46;&#99;&#111;&#109;'''.
