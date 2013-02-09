@@ -78,6 +78,8 @@ These tools are not necessary but we have found them helpful in authoring meta-m
 * [[Exchange semantic data across system boundaries]]
 * [[Use BigSemantics service]]
 
+Use [https://github.com/ecologylab/BigSemanticsWrapperRepository/pull/new/master Pull Requests] to share your wrappers to the world!
+
 ===Code Samples===
 
 Code samples can be found <a href="https://github.com/ecologylab/BigSemanticsJava/tree/master/BigSemanticsSDK/src/ecologylab/bigsemantics/example">in the <code>BigSemanticsSDK</code> project</a>.
