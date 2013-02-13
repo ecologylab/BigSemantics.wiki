@@ -24,7 +24,11 @@ The service features the following API by HTTP GET requests. For each request, &
 
 ===In-Context Expander (ICE)===
 
+[http://ecologylab.net/ice ICE] is a dynamic interface that visualizes expanding graph of metadata while maintaining the context for the user.
+
 ===Metadata Director's Cut===
+
+[http://ecologylab.net/research/simplGuide/metaMetadata/MDC/index.html Metadata Director's Cut] is an online tool that you can use to visualize metadata together with the wrapper that is used to extract it.
 
 ==Host your own BigSemantics service==
 
