@@ -6,18 +6,18 @@ The Interface Ecology Lab hosts a BigSemantics service at http://ecology-service
 
 ===API===
 
-The service features the following API by HTTP GET requests. For each request, <format> can be 'xml' for XML, 'json' for JSON, or 'jsonp' for JSONP (used with JavaScript). If the <format> is 'jsonp', the request can use another query parameter 'callback' as the name of the callback function.
+The service features the following API by HTTP GET requests. For each request, &lt;format&gt; can be 'xml' for XML, 'json' for JSON, or 'jsonp' for JSONP (used with JavaScript). If the &lt;format&gt; is 'jsonp', the request can use another query parameter &lt;callback as the name of the callback function.
 
-; http://ecology-service.cse.tamu.edu/BigSemanticsService/mmdrepository.<format>
+; http://ecology-service.cse.tamu.edu/BigSemanticsService/mmdrepository.&lt;format&gt;
 : Returns the whole wrapper repository as a single file, in the given format. Supported formats include XML (xml), JSON (json), and JSONP (jsonp) for use with JavaScript. The format support applies to other requests for the service, too. For example, http://ecology-service.cse.tamu.edu/BigSemanticsService/mmdrepository.xml will return the wrapper repository in XML.
 
-; http://ecology-service.cse.tamu.edu/BigSemanticsService/metametadata.<format>?name=<mmd_name>
-: Returns a wrapper by its name, as a <meta_metadata> object.
+; http://ecology-service.cse.tamu.edu/BigSemanticsService/metametadata.&lt;format&gt;?name=&lt;mmd_name&gt;
+: Returns a wrapper by its name, as a &lt;meta_metadata&gt; object.
 
-; http://ecology-service.cse.tamu.edu/BigSemanticsService/metametadata.<format>?url=<url>
-: Returns a wrapper that will be selected for the given URL, as a <meta_metadata> object.
+; http://ecology-service.cse.tamu.edu/BigSemanticsService/metametadata.&lt;format&gt;?url=&lt;url&gt;
+: Returns a wrapper that will be selected for the given URL, as a &lt;meta_metadata&gt; object.
 
-; http://ecology-service.cse.tamu.edu/BigSemanticsService/metadata.<format>?url=<url>
+; http://ecology-service.cse.tamu.edu/BigSemanticsService/metadata.&lt;format&gt;?url=&lt;url&gt;
 : Returns a metadata object that is extracted from the given URL using appropriate wrapper.
 
 ==Examples==
