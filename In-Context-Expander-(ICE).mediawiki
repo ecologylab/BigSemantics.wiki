@@ -1,12 +1,14 @@
 ==Overview==
 
+<u>''[http://ecologylab.net/research/simplGuide/metaMetadata/ICE/ Try ICE]''</u>
+
+<u>''[http://ecologylab.net/research/simplGuide/metaMetadata/MDC/ Try Metadata Director's Cut]''</u>
+
 ICE is a novel interface that allows you to visualize [[Home#wiki-Principles|metadata]] from supported websites dynamically. By clicking on the plus sign (+), it also allows you to expand connected metadata in place without navigating to the page.
 
-'''''[http://ecologylab.net/research/simplGuide/metaMetadata/ICE/ Try ICE online]'''''
-
-'''''[http://ecologylab.net/research/simplGuide/metaMetadata/MDC/ Try Metadata Director's Cut online]'''''
-
 ==Getting Started with ICE==
+
+[http://ecologylab.net/research/simplGuide/metaMetadata/ICE/ ICE] is easy to use.
 
 For example, [http://ecologylab.net/research/simplGuide/metaMetadata/ICE/?url=http://www.imdb.com/title/tt0454876/ this link] allows you to see the metadata for the movie ''Life of Pi'' from IMDb. It shows information about the movie such as title, abstract, ratings, and cast. Clicking on the plus sign will cause ICE to bring in connected metadata, such as information about one of the movie's cast. Such expansion of metadata can be applied again, for example, to find movies that one actor or actress was starred in.
 
@@ -20,7 +22,7 @@ The above examples highlight some features of ICE:
 
 ==Metadata Director's Cut==
 
-Get a behind-the-scene look at the inner workings of meta-metadata and ICE with the Metadata Director's Cut. For any URL, view the meta-metadata wrapper, extracted metadata, and ICE visualization all in one page.
+Get a behind-the-scene look at the inner workings of meta-metadata and ICE with the [http://ecologylab.net/research/simplGuide/metaMetadata/MDC/ Metadata Director's Cut]. For any URL, view the meta-metadata wrapper, extracted metadata, and ICE visualization all in one page.
 
 '''Examples:'''
 
