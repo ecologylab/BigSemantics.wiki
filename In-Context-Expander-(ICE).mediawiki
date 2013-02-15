@@ -2,12 +2,10 @@ ICE is a JavaScript library for visualizing and interacting with meta-metadata t
 
 [https://github.com/ecologylab/BigSemanticsJavaScript View the Github project]
 
-===Metadata Director's Cut===
+===Metadata Director's Cut ICE Examples===
 
 Get a behind-the-scene look at the inner workings of meta-metadata and ICE with the Metadata Director's Cut. For any URL view the meta-metadata wrapper, extracted metadata, and ICE visualization all in one page.
 
-
-==ICE Examples==
 [http://ecologylab.net/research/simplGuide/metaMetadata/MDC/index.html?url=http://en.wikipedia.org/wiki/Red_panda Wikipedia Page]
 
 [http://ecologylab.net/research/simplGuide/metaMetadata/MDC/index.html?url=http://www.amazon.com/Aurora-Plush-Babies-Baby-Panda/dp/B000N1NDHI/ref=sr_1_1?ie=UTF8&qid=1360965894&sr=8-1&keywords=pandas Amazon Product]
