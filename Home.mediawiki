@@ -20,6 +20,8 @@ Here is an incomplete list of scenarios where you will find BigSemantics useful:
 
 * ...
 
+===In-Context Expander===
+
 ==Principles==
 
 ;Meta? Meta? Data?
