@@ -60,7 +60,7 @@ You may want to make sure that you are using the <a href="#Conventional_Folder_L
 
 Make sure that JDK 1.6 or greater is installed (see Section <a href="#Core_Module">Core Module</a>).
 
-A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse]. Some parts of the tutorials will be Eclipse specific.
+A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). We also use Maven to manage dependencies for some projects, therefore you will need [http://eclipse.org/m2e/ m2e] for integrating Maven with Eclipse. Some parts of the tutorials will be Eclipse specific.
 
 To set up a Java development environment for BigSemantics, you will need to create 2 '''workspaces''' for the 2 GitHub repositories you cloned in the last section. Each workspace groups several related '''projects''' together.
 
