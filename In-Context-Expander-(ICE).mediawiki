@@ -1,8 +1,8 @@
+<span style="font-size: x-large"><u>'''''[http://ecologylab.net/research/simplGuide/metaMetadata/ICE/ Try ICE]'''''</u></span>
+
+<span style="font-size: x-large"><u>''[http://ecologylab.net/research/simplGuide/metaMetadata/MDC/ Try Metadata Director's Cut]''</u></span>
+
 ==Overview==
-
-<u>''[http://ecologylab.net/research/simplGuide/metaMetadata/ICE/ Try ICE]''</u>
-
-<u>''[http://ecologylab.net/research/simplGuide/metaMetadata/MDC/ Try Metadata Director's Cut]''</u>
 
 ICE is a novel interface that allows you to visualize [[Home#wiki-Principles|metadata]] from supported websites dynamically. By clicking on the plus sign (+), it also allows you to expand connected metadata in place without navigating to the page.
 
