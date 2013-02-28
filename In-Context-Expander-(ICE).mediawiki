@@ -1,6 +1,7 @@
+
 <span style="font-size: x-large"><u>'''''[http://ecologylab.net/research/simplGuide/metaMetadata/ICE/ Try ICE]'''''</u></span>
 
-<span style="font-size: x-large"><u>''[http://ecologylab.net/research/simplGuide/metaMetadata/MDC/ Try Metadata Director's Cut]''</u></span>
+<span style="font-size: x-large"><u>'''''[http://ecologylab.net/research/simplGuide/metaMetadata/MDC/ Try Metadata Director's Cut]'''''</u></span>
 
 ==Overview==
 
