@@ -2,15 +2,33 @@
 
 '''BigSemantics''' is a language and architecture for defining, extracting, manipulating, exchanging, and presenting '''metadata''' on the web in desktop, mobile, and cloud applications. With BigSemantics, developers and other curators author application-independent, reusable '''wrappers''', in the '''meta-metadata''' language, that enable the extraction and processing of metadata from any information source that publishes templated HTML or XML documents. The architecture, implemented as open source software, is designed to facilitate operation and presentation of metadata in diverse collection representation applications, including information collection / visualization tools, web crawlers, automatic metadata extraction systems, search engines, and digital library repositories. BigSemantics comes with a large, yet growing repository of wrappers, supporting a wide range of commonly used web sites and services.
 
-;Meta? Meta? Data?
+===Meta? Meta? Data?===
 
 '''Metadata''' is defined as data about data. Suppose you had a library of music as a data set. The songs themselves would be considered data. Things such as genre and artist would be considered metadata because they are information about the data. Each individual piece of information, such as genre or artist, is often referred to as a '''property''' or a '''field'''. Metadata is also referred to as 'semantic data'.
 
-'''Meta-metadata''' refers to the language that BigSemantics uses to define metadata structure, how it should be extracted and presented, and what actions need to be performed on extracted metadata. In BigSemantics, metadata structure definitions, rules, and actions, written in the meta-metadata language, are organized in code blocks called '''wrappers'''. Wrappers connect different modules of BigSemantics together. The meta-metadata processing module loads and parses wrappers. The extraction module extracts metadata from web pages using extraction rules embedded in wrappers. The compiler converts wrappers into programming language classes for convenience use of extracted metadata in program.
+'''Meta-metadata''' refers to the language that BigSemantics uses to define metadata structure, how it should be extracted and presented, and what actions need to be performed on extracted metadata. In BigSemantics, metadata structure definitions, rules, and actions, written in the meta-metadata language, are organized in code blocks called '''wrappers'''.
 
-Our methodology is different from, yet inter-operable with, semantic web techniques such as RDF in that BigSemantics is designed to address ''the whole metadata life-cycle'', facilitating metadata schema definition, representation, extraction, and presentation. In contrast, RDF only addresses schema definition and metadata representation; however producing and consuming RDF can be non-trivial.
+===How it works===
 
-Another strength of BigSemantics is the wide range and high heterogeneity of web sites and services it supports, and its ability to scale up to many other web sites and services. BigSemantics comes with a repository of wrappers supporting many commonly used web sites and services, such as Google Search, Amazon products, and IMDb. The size of the repository is still growing. The selector and URL filtering support allows you to easily specify how wrappers should be applied to web sites and services.
+BigSemantics addresses different stages of '''the whole life-cycle of metadata''': data structure definition, information extraction, presentation, and actions. In contrast, RDF only addresses schema definition and metadata representation; however other stages such as producing and consuming RDF can be non-trivial.
+
+<img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/meta-metadataPipeline5-1.png />
+
+;Metadata Definition
+: Using BigSemantics begins with authoring wrappers in the meta-metadata language, first to specify the data structures that internally represent a particular type of metadata. This structure consists of a set of field declarations. The structures are strongly typed, and may be nested, as per the needs of use. Structure re-use, as in object-oriented programming, is also possible, so that the artist description above could be used both for musicians and, say, also for actors.
+
+;Information Extraction
+: Information extraction describes how to populate instances of metadata from information sources. Thus, we can specify patterns, using XPath and regular expressions, for saying just how to extract the musician info from an MTV artist page.
+
+;Semantic Actions
+: Semantic actions are the tasks to perform with the now processed information. Using these actions you can perform "bridge functions," which connect to the collection representation applications, such as to gather and crawl links, and present information to the user. You can also specify control structures, as in a typical programming language.
+
+;Presentation
+: Presentation rules enable specifying CSS styles for particular fields, the order they are displayed in, whether some fields are hidden, and whether some serve as navigation links.
+
+===Wrapper Repository===
+
+Another strength of BigSemantics is the '''wide range and high heterogeneity''' of web sites and services it supports, and its '''ability to scale up''' to many other web sites and services. BigSemantics comes with a repository of wrappers supporting many commonly used web sites and services, such as Google Search, Amazon products, and IMDb. The size of the repository is still growing. The selector and URL filtering support allows you to easily specify how wrappers should be applied to web sites and services.
 
 ===Research===
 
@@ -59,24 +77,6 @@ These tools are not necessary but we have found them helpful in authoring meta-m
 * Use [http://www.mozilla.org/en-US/firefox/new/ Firefox].
 * Download and use the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] Firefox plugin to help identify the parts of the HTML code which contain the information you need.
 * Use [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] or [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug] plugin to identify, write, and verify XPath expression on the target page. 
-
-===Overview===
-
-BigSemantics addresses different stages of the life cycle of metadata: data structure definition, information extraction, semantic actions, and presentation:
-
-<img src=http://ecologylab.net/research/simplGuide/metaMetadata/images/meta-metadataPipeline5-1.png />
-
-;Metadata Definition
-: Using BigSemantics begins with authoring '''wrappers''' in the meta-metadata language, first to specify the data structures that internally represent a particular type of metadata. This structure consists of a set of field declarations. The structures are strongly typed, and may be nested, as per the needs of use. Structure re-use, as in object-oriented programming, is also possible, so that the artist description above could be used both for musicians and, say, also for actors.
-
-;Information Extraction
-: Information extraction describes how to populate instances of metadata from information sources. Thus, we can specify patterns, using XPath and regular expressions, for saying just how to extract the musician info from an MTV artist page.
-
-;Semantic Actions
-: Semantic actions are the tasks to perform with the now processed information. Using these actions you can perform "bridge functions," which connect to the collection representation applications, such as to gather and crawl links, and present information to the user. You can also specify control structures, as in a typical programming language.
-
-;Presentation
-: Presentation rules enable specifying CSS styles for particular fields, the order they are displayed in, whether some fields are hidden, and whether some serve as navigation links.
 
 ===Tutorials===
 
