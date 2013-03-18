@@ -4,6 +4,20 @@
 
 BigSemantics enables authoring application independent, reusable '''wrappers''' that enable the extraction and processing of '''metadata''' from any information source that publishes HTML or XML in a consistent form. The architecture, implemented as open source software, is designed to facilitate utilizing these semantic data in diverse collection representation applications, including information visualization and personal information management tools, web crawlers, automatic metadata extraction systems, search engines, and digital library repositories.
 
+;Meta? Meta? Data?
+
+'''Metadata''' is defined as data about data. Suppose you had a library of music as a data set. The songs themselves would be considered data. Things such as genre and artist would be considered metadata because they are information about the data. Each individual piece of information, such as genre or artist, is often referred to as a '''property''' or a '''field'''.
+
+In this sense, '''meta-metadata''' generally refers to data about metadata. In the above example, information that describes the metadata fields, what their types are, and how to extract their values from sources (say, an Amazon or a MTV page), constitutes meta-metadata. Note that artist, itself, could be a multi-field object, including first name, last name, home town, biography, influences, and MySpace page.
+
+In BigSemantics, we use '''meta-metadata''' to refer to the specific language that is used to describe metadata. We use the meta-metadata language to define data structures and specify retrieval methods for collecting information off the web. The code blocks written in meta-metadata are called '''wrappers'''.
+
+Wrappers connect different modules of BigSemantics together. The meta-metadata processing module loads and understands wrappers written in the meta-metadata language. The parsing and extraction module extracts semantic data from web pages using extraction rules embedded in wrappers. The compiler converts wrappers into programming language classes for convenience use of extracted semantic data in program.
+
+===Research===
+
+For publications related to BigSemantics (previously known as meta-metadata), see [http://ecologylab.net/research/simplGuide/metaMetadata/index.html our research page].
+
 ==Scenarios==
 
 Here is an incomplete list of scenarios where you will find BigSemantics useful:
@@ -27,22 +41,6 @@ Here is an incomplete list of scenarios where you will find BigSemantics useful:
 An improved version of ICE, which we call [[In-Context-Expander-(ICE)#wiki-Metadata_Directors_Cut|Metadata Director's Cut]], allows you to also see the wrapper and structure of extracted semantic data. '''It's a great way of getting a feel of what BigSemantics can do for you.'''
 
 For the code of and development with ICE, see [https://github.com/ecologylab/BigSemanticsJavaScript <code>BigSemanticsJavaScript</code>].
-
-==Principles==
-
-;Meta? Meta? Data?
-
-'''Metadata''' is defined as data about data. Suppose you had a library of music as a data set. The songs themselves would be considered data. Things such as genre and artist would be considered metadata because they are information about the data. Each individual piece of information, such as genre or artist, is often referred to as a '''property''' or a '''field'''.
-
-In this sense, '''meta-metadata''' generally refers to data about metadata. In the above example, information that describes the metadata fields, what their types are, and how to extract their values from sources (say, an Amazon or a MTV page), constitutes meta-metadata. Note that artist, itself, could be a multi-field object, including first name, last name, home town, biography, influences, and MySpace page.
-
-In BigSemantics, we use '''meta-metadata''' to refer to the specific language that is used to describe metadata. We use the meta-metadata language to define data structures and specify retrieval methods for collecting information off the web. The code blocks written in meta-metadata are called '''wrappers'''.
-
-Wrappers connect different modules of BigSemantics together. The meta-metadata processing module loads and understands wrappers written in the meta-metadata language. The parsing and extraction module extracts semantic data from web pages using extraction rules embedded in wrappers. The compiler converts wrappers into programming language classes for convenience use of extracted semantic data in program.
-
-===Research===
-
-For publications related to BigSemantics (previously known as meta-metadata), see [http://ecologylab.net/research/simplGuide/metaMetadata/index.html our research page].
 
 ==Getting Started==
 
