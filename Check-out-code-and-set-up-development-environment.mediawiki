@@ -13,74 +13,77 @@ To set up your environment:
 BigSemantics consists of different components written in different languages. To avoid verbose configurations, we use a conventional folder layout that we recommend you conform:
 
 <pre>
-/GitHub (or any other folder)
+/GitHub (or any other folder as the root container)
     /BigSemanticsWrapperRepository
+        /BigSemanticsWrappers
+        /BigSemanticsGeneratedClassesJava
+        ...
     /BigSemanticsJava
+        /BigSemanticsCore
+        /BigSemanticsCybernekoWrapper
+        /BigSemanticsSDK
+        ...
     /BigSemanticsCSharp
+        /Ecologylab.Semantics
+        /Ecologylab.Semantics.DotNet
+        /Ecologylab.Semantics.Test
     /BigSemanticsService
+        /BigSemanticsService
+        /DownloaderInstance
+        ...
     /BigSemanticsJavaScript
 </pre>
 
 You may not use all the components shown above, but making sure that the components you do use are in that layout will help development.
 
-==Steps==
+For each component, you may need to '''fork''' the corresponding project on GitHub first, if you want to make modifications.
 
-===Wrapper Repository===
+==Detailed Steps==
 
-Since the Interface Ecology Lab hosts its projects on GitHub, you'll first need to fork the <code>BigSemanticsWrapperRepository</code> from the [https://github.com/ecologylab/BigSemanticsWrapperRepository repository page].
-This creates your own personal fork of the <code>BigSemanticsWrapperRepository</code> project.
-
-For managing your GitHub repositories, we recommending using the [http://windows.github.com official GitHub application for Windows] or [http://mac.github.com for Mac].
-
-* Open the GitHub application and login. You'll then be able to see all your GitHub repositories.
-
-* Select the <code>BigSemanticsWrapperRepository</code> repository and click "Clone".
-
-* Let the application clone the repository to your machine.
-
-* When the clone is finished, you can right-click on the repository and click "View in Explorer" to view all the files.
-
-* In the folder, you should see subfolders including <code>BigSemanticsWrappers</code>, <code>BigSemanticsGeneratedClassesJava</code>, and <code>BigSemantics.GeneratedClassesJava</code>, as shown below.
-
-<img src="https://raw.github.com/ecologylab/BigSemantics/master/BigSemanticsWrapperRepositoryFolderStructure.png" width="284" alt="Image showing the folder structure for the project BigSemanticsWrapperRepository" />
-
-===Core Module===
+We use Git to manage our code. To manage your GitHub repositories, you can use any git client based on your preferences, including the git command in console, and the [http://windows.github.com official GitHub application for Windows] or [http://mac.github.com for Mac].
 
 BigSemantics requires ''Java SE 1.6 development environment (JDK 1.6)'' or greater. Download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page].
 
-After installing JDK, you'll need to fork the <code>BigSemanticsJava</code> from the [https://github.com/ecologylab/BigSemanticsJava repository page]. Similarly, this creates your own personal fork of the <code>BigSemanticsJava</code> project.
+===Fork and Clone the Wrapper Repository===
 
-Then, in the GitHub application on your computer, clone <code>BigSemanticsJava</code> to your local machine for development.
+* Fork the <code>BigSemanticsWrapperRepository</code> project from [https://github.com/ecologylab/BigSemanticsWrapperRepository this page].
+This creates your own personal fork of the <code>BigSemanticsWrapperRepository</code> project, so that you can author new wrappers or modify existing wrappers, and commit and push your changes.
 
-You may want to make sure that you are using the <a href="#Conventional_Folder_Layout">conventional folder layout</a>.
+* Clone the forked <code>BigSemanticsWrapperRepository</code> project to your local machine.
 
-===Java (Java SE/EE, Android)===
+** In command line, this can be done by <code># git clone https://github.com/<your_username>/BigSemanticsWrapperRepository</code>.
+
+** In the GitHub application, you can do this by right clicking the <code>BigSemanticsWrapperRepository</code> repository and selecting "Clone". When the cloning is finished, you can right-click on the repository and click "View in Explorer" to view all the files.
+
+* In the cloned folder, you should see subfolders including <code>BigSemanticsWrappers</code>, <code>BigSemanticsGeneratedClassesJava</code>, and <code>BigSemantics.GeneratedClassesJava</code>.
+
+===Clone the Core Modules===
+
+* If you are developing on BigSemantics itself, you will need to fork the <code>BigSemanticsJava</code> from the [https://github.com/ecologylab/BigSemanticsJava repository page]. You do NOT need to fork the project if you are just using existing wrappers, or authoring new wrappers without touching the BigSemantics Java code.
+
+* Clone the (original or forked) <code>BigSemanticsJava</code> project from GitHub. You may want to make sure that you are using the <a href="#Conventional_Folder_Layout">conventional folder layout</a>.
+
+===Building a Java (Java SE/EE, Android) Development Environment===
 
 '''''Currently, we recommend that all developers working with BigSemantics set up a Java development environment. This may be unnecessary in the near future as we improve the development toolset for BigSemantics.'''''
 
-Make sure that JDK 1.6 or greater is installed (see Section <a href="#Core_Module">Core Module</a>).
+Make sure that JDK 1.6 or greater is installed.
 
-A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). We also use Maven to manage dependencies for some projects, therefore you will need [http://eclipse.org/m2e/ m2e] for integrating Maven with Eclipse. Some parts of the tutorials will be Eclipse specific.
+A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). We also use '''Maven''' to manage dependencies for some projects, therefore you will need [http://eclipse.org/m2e/ m2e] for integrating Maven with Eclipse. Some parts of the tutorials will be Eclipse specific.
 
-To set up a Java development environment for BigSemantics, you will need to create 2 '''workspaces''' for the 2 GitHub repositories you cloned in the last section. Each workspace groups several related '''projects''' together.
+To set up a Java development environment for BigSemantics:
 
-* Start Eclipse, and choose a folder as the workspace for <code>BigSemanticsJava</code>. It can be the <code>BigSemanticsJava</code> folder you cloned, but it is not required.
+* Start Eclipse, and choose a folder as the workspace for BigSemantics.
 
 * Select ''File'' -> ''Import'', and then select ''Existing Projects into Workspace'' from ''General'' in the tree view. Then click ''Next''.
 
-* In the dialog, choose ''Select root directory'', and use ''Browse'' to select the <code>BigSemanticsJava</code> folder you cloned from GitHub. Several projects should then be listed below. If you are developing with Java SE/EE, select <code>BigSemanticsSunSpecifics</code> but not <code>BigSemanticsAndroidSpecifics</code>; if you are developing with Android, select <code>BigSemanticsAndroidSpecifics</code> but not <code>BigSemanticsSunSpecifics</code>. Then click ''Finish''.
+* In the dialog, choose ''Select root directory'', and use ''Browse'' to select the 
+<code>BigSemanticsWrapperRepository</code> folder you cloned from GitHub. Modules in that folder should be listed, including <code>BigSemanticsWrappers</code> and <code>BigSemanticsGeneratedClasses</code>. Select them and click ''Finish''.
+
+* Similarly, import existing projects in the <code>BigSemanticsJava</code> folder you cloned from GitHub.
+If you are developing with Java SE/EE, select <code>BigSemanticsSunSpecifics</code> but deselect <code>BigSemanticsAndroidSpecifics</code>; if you are developing with Android, select <code>BigSemanticsAndroidSpecifics</code> but deselect <code>BigSemanticsSunSpecifics</code>. Then click ''Finish''.
 
 * Wait for a few seconds for the workspace to compile. Now your Eclipse workspace should compile (no red 'x' or exclamatory mark in Package Explorer).
-
-The next step is to create a workspace for <code>BigSemanticsWrapperRepository</code> too:
-
-* In Eclipse, select ''File'' -> ''Switch Workspace'' -> ''Other'', and select another folder as the workspace for <code>BigSemanticsWrapperRepository</code>. You can also launch another instance of Eclipse to do so. Again, it can be the <code>BigSemanticsWrapperRepository</code> you cloned, but it is not required.
-
-* Similarly, import all existing projects in <code>BigSemanticsWrapperRepository</code> folder you cloned from GitHub.
-
-* Import the <code>BigSemanticsCore</code> project in the <code>BigSemanticsJava</code> folder you cloned from GitHub into this workspace, too.
-
-* Wait for a few seconds for the workspace to compile. It should show no red 'x' or exclamatory mark in Package Explorer.
 
 '''''Now let's try BigSemantics for the first time:'''''
 
@@ -102,10 +105,10 @@ Remember to keep the VM arguments (arguments to the Java Virtual Machine) as:
 
 This ensures that the program has sufficient memory to run.
 
-===C# (.NET, WinRT, Windows App Store)===
+===Building a C# (.NET, WinRT, Windows App Store) Development Environment===
 
 TBD
 
-===JavaScript===
+===Building a JavaScript Development Environment===
 
 TBD
