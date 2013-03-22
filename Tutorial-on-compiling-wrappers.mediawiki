@@ -10,10 +10,12 @@ For your convenience, two launch files have been added to the project (the [[Che
 
 You can launch these shortcuts from Eclipse by right clicking it and select Run, as shown below:
 
-<img src="https://raw.github.com/ecologylab/BigSemantics/master/BigSemanticsRunCompiler.png" />
+<img src="https://raw.github.com/ecologylab/BigSemantics/wiki_assets/BigSemanticsRunCompiler.png" />
 
 The compiler generates metadata class declarations in default locations:
 * For Java, it is the ''BigSemanticsGeneratedClassesJava'' project.
 * For C#, it is the ''BigSemantics.GeneratedClassesCSharp'' project.
+
+'''After running the compiler, you need to run the Ant file (<code>build.xml</code>) in project <code>BigSemanticsGeneratedClassesJava</code>, to generate necessary jar files. For the Ant file to run correctly, you need a JDK installed; if you have both a JDK and a JRE installed, you should run the Ant file with the JDK provided runtime.'''
 
 The compiler may also generate classes into the ''BigSemanticsCore'' project, but that should only happen when you modify primitive meta-metadata types, which in most cases you should not need to change.
