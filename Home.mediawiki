@@ -32,6 +32,8 @@ BigSemantics addresses different stages of '''the whole life-cycle of metadata''
 
 Another strength of BigSemantics is the '''wide range and high heterogeneity''' of web sites and services it supports, and its '''ability to scale up''' to many other web sites and services. BigSemantics comes with a repository of wrappers supporting many commonly used web sites and services, such as Google Search, Amazon products, and IMDb. The size of the repository is still growing. The selector and URL filtering support allows you to easily specify how wrappers should be applied to web sites and services.
 
+The [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project on GitHub contains existing wrappers and mapping classes in different languages.
+
 ===Research===
 
 For publications related to BigSemantics (previously known as meta-metadata), see [http://ecologylab.net/research/simplGuide/metaMetadata/index.html our research page].
