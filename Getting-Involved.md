@@ -1,3 +1,5 @@
+Get involved with BigSemantics with the following ways:
+
 # Community
 
 Browse the [BigSemantics developer group](http://groups.google.com/group/bigsemantics) and [subscribe here](http://groups.google.com/group/bigsemantics/subscribe).
