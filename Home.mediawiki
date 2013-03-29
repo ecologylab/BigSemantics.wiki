@@ -78,9 +78,10 @@ For the code of and development with ICE, see [https://github.com/ecologylab/Big
 
 These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions:
 
-* Use [http://www.mozilla.org/en-US/firefox/new/ Firefox].
-* Download and use the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] Firefox plugin to help identify the parts of the HTML code which contain the information you need.
-* Use [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] or [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug] plugin to identify, write, and verify XPath expression on the target page. 
+* If you use [https://www.google.com/intl/en/chrome/browser/ Google Chrome], we recommend using its built-in Developer Tools (accessible from menu).
+** For XPath authoring, we recommend using <code>$x("XPATH-EXPRESSION-HERE")</code> in its JavaScript console, or the [https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl XPath Helper] extension.
+* If you use [http://www.mozilla.org/en-US/firefox/new/ Firefox], we recommend the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] add-on to help identify the parts of the HTML code which contain the information you need.
+** For XPath authoring, use [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] or [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug]. 
 
 ===Tutorials===
 
