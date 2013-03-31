@@ -10,7 +10,7 @@ For your convenience, two launch files have been added to the project (the [[Che
 
 You can launch these shortcuts from Eclipse by right clicking it and select Run, as shown below:
 
-<img src="https://raw.github.com/ecologylab/BigSemantics/wiki_assets/BigSemanticsRunCompiler.png" />
+[[https://raw.github.com/ecologylab/BigSemantics/wiki_assets/BigSemanticsRunCompiler.png|width=700px]]
 
 The compiler generates metadata class declarations in default locations:
 * For Java, it is the ''BigSemanticsGeneratedClassesJava'' project.
