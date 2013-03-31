@@ -16,6 +16,11 @@ The compiler generates metadata class declarations in default locations:
 * For Java, it is the ''BigSemanticsGeneratedClassesJava'' project.
 * For C#, it is the ''BigSemantics.GeneratedClassesCSharp'' project.
 
-'''After running the compiler, you need to run the Ant file (<code>build.xml</code>) in project <code>BigSemanticsGeneratedClassesJava</code>, to generate necessary jar files. For the Ant file to run correctly, you need a JDK installed; if you have both a JDK and a JRE installed, you should run the Ant file with the JDK provided runtime.'''
+'''After running the compiler, you need to run the following Ant scripts to generate or update necessary jar files:'''
+# '''Run the Ant file (<code>build.xml</code>) in project <code>BigSemanticsWrappers</code>;'''
+# '''Run the Ant file (<code>build.xml</code>) in project <code>BigSemanticsGeneratedClassesJava</code>.'''
+'''For the Ant file to run correctly, you need a JDK installed; if you have both a JDK and a JRE installed, you should run the Ant script with the JDK provided runtime.'''
 
-The compiler may also generate classes into the ''BigSemanticsCore'' project, but that should only happen when you modify primitive meta-metadata types, which in most cases you should not need to change.
+As we are moving to a better structure and tool chain, you will not need to do the above steps in the near future.
+
+The compiler may also generate classes into the ''BigSemanticsCore'' project, but that should only happen when you modify primitive meta-metadata types, which in most cases you should not do.
