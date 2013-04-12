@@ -63,9 +63,11 @@ This creates your own personal fork of the <code>BigSemanticsWrapperRepository</
 
 ===Clone the Core Modules===
 
-* If you are developing on BigSemantics itself, you will need to fork the <code>BigSemanticsJava</code> from the [https://github.com/ecologylab/BigSemanticsJava repository page]. You do NOT need to fork the project if you are just using existing wrappers, or authoring new wrappers without touching the BigSemantics Java code.
+This includes the following two steps:
 
-* Clone the (original or forked) <code>BigSemanticsJava</code> project from GitHub. You may want to make sure that you are using the <a href="#Conventional_Folder_Layout">conventional folder layout</a>.
+* Fork the <code>BigSemanticsJava</code> from the [https://github.com/ecologylab/BigSemanticsJava repository page], if you are developing on BigSemantics itself. ''You do NOT need to fork the project if you are just using existing wrappers, or authoring new wrappers without touching the BigSemantics Java code.''
+
+* '''No matter if you forked BigSemanticsJava, clone the (original or forked) <code>BigSemanticsJava</code> project from GitHub.''' You may want to make sure that you are using the <a href="#Conventional_Folder_Layout">conventional folder layout</a>.
 
 ===Building a Java (Java SE/EE, Android) Development Environment===
 
