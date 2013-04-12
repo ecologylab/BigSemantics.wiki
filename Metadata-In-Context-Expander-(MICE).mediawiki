@@ -9,14 +9,14 @@ MICE is a novel interface that allows you to visualize [[Home#wiki-Principles|me
 
 [http://ecologylab.net/research/bigsemantics/MICE/ MICE] is easy to use.
 
-For example, [http://ecologylab.net/research/bigsemantics/MICE/?url=http://www.imdb.com/title/tt0454876/ this link] allows you to see the metadata for the movie ''Life of Pi'' from IMDb. It shows information about the movie such as title, abstract, ratings, and cast. Clicking on the plus sign will cause ICE to bring in connected metadata, such as information about one of the movie's cast. Such expansion of metadata can be applied again, for example, to find movies that one actor or actress was starred in.
+For example, [http://ecologylab.net/research/bigsemantics/MICE/?url=http://www.imdb.com/title/tt0454876/ this link] allows you to see the metadata for the movie ''Life of Pi'' from IMDb. It shows information about the movie such as title, abstract, ratings, and cast. Clicking on the plus sign will cause MICE to bring in connected metadata, such as information about one of the movie's cast. Such expansion of metadata can be applied again, for example, to find movies that one actor or actress was starred in.
 
 [http://ecologylab.net/research/bigsemantics/MICE/?url=http://en.wikipedia.org/wiki/Life_of_Pi_(film) This link] visualizes the metadata for the same movie from Wikipedia. Again, connected topics and categories can be further expanded, to bring in more metadata.
 
 The above examples highlight some features of MICE:
 
 * MICE works with different types of information. In the IMDb example, it works with information about not only movies but also people. In fact, the MICE interface is driven by types, specified in the form of [[Home#wiki-Principles|wrappers]] in BigSemantics.
-* MICE is dynamic. There is no need to prepare IMDb or Wikipedia data into a certain format in advance for ICE to work. ICE is designed to work with live Internet information.
+* MICE is dynamic. There is no need to prepare IMDb or Wikipedia data into a certain format in advance for MICE to work. MICE is designed to work with live Internet information.
 * MICE expands metadata in context. In contrast, with typical web browsers, when you click on a hyperlink to find relevant information, the tab reloads, or a new tab pops up. In either case, you lose the context. Maintaining context can be useful, for example, when you want to compare the cast list for different movies.
 
 '''Examples:'''
