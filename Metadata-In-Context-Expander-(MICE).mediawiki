@@ -7,11 +7,11 @@ MICE is a novel interface that allows you to visualize [[Home#wiki-Principles|me
 
 ==Getting Started with MICE==
 
-[http://ecologylab.net/research/bigsemantics/ICE/ MICE] is easy to use.
+[http://ecologylab.net/research/bigsemantics/MICE/ MICE] is easy to use.
 
 For example, [http://ecologylab.net/research/bigsemantics/MICE/?url=http://www.imdb.com/title/tt0454876/ this link] allows you to see the metadata for the movie ''Life of Pi'' from IMDb. It shows information about the movie such as title, abstract, ratings, and cast. Clicking on the plus sign will cause ICE to bring in connected metadata, such as information about one of the movie's cast. Such expansion of metadata can be applied again, for example, to find movies that one actor or actress was starred in.
 
-[http://ecologylab.net/research/bigsemantics/ICE/?url=http://en.wikipedia.org/wiki/Life_of_Pi_(film) This link] visualizes the metadata for the same movie from Wikipedia. Again, connected topics and categories can be further expanded, to bring in more metadata.
+[http://ecologylab.net/research/bigsemantics/MICE/?url=http://en.wikipedia.org/wiki/Life_of_Pi_(film) This link] visualizes the metadata for the same movie from Wikipedia. Again, connected topics and categories can be further expanded, to bring in more metadata.
 
 The above examples highlight some features of MICE:
 
@@ -21,10 +21,10 @@ The above examples highlight some features of MICE:
 
 '''Examples:'''
 
-* [http://ecologylab.net/research/bigsemantics/ICE/index.html?url=http://en.wikipedia.org/wiki/Red_panda Wikipedia Page]
-* [http://ecologylab.net/research/bigsemantics/ICE/index.html?url=http://www.amazon.com/Aurora-Plush-Babies-Baby-Panda/dp/B000N1NDHI/ Amazon Product]
-* [http://ecologylab.net/research/bigsemantics/ICE/index.html?url=http://www.imdb.com/title/tt0441773/ IMDb]
-* [http://ecologylab.net/research/bigsemantics/ICE/index.html?url=http://dl.acm.org/citation.cfm?id=1871437.1871580 ACM Portal Article]
+* [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://en.wikipedia.org/wiki/Red_panda Wikipedia Page]
+* [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://www.amazon.com/Aurora-Plush-Babies-Baby-Panda/dp/B000N1NDHI/ Amazon Product]
+* [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://www.imdb.com/title/tt0441773/ IMDb]
+* [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://dl.acm.org/citation.cfm?id=1871437.1871580 ACM Portal Article]
 
 ==For Developers==
 
