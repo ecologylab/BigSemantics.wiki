@@ -54,13 +54,13 @@ Here is an incomplete list of scenarios where you will find BigSemantics useful:
 
 * ...
 
-===In-Context Expander===
+===Metadata In-Context Expander===
 
-[[In-Context-Expander-(ICE)|In-Context Expander (ICE)]] is a JavaScript application built upon BigSemantics. With ICE, you can dynamically extract metadata from supported websites and see it in your browser with a clean interface. You can also click on the plus sign (+) to expand connected metadata just in place, without having to go to that page.
+[[Metadata-In-Context-Expander-(MICE)|Metadata In-Context Expander (MICE)]] is a JavaScript application built upon BigSemantics. With MICE, you can dynamically extract metadata from supported websites and see it in your browser with a clean interface. You can also click on the plus sign (+) to expand connected metadata just in place, without having to go to that page.
 
-An improved version of ICE, which we call [[In-Context-Expander-(ICE)#wiki-Metadata_Directors_Cut|Metadata Director's Cut]], allows you to also see the wrapper and structure of extracted semantic data. '''It's a great way of getting a feel of what BigSemantics can do for you.'''
+This [http://ecologylab.net/research/bigsemantics/MICE/index.html demo], allows you to also see the wrapper and structure of extracted semantic data. '''It's a great way of getting a feel of what BigSemantics can do for you.'''
 
-For the code of and development with ICE, see [https://github.com/ecologylab/BigSemanticsJavaScript <code>BigSemanticsJavaScript</code>].
+For the code of and development with MICE, see [https://github.com/ecologylab/BigSemanticsJavaScript <code>BigSemanticsJavaScript</code>].
 
 ==Getting Started==
 
