@@ -9,7 +9,7 @@ MICE is a novel interface that allows you to visualize [[Home#wiki-Principles|me
 
 [http://ecologylab.net/research/bigsemantics/ICE/ MICE] is easy to use.
 
-For example, [http://ecologylab.net/research/bigsemantics/ICE/?url=http://www.imdb.com/title/tt0454876/ this link] allows you to see the metadata for the movie ''Life of Pi'' from IMDb. It shows information about the movie such as title, abstract, ratings, and cast. Clicking on the plus sign will cause ICE to bring in connected metadata, such as information about one of the movie's cast. Such expansion of metadata can be applied again, for example, to find movies that one actor or actress was starred in.
+For example, [http://ecologylab.net/research/bigsemantics/MICE/?url=http://www.imdb.com/title/tt0454876/ this link] allows you to see the metadata for the movie ''Life of Pi'' from IMDb. It shows information about the movie such as title, abstract, ratings, and cast. Clicking on the plus sign will cause ICE to bring in connected metadata, such as information about one of the movie's cast. Such expansion of metadata can be applied again, for example, to find movies that one actor or actress was starred in.
 
 [http://ecologylab.net/research/bigsemantics/ICE/?url=http://en.wikipedia.org/wiki/Life_of_Pi_(film) This link] visualizes the metadata for the same movie from Wikipedia. Again, connected topics and categories can be further expanded, to bring in more metadata.
 
@@ -21,13 +21,13 @@ The above examples highlight some features of MICE:
 
 '''Examples:'''
 
-* [http://ecologylab.net/research/bigsemantics/MDC/index.html?url=http://en.wikipedia.org/wiki/Red_panda Wikipedia Page]
-* [http://ecologylab.net/research/bigsemantics/MDC/index.html?url=http://www.amazon.com/Aurora-Plush-Babies-Baby-Panda/dp/B000N1NDHI/ Amazon Product]
-* [http://ecologylab.net/research/bigsemantics/MDC/index.html?url=http://www.imdb.com/title/tt0441773/ IMDb]
-* [http://ecologylab.net/research/bigsemantics/MDC/index.html?url=http://dl.acm.org/citation.cfm?id=1871437.1871580 ACM Portal Article]
+* [http://ecologylab.net/research/bigsemantics/ICE/index.html?url=http://en.wikipedia.org/wiki/Red_panda Wikipedia Page]
+* [http://ecologylab.net/research/bigsemantics/ICE/index.html?url=http://www.amazon.com/Aurora-Plush-Babies-Baby-Panda/dp/B000N1NDHI/ Amazon Product]
+* [http://ecologylab.net/research/bigsemantics/ICE/index.html?url=http://www.imdb.com/title/tt0441773/ IMDb]
+* [http://ecologylab.net/research/bigsemantics/ICE/index.html?url=http://dl.acm.org/citation.cfm?id=1871437.1871580 ACM Portal Article]
 
 ==For Developers==
 
-MICE is also available as a JavaScript library. ICE allows developers to dynamically render extracted semantics into rich interactive UI components using HTML and CSS. ICE relies on AJAX requests to a [[Use-BigSemantics-Service|back-end service]] to provide the semantics and corresponding wrapper (which contains the needed presentation rules) for a given source document URL.
+MICE is also available as a JavaScript library. MICE allows developers to dynamically render extracted semantics into rich interactive UI components using HTML and CSS. MICE relies on AJAX requests to a [[Use-BigSemantics-Service|back-end service]] to provide the semantics and corresponding wrapper (which contains the needed presentation rules) for a given source document URL.
 
 [https://github.com/ecologylab/BigSemanticsJavaScript View the Github project]
