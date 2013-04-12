@@ -44,7 +44,9 @@ We use Git to manage our code. To manage your GitHub repositories, you can use a
 
 BigSemantics requires ''Java SE development environment (JDK)''. We recommend '''JDK 1.7'''. JDK 1.6 should work, however, several jar files will need to be recompiled. Download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page].
 
-A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). We also use '''Maven''' to manage dependencies for some projects, therefore you will need '''[http://eclipse.org/m2e/ m2e]''' for integrating Maven with Eclipse. Some parts of the tutorials will be Eclipse specific.
+A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
+
+You must install the '''[http://eclipse.org/m2e/ m2e]''' plugin through Eclipse's "Install New Software", since we use [http://maven.apache.org/ Maven] to manage dependencies for some projects. The update URL for the plugin can be found [http://eclipse.org/m2e/download/ here].
 
 ==Detailed Steps==
 
