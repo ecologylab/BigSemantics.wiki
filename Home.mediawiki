@@ -1,14 +1,17 @@
 ==Introduction==
 
-'''BigSemantics''' is a free and open source language and software architecture for defining, extracting, manipulating, exchanging, and presenting rich semantic data ('''metadata''') on and across desktop, mobile, and cloud applications. BigSemantics enables authoring a new class of dynamic interfaces to web semantics, such as [http://ecologylab.net/ice ICE]. With BigSemantics, developers and other curators author application-independent, reusable code blocks, in the '''meta-metadata''' language, called '''wrappers''', to specify data models, extraction rules, presentation rules, and semantic actions. The wrappers represent deeply nested and cross-linked data, such as a movie, its actors, and their movies; a product, its best seller lists, and their products; and an article and its citation articles. 
-
-The BigSemantics software architecture enables extraction and processing of metadata from web pages and web services. Extracted metadata can be used in programs through native classes and objects. BigSemantics comes with a large and still growing repository of wrappers, supporting a wide range of common websites and services, including weather forecasts, Google Books, Amazon Products, games, movies, blog posts, RSS, and so on. BigSemantics can be used to support diverse curation applications, including information collection / visualization tools, web crawlers, automatic metadata extraction systems, search engines, and digital library repositories.
+'''BigSemantics''' is an open-source software architecture for developing powerful new interaction paradigms and other applications based on supporting metadata semantics from diverse information sources. BigSemantics includes the meta-metadata language (including inheritance mechanisms and code generators), a repository of meta-metadata wrappers, the BigSemantics service, and a powerful runtime library for clients and servers. 
+BigSemantics enables authoring a new class of dynamic interfaces to web semantics, such as [http://ecologylab.net/mice MICE].
 
 ===Metadata===
 
 '''Metadata''' is defined as data about data. Suppose you had a library of music as a data set. The songs themselves would be considered data. Things such as genre and artist would be considered metadata because they are information about the data. Each individual piece of information, such as genre or artist, is often referred to as a '''property''' or a '''field'''. Metadata is also referred to as 'semantic data'.
 
-'''Meta-metadata''' refers to the language that BigSemantics uses to define metadata structure, how it should be extracted and presented, and what actions need to be performed on extracted metadata. In BigSemantics, metadata structure definitions, rules, and actions, written in the meta-metadata language, are organized in code blocks called '''wrappers'''.
+===Meta-Metadata===
+
+With BigSemantics, developers and other curators author application-independent, reusable code blocks, in the '''meta-metadata''' language, called '''wrappers''', to specify data models, extraction rules, presentation rules, and semantic actions, for metadata. The wrappers represent deeply nested and cross-linked data, such as a movie, its actors, and their movies; a product, its best seller lists, and their products; and an article and its citation articles.
+
+The BigSemantics software architecture enables extraction and processing of metadata from web pages and web services, using wrappers. Wrappers are compiled into native classes, called '''metadata classes'''. Extracted metadata is mapped to instances of metadata classes for convenient use.
 
 ===How it works===
 
@@ -30,7 +33,9 @@ BigSemantics addresses different stages of '''the whole life-cycle of metadata''
 
 ===Wrapper Repository===
 
-Another strength of BigSemantics is the '''wide range and high heterogeneity''' of web sites and services it supports, and its '''ability to scale up''' to many other web sites and services. BigSemantics comes with a repository of wrappers supporting many commonly used web sites and services, such as Google Search, Amazon products, and IMDb. The size of the repository is still growing. The selector and URL filtering support allows you to easily specify how wrappers should be applied to web sites and services.
+Another strength of BigSemantics is the '''wide range and high heterogeneity''' of web sites and services it supports, and its '''ability to scale up''' to many other web sites and services.
+BigSemantics comes with a large and still growing repository of wrappers, supporting a wide range of common websites and services, including weather forecasts, Google Books, Amazon Products, games, movies, blog posts, RSS, and so on.
+The selector and URL filtering support allows you to easily specify how wrappers should be applied to web sites and services.
 
 The [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project on GitHub contains existing wrappers and mapping classes in different languages.
 
