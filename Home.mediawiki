@@ -35,15 +35,16 @@ BigSemantics addresses different stages of '''the whole life-cycle of metadata''
 
 The web is a heterogeneous and interconnected hypermedia space.
 User tasks often require multiple types and sources of metadata.
-BigSemantics addresses this heterogeneity by providing a wrapper repository supporting different types and sources, and a polymorphic type system that maximizes reuse of wrappers.
-The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on, scaling BigSemantics up to a wide range of use cases.
+BigSemantics addresses this heterogeneity by providing a repository of meta-metadata wrappers supporting different types and sources, and a polymorphic type system that maximizes reuse. This is where all the wrappers authored so far live, and where you will add new wrappers, if you choose to author them.
 
-Curators and developers can fork the repository and author new wrappers to specify new metadata schemas or wrap new information sources.
-In the repository, wrappers are organized by inheritance in a hierarchical type system, making it easy to reuse and extend.
-New wrappers can be integrated into existing systems seamlessly by polymorphism.
-The repository and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web.
+[[picture]]
 
-The [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project on GitHub contains existing wrappers and mapping classes in different languages.
+The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on, scaling BigSemantics up to a wide range of use cases. A meta-metadata wrapper encompasses data models, selectors, extraction rules, operations, and presentation rules.
+
+In the repository, wrappers written in meta-metadata are organized by inheritance, with polymorphism, in a hierarchical type system, making it easy to reuse and extend.
+The polymorphic metadata type system enables seamlessly integrating new wrappers  into existing systems. The repository and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web. Curators and developers: fork the repository and author new wrappers to specify new metadata schemas or wrap new information sources.
+
+The [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project on GitHub contains the wrapper repository and mapping classes in different languages.
 
 ===Research===
 
