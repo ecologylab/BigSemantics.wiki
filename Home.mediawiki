@@ -37,7 +37,7 @@ The web is a heterogeneous and interconnected hypermedia space.
 User tasks often require multiple types and sources of metadata.
 BigSemantics addresses this heterogeneity by providing a repository of meta-metadata wrappers supporting different types and sources, and a polymorphic type system that maximizes reuse. This is where all the wrappers authored so far live, and where you will add new wrappers, if you choose to author them.
 
-[[picture]]
+[[https://raw.github.com/ecologylab/BigSemantics/wiki_assets/types.svg]]
 
 The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on, scaling BigSemantics up to a wide range of use cases. A meta-metadata wrapper encompasses data models, selectors, extraction rules, operations, and presentation rules.
 
