@@ -33,9 +33,15 @@ BigSemantics addresses different stages of '''the whole life-cycle of metadata''
 
 ===Wrapper Repository===
 
-Another strength of BigSemantics is the '''wide range and high heterogeneity''' of web sites and services it supports, and its '''ability to scale up''' to many other web sites and services.
-BigSemantics comes with a large and still growing repository of wrappers, supporting a wide range of common websites and services, including weather forecasts, Google Books, Amazon Products, games, movies, blog posts, RSS, and so on.
-The selector and URL filtering support allows you to easily specify how wrappers should be applied to web sites and services.
+The web is a heterogeneous and interconnected hypermedia space.
+User tasks often require multiple types and sources of metadata.
+BigSemantics addresses this heterogeneity by providing a wrapper repository supporting different types and sources, and a polymorphic type system that maximizes reuse of wrappers.
+The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on, scaling BigSemantics up to a wide range of use cases.
+
+Curators and developers can fork the repository and author new wrappers to specify new metadata schemas or wrap new information sources.
+In the repository, wrappers are organized by inheritance in a hierarchical type system, making it easy to reuse and extend.
+New wrappers can be integrated into existing systems seamlessly by polymorphism.
+The repository and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web.
 
 The [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project on GitHub contains existing wrappers and mapping classes in different languages.
 
