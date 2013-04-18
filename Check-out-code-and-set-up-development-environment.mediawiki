@@ -46,7 +46,7 @@ BigSemantics requires ''Java SE development environment (JDK)''. We recommend ''
 
 A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
 
-You must install the '''[http://eclipse.org/m2e/ m2e]''' plugin through Eclipse's "Install New Software", since we use [http://maven.apache.org/ Maven] to manage dependencies for some projects. The update URL for the plugin can be found [http://eclipse.org/m2e/download/ here].
+You must install the '''m2e''' plugin, since we use [http://maven.apache.org/ Maven] to manage dependencies for some projects. To install it, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL displayed in the "Update Sites" section in [http://eclipse.org/m2e/download/ the m2e download page].
 
 ==Detailed Steps==
 
