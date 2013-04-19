@@ -98,7 +98,9 @@ BigSemantics provides a tool called MmTest for users to test wrappers. This tool
 
 * To run it from Eclipse, locate the Ant build file "build.xml" in project BigSemanticsWrappers, right click on it, and select "Run As" -> "Ant Build...". In the next dialogue, select only "mmtest", and choose "Run".
 
-The MmTest tool extracts metadata from URLs listed in a file, "MmTestURLs.lst", in the same directory. You can change the contents of the file to try different URLs. The results are printed to the standard output, as well as a temporary XML file. The path of this temporary file depends on your machine configuration, and will be printed in the command line output of this tool. '''Note that in this file, a single line of double slashes (//) terminates the input, and all the lines below the first line of double slashes are ignored, which provides a way to accumulate test cases.'''
+The MmTest tool extracts metadata from URLs listed in a file, "MmTestURLs.lst", in the same directory. You can change the contents of the file to try different URLs. The results are printed to the standard output, as well as a temporary XML file. The path of this temporary file depends on your machine configuration, and its path will be printed in the standard output.
+
+'''Note that in this file, a single line of double slashes (//) terminates the input, and all the lines below the first line of double slashes are ignored, which provides a way to accumulate test cases.'''
 
 ===Building a Java (Java SE/EE, Android) Development Environment===
 
