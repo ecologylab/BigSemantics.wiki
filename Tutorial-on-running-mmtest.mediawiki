@@ -1,23 +1,30 @@
-[[MmTest]] is a command-line program that accepts a list of URLs, and outputs the extracted metadata from those URLs in XML (in the same order as the input). It also saves the extracted metadata to a temporary file so that you can open it in an XML formatter. Developers and wrapper authors use MmTest to validate the output of a wrapper and inspect  possible problems.
+[https://github.com/ecologylab/BigSemanticsJava/blob/master/BigSemanticsSDK/src/ecologylab/bigsemantics/tools/MmTest.java MmTest] is a command-line program that accepts a list of URLs, and outputs the extracted metadata from those URLs in XML (in the same order as the input). It also saves the extracted metadata to a temporary file so that you can open it in an XML formatter. Developers and wrapper authors use MmTest to validate the output of a wrapper and inspect possible problems.
 
 ==Running MmTest==
 
-;Before running MmTest
-:Make sure that you [[Tutorial-on-compiling-wrappers|have compiled the repository with your new wrappers]], otherwise MmTest may report errors.
+'''Important''': Make sure that you [[Tutorial-on-compiling-wrappers|have compiled the repository containing your new wrappers]], otherwise MmTest will not work correctly.
 
-;MmTest arguments
-:MmTest accepts a list of URLs, separated by whitespace characters (whitespace, tab, newline, etc). It processes URLs in the argument list one by one, in order, until the end or a special combination, "//" (double slashes), is encountered.
+===Running MmTest as an Ant Target===
 
-:For example, if the argument list contains "<URL1> <URL2>", MmTest will process the 2 URLs. If the argument list contains "<URL1> // <URL2>", MmTest will stop after processing the first URL.
+The simplest way to run MmTest is to use the Ant target "mmtest" in BigSemanticsWrappers/build.xml. To do that, change folder to BigSemanticsWrappers, and type in console: <code>ant mmtest</code>. In Eclipse, right click the build file and choose ''Run As'' -> ''Ant Build...'' (with ellipsis) and choose the "mmtest" target.
 
-;Eclipse launch files
-:One can use Eclipse launch files, such as MmTest.launch, to run MmTest. To run MmTest.launch, right click it, and select ''Run as'' -> ''MmTest''.
+====The input====
 
-:The argument list can be specified and stored in the launch files. To edit a launch file, right click it, and select ''Run as'' -> ''Run Configurations...'', then find and select the right launch file name from the left sidebar.
+MmTest accepts a list of URLs in the file '''MmTestURLs.lst''' in the same folder.
+In this file, each URL should occupy a single line.
+MmTest processes URLs in the file line by line, in order, until the end of file or a special line, "//" (double slashes), is encountered. For example, if the file contains "<URL1> <URL2>" (newline indicated by a space), MmTest will process the 2 URLs. If the file contains "<URL1> // <URL2>", MmTest will stop after processing the first URL.
 
-;MmTest output
+====The output====
 
-:The program will output logs to the console, most of which is just runtime information. Near the end of the output, the program prints extracted metadata in XML in the same order as the input URLs. Besides, it will try to write those XMLs into a temporary file, located at <code>$TMP/mmTest.xml</code> or <code>%TEMP%/mmTest.xml</code>, that one can open in an XML formatter later.
+MmTest will output (verbose) logs to the console. Near the end of the output, the program prints extracted metadata in XML in the same order as the input URLs. Besides, it will try to write those XMLs into a temporary file, typically located at <code>$TMP/mmTest.xml</code> or <code>%TEMP%/mmTest.xml</code>, that one can open in an XML formatter later. Check the console output for the specific path of this file.
+
+===Running MmTest as a Java Class===
+
+MmTest is implemented as a Java class, whose full name is <code>ecologylab.bigsemantics.tools.MmTest</code>, in the BigSemanticsSDK project. URLs are specified in the argument list, separated by whitespace characters (whitespace, tab, newline, etc). Double slashes are again used as the termination of the input URL list.
+
+====Eclipse launch files====
+
+Eclipse launch files can specify the entry class to launch and the argument list. The MmTest.launch in BigSemanticsSDK can be used to run MmTest.  To run it, right click it, and select ''Run As'' -> ''MmTest''. You can make copies of the launch file and change the argument list for your convenience.
 
 ==Common problems==
 
