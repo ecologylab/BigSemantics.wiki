@@ -38,15 +38,31 @@ You may not use all the components shown above, but making sure that the compone
 
 For each component, you may need to '''fork''' the corresponding project on GitHub first, if you want to make modifications.
 
+==What do I need to check out?==
+
+Different components are needed for different scenarios:
+
+* If you need to develop new wrappers (for creating new schemas or supporting new information sources), you will need to check out the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] projet.
+
+* If you want to develop on BigSemantics itself, for example changing the way wrappers are handled or adding a completely new method to extract metadata, you will need to check out the [http://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] projet. If you work on wrappers in the same time, you will again need the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] projet.
+
+* If you want to develop on the BigSemanticsService, you will need to check out the [http://github.com/ecologylab/BigSemanticsService BigSemanticsService] projet. Note that if you only want to deploy your own BigSemantics service, you can simply use [[a pre-built war file]] and [[deploy it to a jetty installation]].
+
+* If you work with clients in a language other than Java, you will in general need to check out the corresponding project, such as [http://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp]. Again, If you work on wrappers in the same time, you will need the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] projet.
+
 ==Requirements and Optional Tools==
 
-We use Git to manage our code. To manage your GitHub repositories, you can use any git client you prefer, including the git command line tools, the GitHub application ([http://windows.github.com for Windows], [http://mac.github.com for Mac]), or the [http://www.eclipse.org/egit/ EGit] plugin for Eclipse.
+The following tools are required:
 
-BigSemantics requires ''Java SE development environment (JDK)''. We recommend '''JDK 1.7'''. JDK 1.6 should work, however, several jar files will need to be recompiled. Download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page].
+* '''A Git client'''. We use Git to manage our code. You can use any git client you prefer, including the git command line tools, the GitHub application ([http://windows.github.com for Windows], [http://mac.github.com for Mac]), or the [http://www.eclipse.org/egit/ EGit] plugin for Eclipse.
 
-A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
+* '''Java SE development environment (JDK)''' 1.6 or up. You can download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page].
 
-You must install the '''m2e''' plugin, since we use [http://maven.apache.org/ Maven] to manage dependencies for some projects. To install it, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL displayed in the "Update Sites" section in [http://eclipse.org/m2e/download/ the m2e download page].
+* '''Maven'''. We use maven to manage dependencies for some projects. Maven can be installed as command line tools, however, if you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. To install it, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL displayed in the "Update Sites" section in [http://eclipse.org/m2e/download/ the m2e download page].
+
+Optional but recommended:
+
+* '''Eclipse'''. A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
 
 ==Detailed Steps==
 
