@@ -1,30 +1,17 @@
+==Overview==
+
 The '''Meta-Metadata Compiler''' compiles wrappers into target programming language classes for applications to easily use extracted metadata. Fields authored in the wrappers will become class members in the compiled classes. The extracted metadata will be returned from BigSemantics to applications as instances of compiled classes, readily accessible.
 
-There are two compilers that generate Java and C# classes respectively. The compilers themselves are written in Java, so you will need to [[Check-out-code-and-set-up-development-environment|get a development environment set up]].
+==Compilers==
 
-You can find the compiler in project ''BigSemanticsSDK'', in package <code>ecologylab.bigsemantics.compiler</code>, as a Java class [https://github.com/ecologylab/BigSemanticsJava/blob/master/BigSemanticsSDK/src/ecologylab/bigsemantics/compiler/MetaMetadataCompiler.java MetaMetadataCompiler].
+Currently, there are two compilers that generate Java and C# classes respectively. Compilers for other languages are also under development.
 
-For your convenience, two launch files have been added to the project (the [[Check-out-code-and-set-up-development-environment#wiki-Conventional_Folder_Layout|conventional folder layout]] is needed to use these prepared launch files):
-* Run ''CompileMmdToJava.launch'' to compile to Java classes.
-* Run ''CompileMmdToCSharp.launch'' to compile to C# classes.
+The compilers themselves are written in Java, using [https://github.com/ecologylab/BigSemanticsJava/blob/master/BigSemanticsSDK/src/ecologylab/bigsemantics/compiler/MetaMetadataCompiler.java the same entry class]. You need to [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment#fork-and-clone-the-wrapper-repository fork and clone the wrapper repository] before using it.
 
-You can launch these shortcuts from Eclipse by right clicking it and select Run, as shown below:
+==Using the Compilers==
 
-[[https://raw.github.com/ecologylab/BigSemantics/wiki_assets/BigSemanticsRunCompiler.png|width=700px]]
+There are two ways of using the meta-metadata compiler for Java, depending on your scenario (the following assumes that you follow the the [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment#conventional-folder-layout conventional folder layout]):
 
-The compiler generates metadata class declarations in default locations:
-* For Java, it is the ''BigSemanticsGeneratedClassesJava'' project.
-* For C#, it is the ''BigSemantics.GeneratedClassesCSharp'' project.
+* If you have only the BigSemanticsWrapperRepository project cloned, you can use the Ant target "compile-wrappers-java"/"compile-wrappers-csharp" in BigSemanticsWrappers/build.xml. This applies to most cases where you only use existing or author new wrappers, without changing BigSemantics code itself. To do that, you switch to the subfolder BigSemanticsWrappers, and type in <code>ant compile-wrappers-java</code>. '''Using this method, you CANNOT change any built-in wrappers defined in "primitives.xml", such as <code>&lt;document&gt;</code>.'''
 
-----
-
-'''After running the compiler, you need to run the following Ant scripts to generate or update necessary jar files:'''
-# Run the Ant script (<code>build.xml</code>) in project <code>BigSemanticsWrappers</code>;
-# Run the Ant script (<code>build.xml</code>) in project <code>BigSemanticsGeneratedClassesJava</code>.
-For the Ant file to run correctly, you need a JDK installed; if you have both a JDK and a JRE installed, you should run the Ant script with the JDK provided runtime.
-
-As we are moving to a better structure and tool chain, you will not need to do the above steps in the near future.
-
-----
-
-The compiler may also generate classes into the ''BigSemanticsCore'' project, but that should only happen when you modify primitive meta-metadata types, which in most cases you should not do.
+* If you have not only the BigSemanticsWrapperRepository, but also BigSemanticsJava (i.e. you are developing on BigSemantics itself), you can use the Ant target "compile-wrappers-java"/"compile-wrappers-csharp" in BigSemanticsSDK/build.xml. This allows you to change any wrappers, including built-in ones.
