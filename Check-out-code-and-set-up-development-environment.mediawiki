@@ -68,62 +68,51 @@ Optional but recommended:
 
 ===Fork and Clone the Wrapper Repository===
 
-* Fork the <code>BigSemanticsWrapperRepository</code> project from [https://github.com/ecologylab/BigSemanticsWrapperRepository this page].
-This creates your own personal fork of the <code>BigSemanticsWrapperRepository</code> project, so that you can author new wrappers or modify existing wrappers, and commit and push your changes.
+In most cases, you want to start with forking and cloning the [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository], and trying out existing wrappers using a tool called MmTest. This gives you a sense of how BigSemantics works, and you can use existing or author new wrappers for use in your application.
 
-* Clone the forked <code>BigSemanticsWrapperRepository</code> project to your local machine.
+* Fork the [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project.
+This creates your own personal copy of the BigSemantics wrapper repository, so that you can modify it. Use pull requests to share your changes with us and all the other BigSemantics users.
+
+* Clone the ''forked'' BigSemanticsWrapperRepository project (the copy of your own) to your local machine, using a Git client.
 
 ** In command line, this can be done by <code># git clone https://github.com/<your_username>/BigSemanticsWrapperRepository</code>.
 
-** In the GitHub application, you can do this by right clicking the <code>BigSemanticsWrapperRepository</code> repository and selecting "Clone". When the cloning is finished, you can right-click on the repository and click "View in Explorer" to view all the files.
+** In the GitHub application, you can do this by right clicking the BigSemanticsWrapperRepository repository and selecting "Clone". When the cloning is finished, you can right-click on the repository and click "View in Explorer" to view all the files.
 
-* In the cloned folder, you should see subfolders including <code>BigSemanticsWrappers</code>, <code>BigSemanticsGeneratedClassesJava</code>, and <code>BigSemantics.GeneratedClassesJava</code>.
+* In the cloned folder, you should see subfolders including BigSemanticsWrappers, BigSemanticsGeneratedClassesJava, and BigSemantics.GeneratedClassesCSharp.
 
-===Clone the Core Modules===
+If you use Eclipse, you may also want to import the cloned wrapper repository into an Eclipse workspace. This can be done by the following steps:
 
-This includes the following two steps:
-
-* Fork the <code>BigSemanticsJava</code> from the [https://github.com/ecologylab/BigSemanticsJava repository page], if you are developing on BigSemantics itself. ''You do NOT need to fork the project if you are just using existing wrappers, or authoring new wrappers without touching the BigSemantics Java code.''
-
-* '''No matter if you forked BigSemanticsJava or not, clone the (original or forked) <code>BigSemanticsJava</code> project from GitHub.''' You may want to make sure that you are using the <a href="#Conventional_Folder_Layout">conventional folder layout</a>.
-
-===Building a Java (Java SE/EE, Android) Development Environment===
-
-'''''Currently, we recommend that all developers working with BigSemantics set up a Java development environment. This may be unnecessary in the near future as we improve the development toolset for BigSemantics.'''''
-
-To set up a Java development environment for BigSemantics:
-
-* Start Eclipse, and choose a folder as the workspace for BigSemantics.
+* Start Eclipse, and choose a folder as the workspace for the wrapper repository.
 
 * Select ''File'' -> ''Import'', and then select ''Existing Projects into Workspace'' from ''General'' in the tree view. Then click ''Next''.
 
 * In the dialog, choose ''Select root directory'', and use ''Browse'' to select the 
-<code>BigSemanticsWrapperRepository</code> folder you cloned from GitHub. Modules in that folder should be listed, including <code>BigSemanticsWrappers</code> and <code>BigSemanticsGeneratedClasses</code>. Select them and click ''Finish''.
+BigSemanticsWrapperRepository folder you cloned from GitHub. Modules in that folder should be listed, including BigSemanticsWrappers and BigSemanticsGeneratedClasses. Select all of them and click ''Finish''.
 
-* Similarly, import existing projects in the <code>BigSemanticsJava</code> folder you cloned from GitHub.
-If you are developing with Java SE/EE, select <code>BigSemanticsSunSpecifics</code> but deselect <code>BigSemanticsAndroidSpecifics</code>; if you are developing with Android, select <code>BigSemanticsAndroidSpecifics</code> but deselect <code>BigSemanticsSunSpecifics</code>. Then click ''Finish''.
+===Try BigSemantics for the First Time===
 
-* Wait for a few seconds for the workspace to compile. Now your Eclipse workspace should compile (no red 'x' or exclamatory mark in Package Explorer).
+BigSemantics provides a tool called MmTest for users to test wrappers. This tool can be exercised using an Ant build target:
 
-'''''Now let's try BigSemantics for the first time:'''''
+* To run it from the command line, change directory to the subfolder BigSemanticsWrappers, and type in: <code>ant mmtest</code>.
 
-* In Eclipse, switch back to the workspace for <code>BigSemanticsJava</code>.
+* To run it from Eclipse, locate the Ant build file "build.xml" in project BigSemanticsWrappers, right click on it, and select "Run As" -> "Ant Build...". In the next dialogue, select only "mmtest", and choose "Run".
 
-* Locate the <code>MmTest.launch</code> file in project <code>BigSemanticsSDK</code>. Right click on it and select ''Run as'' -> ''MmTest''.
+The MmTest tool extracts metadata from URLs listed in a file, "MmTestURLs.lst", in the same directory. You can change the contents of the file to try different URLs. The results are printed to the standard output, as well as a temporary XML file. The path of this temporary file depends on your machine configuration, and will be printed in the command line output of this tool. '''Note that in this file, a single line of double slashes (//) terminates the input, and all the lines below the first line of double slashes are ignored, which provides a way to accumulate test cases.'''
 
-This predefined launch file uses the <code>MmTest</code> tool to extract semantic data from NSF, ACM Digital Library, and Amazon. It will take several seconds to one minute to finish, depending on your network connection. You should be able the see extracted semantics near the end of the console output, in the form of serialized XML.
+===Building a Java (Java SE/EE, Android) Development Environment===
 
-Eclipse allows you to configure the launch file in a dialog box by right clicking on the file and selecting ''Run as Java Application ...'' (note the ellipsis). In the ''Program Arguments'' pane, you can try other URLs to invoke and test existing wrappers, such as:
+In most cases, when you only want to use existing or author new wrappers, you only need the above wrapper repository. However, if you want to develop on BigSemantics Java modules, you need to set up a development environment for it:
 
-* http://www.google.com/search?q=interface+ecology+lab
-* http://www.airbnb.com/rooms/36769
-* http://www.flickr.com/search/?q=summer&z=m
+* Fork the [https://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] project.
 
-Remember to keep the VM arguments (arguments to the Java Virtual Machine) as:
+* Clone the forked BigSemanticsJava project from GitHub. You may want to make sure that you are using the <a href="#Conventional_Folder_Layout">conventional folder layout</a>.
 
-<code>-Xms320m -Xmx320m -Xincgc -XX:NewSize=128M -XX:MaxNewSize=128M</code>
+* If you use Eclipse, import projects in the cloned BigSemanticsJava folder into Eclipse, as you did with projects in BigSemanticsWrapperRepository.
+If you are developing with Java SE/EE, select BigSemanticsSunSpecifics but deselect BigSemanticsAndroidSpecifics; if you are developing with Android, select BigSemanticsAndroidSpecifics but deselect BigSemanticsSunSpecifics.
+Then click "Finish".
 
-This ensures that the program has sufficient memory to run.
+* Wait for a few seconds for the workspace to compile. Eclipse should show no red 'x' or exclamatory mark in Package Explorer.
 
 ===Building a C# (.NET, WinRT, Windows App Store) Development Environment===
 
