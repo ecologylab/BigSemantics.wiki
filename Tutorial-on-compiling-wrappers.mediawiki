@@ -1,4 +1,3 @@
-==Overview==
 
 The '''Meta-Metadata Compiler''' compiles wrappers into target programming language classes for applications to easily use extracted metadata. Fields authored in the wrappers will become class members in the compiled classes. The extracted metadata will be returned from BigSemantics to applications as instances of compiled classes, readily accessible.
 
