@@ -1,11 +1,8 @@
-
 The '''Meta-Metadata Compiler''' compiles wrappers into target programming language classes for applications to easily use extracted metadata. Fields authored in the wrappers will become class members in the compiled classes. The extracted metadata will be returned from BigSemantics to applications as instances of compiled classes, readily accessible.
-
-==Compilers==
 
 Currently, there are two compilers that generate Java and C# classes respectively. Compilers for other languages are also under development.
 
-The compilers themselves are written in Java, using [https://github.com/ecologylab/BigSemanticsJava/blob/master/BigSemanticsSDK/src/ecologylab/bigsemantics/compiler/MetaMetadataCompiler.java the same entry class]. You need to [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment#fork-and-clone-the-wrapper-repository fork and clone the wrapper repository] before using it.
+The compilers themselves are written in Java, using [https://github.com/ecologylab/BigSemanticsJava/blob/master/BigSemanticsSDK/src/ecologylab/bigsemantics/compiler/MetaMetadataCompiler.java the same entry class]. You need to [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment#fork-and-clone-the-wrapper-repository fork and clone the wrapper repository] before using them.
 
 ==Using the Compilers==
 
