@@ -24,7 +24,7 @@ The service features the following API by HTTP GET requests. For each request, &
 
 ===Metadata In-Context Expander (MICE)===
 
-[http://ecologylab.net/mice MICE] is a dynamic interface that visualizes expanding graph of metadata while maintaining the context for the user.
+[http://ecologylab.net/mice MICE] is a dynamic interface that visualizes expanding graph of metadata while maintaining the context for the user. For more details, check out [https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-%28MICE%29 its wiki page].
 
 ==Host your own BigSemantics service==
 
