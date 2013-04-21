@@ -1,6 +1,6 @@
 ==Introduction==
 
-'''BigSemantics''' is an open-source software architecture for developing powerful new interaction paradigms and other applications based on supporting metadata semantics from diverse information sources. BigSemantics includes the meta-metadata language (including inheritance mechanisms and code generators), a repository of meta-metadata wrappers, the BigSemantics service, and a powerful runtime library for clients and servers. 
+'''BigSemantics''' is a free and open-source software architecture for developing powerful new interaction paradigms and other applications based on supporting metadata semantics from diverse information sources. BigSemantics includes the meta-metadata language (including inheritance mechanisms and code generators), a repository of meta-metadata wrappers, the BigSemantics service, and a powerful runtime library for clients and servers. 
 BigSemantics enables authoring a new class of dynamic interfaces to web semantics, such as [http://ecologylab.net/mice MICE].
 
 ===Metadata===
