@@ -9,7 +9,7 @@ BigSemantics enables authoring a new class of dynamic interfaces to web semantic
 
 ===Meta-Metadata===
 
-With BigSemantics, developers and other curators author application-independent, reusable code blocks, in the '''meta-metadata''' language, called '''wrappers''', to specify data models, extraction rules, presentation rules, and semantic actions, for metadata. The wrappers represent deeply nested and cross-linked data, such as a movie, its actors, and their movies; a product, its best seller lists, and their products; and an article and its citation articles.
+With BigSemantics, developers and other curators author application-independent, reusable code blocks, in the [http://ecologylab.net/research/publications/metaMetadataCIKM.pdf meta-metadata language, called '''wrappers''', to specify data models, extraction rules, presentation rules, and semantic actions, for metadata. The wrappers represent deeply nested and cross-linked data, such as a movie, its actors, and their movies; a product, its best seller lists, and their products; and an article and its citation articles.
 
 The BigSemantics software architecture enables extraction and processing of metadata from web pages and web services, using wrappers. Wrappers are compiled into native classes, called '''metadata classes'''. Extracted metadata is mapped to instances of metadata classes for convenient use.
 
