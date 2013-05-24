@@ -3,7 +3,7 @@
 ==Overview==
 
 Built upon [https://github.com/ecologylab/BigSemantics/wiki BigSemantics],
-MICE is a novel interface that allows you to visualize [[Home#wiki-Principles|metadata]] from supported websites dynamically. By clicking on the plus sign (+), it also allows you to expand connected metadata in place without navigating to the page.
+MICE is a novel interface that allows you to visualize [https://github.com/ecologylab/BigSemantics/wiki#wiki-Introduction metadata] from supported websites dynamically. By clicking on the plus sign (+), it also allows you to expand connected metadata in place without navigating to the page.
 
 ==Getting Started with MICE==
 
