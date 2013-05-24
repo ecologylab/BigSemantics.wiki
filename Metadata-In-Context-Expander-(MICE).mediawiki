@@ -44,7 +44,7 @@ It'll probably look something like this:
 Next up, you'll need to give the MICE somewhere to live on your HTML page. In the ''body'' tag, simple create a ''div''. It could look something like this:
 ```html
 <body>
-<div id="myMice"></div>
+  <div id="myMice"></div>
 </body>
 ```
 
@@ -63,7 +63,7 @@ At the very end of the ''body'', you must initiate the MICE Metadata render. The
 
 ===Using MICE===
 
-To give MICE a target URL and render the In-Context Expander with the metadata, you need to include a single call the MetadataRenderer in your javascript code. The ''addMetadataDisplay'' function takes three arguments: 
+To give MICE a target URL and render the In-Context Expander with the metadata, you need to include a single call to the MetadataRenderer in your javascript code. The ''addMetadataDisplay'' function takes three arguments: 
 * The ''div'' object where you want to render MICE
 * The target URL (a string) to pull metadata from
 * A boolean of whether or not the metadata is root metadata (Should generally be true, I think).
