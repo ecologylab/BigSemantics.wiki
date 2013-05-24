@@ -32,7 +32,7 @@ MICE is also available as a JavaScript library. MICE allows developers to dynami
 
 [https://github.com/ecologylab/BigSemanticsJavaScript View the Github project]
 
-## Things to Include
+=== Things to Include ===
 To use MICE, the MICE css and js files must be included in your HTML file.
 
 It'll probably look something like this:
@@ -41,14 +41,14 @@ It'll probably look something like this:
 <script type="text/javascript" src="mice.js"></script>
 ```
 
-Next up, you'll need to give the MICE somewhere to live on your HTML page. In the _body_ tag, simple create a _div_. It could look something like this:
+Next up, you'll need to give the MICE somewhere to live on your HTML page. In the ''body'' tag, simple create a ''div''. It could look something like this:
 ```html
 <body>
 <div id="myMice"></div>
 </body>
 ```
 
-At the very end of the _body_, you must initiate the MICE Metadata render. The _body_ should now look like this:
+At the very end of the ''body'', you must initiate the MICE Metadata render. The ''body'' should now look like this:
 
 ```html
 <body>
@@ -61,10 +61,10 @@ At the very end of the _body_, you must initiate the MICE Metadata render. The _
 </body>
 ```
 
-## Using MICE
+===Using MICE===
 
-To give MICE a target URL and render the In-Context Expander with the metadata, you need to include a single call the MetadataRenderer in your javascript code. The _addMetadataDisplay_ function takes three arguments: 
-* The _div_ object where you want to render MICE
+To give MICE a target URL and render the In-Context Expander with the metadata, you need to include a single call the MetadataRenderer in your javascript code. The ''addMetadataDisplay'' function takes three arguments: 
+* The ''div'' object where you want to render MICE
 * The target URL (a string) to pull metadata from
 * A boolean of whether or not the metadata is root metadata (Should generally be true, I think).
 
