@@ -119,7 +119,7 @@ For example, for books on Amazon, we may want to extract not only general Amazon
 
 To use the reselect mechanism:
 
-# Add a <reselect_meta_metadata_and_extract> semantic action in the initial wrapper (<amazon_product> in our case). The initial wrapper should use a proper selector to match with pages of the general type (general Amazon product pages here):
+1. Add a <reselect_meta_metadata_and_extract> semantic action in the initial wrapper (<amazon_product> in our case). The initial wrapper should use a proper selector to match with pages of the general type (general Amazon product pages here):
 
 ```xml
 <meta_metadata name="amazon_product" extends="product" parser="xpath">
@@ -133,7 +133,7 @@ To use the reselect mechanism:
 </meta_metadata>
 ```
 
-# Add a special selector in each of the wrappers that can be reselected for extracting extra fields. The selector needs to specify 1) the initial wrapper name, 2) a field name, which should be part of the initial wrapper, and 3) an expected value:
+2. Add a special selector in each of the wrappers that can be reselected for extracting extra fields. The selector needs to specify 1) the initial wrapper name, 2) a field name, which should be part of the initial wrapper, and 3) an expected value:
 
 ```xml
 <meta_metadata name="amazon_book" extends="book" parser="xpath">
