@@ -111,7 +111,7 @@ This is not a complete list of all the advanced features meta-metadata supports 
 
 ===Reselect Mechanism===
 
-The Reselect mechanism is a semantic action that allows the BigSemantics runtime to look into the value of an extracted field, and reselect another wrapper based on the value to extract extra information from the same page. This is especially useful for cases where different types of pages use the same URL pattern, and thus typical selectors cannot distinguish them.
+The Reselect mechanism is a semantic action that allows the BigSemantics runtime to identify the type of a webpage using not just it's web address, but further, content in the page itself. A preliminary wrapper, based on URL, extracts a value (probably a String) from the page, which determines its actual type. Then, Reselect uses this extracted field value to select another wrapper to extract further information from the same page. This is necessary for cases in which different types of pages use the same URL pattern, and thus typical URL-based selectors cannot distinguish them.
 
 The reselected wrapper will reuse the page DOM tree. Extracted metadata object will be added to the initial one as a mixin.
 
