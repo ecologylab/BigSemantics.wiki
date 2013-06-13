@@ -95,24 +95,11 @@ In the above example, the new type ''delicious_search_result'' will only be visi
 When a ''composite'' (or ''collection'') field is inherited in a sub meta-metadata type, it is possible to change its ''type'' (or ''child_type'') to a more specific type. In other words, one can define the base field using a generic type and specify a concrete sub-type for that field in the derived meta-metadata. Let's look at an example: 
 ```html
 <meta_metadata name="search" extends="compound_document">
-
-
   <collection name="search_results" child_type="search_result" />
-
-
 </meta_metadata>
 
-
-
 <meta_metadata name="social_search" extends="search">
-
-
-
   <collection name="search_results" child_type="social_search_result" >
-
-  </meta_metadata>
-
-
 </meta_metadata>
 ```
 
@@ -121,3 +108,41 @@ In the above example we assume that there is an independent type ''social_search
 Note that a more fundamental support for generic fields is under active development. The syntax may change in near future. 
 
 This is not a complete list of all the advanced features meta-metadata supports for modeling, extracting, and using complex metadata semantics. There have been many unexpected and unusual challenges and subtleties to build such a system to support real world problems. For more details, please see our about the meta-metadata and S.IM.PL system. 
+
+===Reselect Mechanism===
+
+The Reselect mechanism is a semantic action that allows the BigSemantics runtime to look into the value of an extracte field, and reselect another wrapper based on the value to extract extra information from the same page. This is especially useful for cases where different types of pages use the same URL pattern, and thus typical selectors cannot distinguish them.
+
+The reselected wrapper will reuse the page DOM tree. Extracted metadata object will be added to the initial one as a mixin.
+
+For example, for books on Amazon, we may want to extract not only general Amazon product information such as price and reviews, but also book specific information such as authors, publisher, and ISBN. However, all Amazon products share the same URL pattern, therefore we will use the reselect mechanism.
+
+To use the reselect mechanism:
+
+# Add a <reselect_meta_metadata_and_extract> semantic action in the initial wrapper (<amazon_product> in our case). The initial wrapper should use a proper selector to match with pages of the general type (general Amazon product pages here):
+
+```xml
+<meta_metadata name="amazon_product" extends="product" parser="xpath">
+  <selector url_regex_fragment="http://www.amazon.com/[^/]*/dp/[^/]*" domain="amazon.com" />
+  ...
+  <semantic_actions>
+    <!-- optionally use "name" to also return the extracted metadata object -->
+    <reselect_meta_metadata_and_extract name="amazon_item" />
+    ...
+  </semantic_actions>
+</meta_metadata>
+```
+
+# Add a special selector in each of the wrappers that can be reselected for extracting extra fields. The selector needs to specify 1) the initial wrapper name, 2) a field name, which should be part of the initial wrapper, and 3) an expected value:
+
+```xml
+<meta_metadata name="amazon_book" extends="book" parser="xpath">
+  <selector meta_metadata_name="amazon_product">
+    <field name="department" value="Books" />
+  </selector>
+
+  <!-- more fields here -->
+</meta_metadata>
+```
+
+When the initial wrapper is used to obtain an initial metadata object, the runtime will match the real value for that field with the expected value to reselect a proper wrapper.
