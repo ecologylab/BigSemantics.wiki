@@ -117,9 +117,9 @@ The reselected wrapper will reuse the page DOM tree. Extracted metadata object w
 
 For example, for books on Amazon, we may want to extract not only general Amazon product information such as price and reviews, but also book specific information such as authors, publisher, and ISBN. However, all Amazon products share the same URL pattern, therefore we will use the reselect mechanism.
 
-To use the reselect mechanism:
+'''To use the reselect mechanism''':
 
-1. Add a <reselect_meta_metadata_and_extract> semantic action in the initial wrapper (<amazon_product> in our case). The initial wrapper should use a proper selector to match with pages of the general type (general Amazon product pages here):
+1. Add a &lt;reselect_meta_metadata_and_extract&gt; semantic action in the initial wrapper (<amazon_product> in our case). The initial wrapper should use a proper selector to match with pages of the general type (general Amazon product pages here):
 
 ```xml
 <meta_metadata name="amazon_product" extends="product" parser="xpath">
