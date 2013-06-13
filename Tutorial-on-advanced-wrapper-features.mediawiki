@@ -124,11 +124,14 @@ To use the reselect mechanism:
 ```xml
 <meta_metadata name="amazon_product" extends="product" parser="xpath">
   <selector url_regex_fragment="http://www.amazon.com/[^/]*/dp/[^/]*" domain="amazon.com" />
-  ...
+
+  <!-- general Amazon product fields -->
+
   <semantic_actions>
-    <!-- optionally use "name" to also return the extracted metadata object -->
+    <!-- optionally, use "name" to return the extracted metadata object for use in semantic actions -->
     <reselect_meta_metadata_and_extract name="amazon_item" />
-    ...
+
+    <!-- other semantic actions -->
   </semantic_actions>
 </meta_metadata>
 ```
@@ -141,7 +144,7 @@ To use the reselect mechanism:
     <field name="department" value="Books" />
   </selector>
 
-  <!-- more fields here -->
+  <!-- book specific fields here -->
 </meta_metadata>
 ```
 
