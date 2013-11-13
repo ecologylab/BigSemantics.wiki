@@ -183,6 +183,18 @@ Selectors can also select by MIME types or suffixes. For example, the following 
 </selector>
 ```
 
+==Selector priority==
+
+Different kinds of selectors have different priority when used together.
+
+URL patterns will be considered first. Out of URL patterns, ''url_stripped'' has the highest priority. If matching by ''url_stripped'' failed, ''url_path_tree'' will be considered next. If matching failed again, ''url_regex'' will be used, then ''url_regex_fragment''. Parameters will only be considered when the enclosing URL pattern selector is activated.
+
+If URL patterns do not match any particular wrapper, suffix will be considered.
+
+If neither URL patterns or suffixes match any particular wrapper, the default wrapper <code>compound_document</code> will be used.
+
+When BigSemantics connects to the page, if MIME type is provided by the server, it will try to use MIME type to match a particular wrapper if previous attempts for matching a wrapper failed.
+
 ==URL filtering==
 
 Some websites attaches extra URL query parameters in their links, to facilitate session management and tracking. This usually makes it hard to compare URLs, because two URLs with different session IDs or tracking information may actually point to the same information resource.
