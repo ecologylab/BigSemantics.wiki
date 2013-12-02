@@ -73,7 +73,10 @@ Optional but recommended:
 In most cases, you want to start with forking and cloning the [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository], and trying out existing wrappers using a tool called MmTest. This gives you a sense of how BigSemantics works, and you can use existing or author new wrappers for use in your application.
 
 * Fork the [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project.
-This creates your own personal copy of the BigSemantics wrapper repository, so that you can modify it. Use pull requests to share your changes with us and all the other BigSemantics users.
+
+** This creates your own personal copy of the BigSemantics wrapper repository, so that you can modify it.
+
+** Use pull requests to share your changes with us and all the other BigSemantics users.
 
 * Clone the forked BigSemanticsWrapperRepository project (the copy of your own) to your local machine, using a Git client.
 
@@ -83,7 +86,7 @@ This creates your own personal copy of the BigSemantics wrapper repository, so t
 
 * In the cloned folder, you should see subfolders including BigSemanticsWrappers, BigSemanticsGeneratedClassesJava, and BigSemantics.GeneratedClassesCSharp.
 
-If you use Eclipse, you may also want to import the cloned wrapper repository into an Eclipse workspace. This can be done by the following steps:
+If you use Eclipse, you also want to import the cloned wrapper repository into an Eclipse workspace. This can be done by the following steps:
 
 * Start Eclipse, and choose a folder as the workspace for the wrapper repository.
 
@@ -98,11 +101,11 @@ BigSemantics provides a tool called MmTest for users to test wrappers. This tool
 
 * To run it from the command line, change directory to the subfolder BigSemanticsWrappers, and type in: <code>ant mmtest</code>.
 
-* To run it from Eclipse, locate the Ant build file "build.xml" in project BigSemanticsWrappers, right click on it, and select ''Run As'' -> ''Ant Build...'' (with ellipsis). In the next dialogue, select only "mmtest", and choose ''Run''.
+* To run it from Eclipse, locate the Eclipse launch file "Run MmTest.launch" in project BigSemanticsWrappers, right click on it, and select ''Run As'' -> ''Run MmTest''.
 
 The MmTest tool extracts metadata from URLs listed in a file, '''MmTestURLs.lst''', in the same directory. You can change the contents of the file to try different URLs. The results are printed to the standard output, as well as a temporary XML file. The path of this temporary file depends on your machine configuration, and will be printed in the standard output.
 
-'''Note that in this file, a single line of double slashes (//) terminates the input, and all the lines below it will be ignored.'''
+'''Note that in this file, a single line of double slashes (//) terminates the input, and all the lines after it will be ignored.'''
 
 ===Building a Java (Java SE/EE, Android) Development Environment===
 
