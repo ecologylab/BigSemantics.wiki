@@ -120,7 +120,7 @@ Then click ''Finish''.
 
 * Wait for a few seconds for the workspace to compile. Eclipse should show no red 'x' or exclamatory mark in Package Explorer.
 
-'''Note that if you develop new wrappers, you need to use the ant target 'jar' in project BigSemanticsWrappers to build the wrapper jar file, and copy it to BigSemanticsJava/lib for use in the BigSemanticsJava projects.'''
+'''Note that if you developed new wrappers, you need to use the ant target 'jar' in project BigSemanticsWrappers to build the wrapper jar file, and copy it to BigSemanticsJava/lib for use in the BigSemanticsJava projects.'''
 
 ===Building a C# (.NET, WinRT, Windows App Store) Development Environment===
 
