@@ -8,6 +8,10 @@ The compilers themselves are written in Java, using [https://github.com/ecologyl
 
 There are two ways of using the meta-metadata compiler for Java, depending on your scenario (the following assumes that you follow the the [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment#conventional-folder-layout conventional folder layout]):
 
-* If you have only the BigSemanticsWrapperRepository project cloned, you can use the Ant target "compile-wrappers-java"/"compile-wrappers-csharp" in BigSemanticsWrappers/build.xml. This applies to most cases where you only use existing or author new wrappers, without changing BigSemantics code itself. To do that, you switch to the subfolder BigSemanticsWrappers, and type in <code>ant compile-wrappers-java</code>. '''Using this method, you CANNOT change any built-in wrappers defined in "primitives.xml", such as <code>&lt;document&gt;</code>.'''
+* If you have only the BigSemanticsWrapperRepository project cloned, you can use the Ant target "compile-wrappers-java"/"compile-wrappers-csharp" in BigSemanticsWrappers/build.xml. This applies to most cases where you only use existing or author new wrappers, without changing BigSemantics code itself. To do that, you switch to the subfolder BigSemanticsWrappers, and type in <code>ant compile-wrappers-java</code>. '''Using this method, you CANNOT change any built-in wrappers defined in "primitives.xml", such as <code><document></code>.'''
 
-* If you have not only the BigSemanticsWrapperRepository, but also BigSemanticsJava (i.e. you are developing on BigSemantics itself), you can use the Ant target "compile-wrappers-java"/"compile-wrappers-csharp" in BigSemanticsSDK/build.xml. This allows you to change any wrappers, including built-in ones.
+* If you have not only the BigSemanticsWrapperRepository, but also BigSemanticsJava (i.e. you are developing on BigSemantics itself), you will be able to change any wrappers including built-in ones. You can use either one of the following ways (both require the conventional folder layout):
+
+** If you work in Eclipse, you can use "CompileMmdToJava.launch" and "CompileMmdToCSharp.launch" in project BigSemanticsSDK.
+
+** Alternatively, you can use the Ant target "compile-wrappers-java"/"compile-wrappers-csharp" in BigSemanticsSDK/build.xml.
