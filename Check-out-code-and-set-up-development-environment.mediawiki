@@ -104,7 +104,6 @@ BigSemantics provides a tool called MmTest for users to test wrappers. This tool
 * To run it from Eclipse, locate the Eclipse launch file "Run MmTest.launch" in project BigSemanticsWrappers, right click on it, and select ''Run As'' -> ''Run MmTest''.
 
 The MmTest tool extracts metadata from URLs listed in a file, '''MmTestURLs.lst''', in the same directory. You can change the contents of the file to try different URLs. The results are printed to the standard output, as well as a temporary XML file. The path of this temporary file depends on your machine configuration, and will be printed in the standard output.
-
 '''Note that in this file, a single line of double slashes (//) terminates the input, and all the lines after it will be ignored.'''
 
 ===Building a Java (Java SE/EE, Android) Development Environment===
@@ -120,6 +119,8 @@ If you are developing with Java SE/EE, select BigSemanticsSunSpecifics but desel
 Then click ''Finish''.
 
 * Wait for a few seconds for the workspace to compile. Eclipse should show no red 'x' or exclamatory mark in Package Explorer.
+
+'''Note that if you develop new wrappers, you need to use the ant target 'jar' in project BigSemanticsWrappers to build the wrapper jar file, and copy it to BigSemanticsJava/lib for use in the BigSemanticsJava projects.'''
 
 ===Building a C# (.NET, WinRT, Windows App Store) Development Environment===
 
