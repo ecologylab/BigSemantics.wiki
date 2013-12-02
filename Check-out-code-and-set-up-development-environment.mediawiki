@@ -122,9 +122,9 @@ Then click ''Finish''.
 
 Note that projects from different Git repositories do not depend on each other directly, which means if you developed new wrappers in BigSemanticsWrapperRepository, it won't automatically be made available to projects in BigSemanticsJava. To use your newly developed wrappers:
 
-* Use the ant target 'jar' in project BigSemanticsWrappers to build the wrapper jar file: <code>$ ant jar</code>. The script will build a jar containing wrappers. The built jar will be located in folder build/jar.
+* Use the ant script in project BigSemanticsWrappers to build the wrapper jar file: <code>$ ant</code>. The script will compile all the wrappers into metadata classes in Java, build two jar for wrappers and metadata classes respectively.
 
-* If you are using the conventional folder layout, the ant script will automatically copy the newly built jar so that it can be used by BigSemanticsJava projects. Otherwise, you will need to manually copy the built jar to BigSemanticsJava/lib.
+* If you are using the conventional folder layout, the ant script will automatically copy the newly built jars so that they can be used by BigSemanticsJava projects. Otherwise, you will need to manually copy the built jars (BigSemanticsWrappers.jar and BigSemanticsGeneratedClassesJava.jar) to BigSemanticsJava/lib.
 
 ===Building a C# (.NET, WinRT, Windows App Store) Development Environment===
 
