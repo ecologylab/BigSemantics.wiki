@@ -58,7 +58,9 @@ The following tools are required:
 
 * '''Java SE development environment (JDK)''' 1.6 or up. You can download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page].
 
-* '''Maven'''. We use maven to manage dependencies for some projects. Maven can be installed as command line tools, however, if you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. To install it, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL displayed in the "Update Sites" section in [http://eclipse.org/m2e/download/ the m2e download page].
+* '''Apache Maven'''. We use [http://maven.apache.org maven] to manage dependencies for some projects. Maven can be installed as command line tools, however, if you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. To install it, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL displayed in the "Update Sites" section in [http://eclipse.org/m2e/download/ the m2e download page].
+
+* '''Apache Ant'''. We use [http://ant.apache.org ant] to build components. Ant can be installed as command line tools, and if you use Eclipse it is already integrated.
 
 Optional but recommended:
 
