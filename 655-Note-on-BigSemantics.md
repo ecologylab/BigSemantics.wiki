@@ -2,22 +2,6 @@
 
 <table>
   <tr>
-    <td>acm.org</td>
-    <td>
-acm_portal<br/>
-acm_portal_author<br/>
-acm_portal_author_collaborators<br/>
-acm_portal_institution_profile
-    </td>
-    <td>
-http://dl.acm.org/citation.cfm?id=2063231.2063237&preflayout=flat<br/>
-http://dl.acm.org/citation.cfm?id=642611.642681&preflayout=flat<br/>
-http://dl.acm.org/author_page.cfm?id=81100203284&srt=meta_published_date%20dsc&role=Author&perpage=10<br/>
-http://dl.acm.org/author_page.cfm?id=81100203284&dsp=coll<br/>
-http://dl.acm.org/inst_page.cfm?id=1013772
-    </td>
-  </tr>
-  <tr>
     <td>airbnb.com</td>
     <td>
 airbnb
@@ -65,59 +49,6 @@ http://store.apple.com/us/buy-mac/imac?product=ME087LL/A&step=config
     </td>
   </tr>
   <tr>
-    <td>berkeley.edu</td>
-    <td>
-flamenco_object
-    </td>
-    <td>
-http://orange.sims.berkeley.edu/cgi-bin/flamenco.cgi/famuseum/Flamenco?q=objects:81&group=objects&index=15
-    </td>
-  </tr>
-  <tr>
-    <td>citeseerx.ist.psu.edu</td>
-    <td>
-citeseerx_citing<br/>
-citeseerx_search<br/>
-citeseerx_similar<br/>
-citeseerx_summary
-    </td>
-    <td>
-http://citeseerx.ist.psu.edu/showciting?doi=10.1.1.31.1768<br/>
-http://citeseerx.ist.psu.edu/search?q=pad+zooming+graphical+interface<br/>
-http://citeseerx.ist.psu.edu/viewdoc/similar?doi=10.1.1.167.1350&type=sc<br/>
-http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.167.1350
-    </td>
-  </tr>
-  <tr>
-    <td>citeulike.org</td>
-    <td>
-citeulike_author<br/>
-citeulike_paper<br/>
-citeulike_search<br/>
-citeulike_tag<br/>
-citeulike_user
-    </td>
-    <td>
-http://www.citeulike.org/author/Hearst:MA<br/>
-http://www.citeulike.org/user/jsun/author/Hofmann:T<br/>
-http://www.citeulike.org/user/dwenig/article/828279<br/>
-http://www.citeulike.org/user/laurapapaleo/article/2901818<br/>
-http://www.citeulike.org/search/all?q=latent+semantic<br/>
-http://www.citeulike.org/tag/semantic<br/>
-http://www.citeulike.org/user/yoelabreu84/tag/semantic<br/>
-http://www.citeulike.org/user/dwenig
-    </td>
-  </tr>
-  <tr>
-    <td>disasterscharter.org</td>
-    <td>
-icsmd_chartered_event
-    </td>
-    <td>
-http://www.disasterscharter.org/web/charter/activation_details?p_r_p_1415474252_assetId=ACT-432
-    </td>
-  </tr>
-  <tr>
     <td>ebay.com</td>
     <td>
 ebay_product
@@ -133,72 +64,6 @@ etsy_product
     </td>
     <td>
 http://www.etsy.com/listing/117020598/new-york-continuous-arm-windsor-chair-by?ref=fp_treasury_8
-    </td>
-  </tr>
-  <tr>
-    <td>flickr.com</td>
-    <td>
-flickr_author<br/>
-flickr_photo<br/>
-flickr_tag<br/>
-photostream
-    </td>
-    <td>
-http://www.flickr.com/people/maxfined/<br/>
-http://www.flickr.com/photos/kali-kold/8345182714/<br/>
-http://www.flickr.com/photos/sobrido/8137315867/<br/>
-http://www.flickr.com/photos/barockschloss/tags/potato/<br/>
-http://www.flickr.com/photos/kali-kold/
-    </td>
-  </tr>
-  <tr>
-    <td>gdacs.org</td>
-    <td>
-gdacs_earthquake
-    </td>
-    <td>
-http://www.gdacs.org/Earthquakes/report.aspx?eventid=123892&episodeid=123892&eventtype=EQ
-    </td>
-  </tr>
-  <tr>
-    <td>globecartoon.com</td>
-    <td>
-globe_cartoon
-    </td>
-    <td>
-http://public.globecartoon.com/cgi-bin/WebObjects/globecartoon.woa/wo/13.0.13.5.9
-    </td>
-  </tr>
-  <tr>
-    <td>google.com</td>
-    <td>
-google_image_search<br/>
-google_patent<br/>
-google_patent_author<br/>
-google_patent_image<br/>
-google_search
-    </td>
-    <td>
-http://www.google.com/search?hl=en&tbm=isch&q=earth<br/>
-https://www.google.com/search?tbm=isch&hl=en&q=watergate<br/>
-http://www.google.com/patents/US20100045705<br/>
-http://www.google.com/patents/US7953462<br/>
-http://www.google.com/search?tbo=p&tbm=pts&hl=en&q=ininventor:%22Natan+Linder%22<br/>
-http://www.google.com/search?tbo=p&tbm=pts&hl=en&q=ininventor:%22Patricia+Maes%22<br/>
-http://bks8.books.google.com/patents?id=kz_NAAAAEBAJ&printsec=abstract&img=1&zoom=1&sig=ACfU3U3KH5aI9FWAEoN6HkNrmXZT4i7ejg<br/>
-http://www.google.com/patents?id=dtIXAAAAEBAJ&output=text&pg=PA3&img=1&zoom=3&hl=en&q=fire+pit&cds=1&sig=ACfU3U11rwTzwz4BhgQj0ywkgkm6T6DKaQ&edge=0&edge=stretch&ci=108,127,774,1199<br/>
-https://www.google.com/search?q=exploratory+search&sourceid=chrome&ie=UTF-8
-    </td>
-  </tr>
-  <tr>
-    <td>guggenheim.org</td>
-    <td>
-guggen_artwork<br/>
-guggen_filter
-    </td>
-    <td>
-http://www.guggenheim.org/new-york/collections/collection-online/artwork/3484<br/>
-http://www.guggenheim.org/new-york/collections/collection-online/artists/963/Jackson%20Pollock
     </td>
   </tr>
   <tr>
@@ -220,111 +85,12 @@ http://www.homeaway.com/vacation-rental/p100000
     </td>
   </tr>
   <tr>
-    <td>ieee.org</td>
-    <td>
-ieee_xplore_article
-    </td>
-    <td>
-http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=1532126
-    </td>
-  </tr>
-  <tr>
-    <td>imdb.com</td>
-    <td>
-imdb_movie<br/>
-imdb_person
-    </td>
-    <td>
-http://www.imdb.com/title/tt0110912/<br/>
-http://www.imdb.com/title/tt0137523/<br/>
-http://www.imdb.com/name/nm0000199/<br/>
-http://www.imdb.com/name/nm0000487/<br/>
-http://www.imdb.com/name/nm0004266/
-    </td>
-  </tr>
-  <tr>
-    <td>metmuseum.org</td>
-    <td>
-met_artwork<br/>
-met_filter
-    </td>
-    <td>
-http://www.metmuseum.org/Collections/search-the-collections/436576<br/>
-http://www.metmuseum.org/Collections/search-the-collections/488690<br/>
-http://www.metmuseum.org/collections/search-the-collections?what=Metal
-    </td>
-  </tr>
-  <tr>
-    <td>moma.org</td>
-    <td>
-moma_artist<br/>
-moma_artwork
-    </td>
-    <td>
-http://www.moma.org/collection/artist.php?artist_id=4675<br/>
-http://www.moma.org/collection/object.php?object_id=78311
-    </td>
-  </tr>
-  <tr>
-    <td>netflix.com</td>
-    <td>
-netflix_movie
-    </td>
-    <td>
-http://movies.netflix.com/Movie/A_Dangerous_Method/70158333
-    </td>
-  </tr>
-  <tr>
     <td>newegg.com</td>
     <td>
 newegg_product
     </td>
     <td>
 http://www.newegg.com/Product/Product.aspx?Item=N82E16813128532
-    </td>
-  </tr>
-  <tr>
-    <td>nih.gov</td>
-    <td>
-pubmed_article<br/>
-pubmed_author<br/>
-pubmed_journal
-    </td>
-    <td>
-http://www.ncbi.nlm.nih.gov/pubmed/22439083<br/>
-http://www.ncbi.nlm.nih.gov/pubmed/23180662<br/>
-http://www.ncbi.nlm.nih.gov/pubmed?term=Shameli%20A[Author]&cauthor=true&cauthor_uid=23180662<br/>
-http://www.ncbi.nlm.nih.gov/pubmed?term=%22Eur+J+Immunol%22[jour]
-    </td>
-  </tr>
-  <tr>
-    <td>nsf.gov</td>
-    <td>
-nsf_award<br/>
-nsf_division<br/>
-nsf_investigator<br/>
-nsf_program
-    </td>
-    <td>
-http://www.nsf.gov/awardsearch/showAward.do?AwardNumber=0747428<br/>
-http://www.nsf.gov/awardsearch/showAward.do?AwardNumber=0803854<br/>
-http://www.nsf.gov/awardsearch/showAward.do?AwardNumber=1123972<br/>
-http://www.nsf.gov/awardsearch/showAward?AWD_ID=1247637&HistoricalAwards=false<br/>
-http://www.nsf.gov/div/index.jsp?div=IIS<br/>
-http://www.nsf.gov/awardsearch/advancedSearchResult?IncludeCoPI=true&PIFirstName=Andruid&PILastName=Kerne<br/>
-http://www.nsf.gov/awardsearch/piSearch.do?SearchType=piSearch&page=1&IncludeCOPI=true&PIFirstName=Andruid&PILastName=Kerne<br/>
-http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503286<br/>
-http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503302<br/>
-http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503581
-    </td>
-  </tr>
-  <tr>
-    <td>nytimes.com</td>
-    <td>
-nytimes
-    </td>
-    <td>
-http://www.nytimes.com/2012/08/28/science/earth/sea-ice-in-arctic-measured-at-record-low.html
     </td>
   </tr>
   <tr>
@@ -337,94 +103,6 @@ http://www.overstock.com/Home-Garden/Bodipedic-Essentials-8-inch-Queen-size-Memo
     </td>
   </tr>
   <tr>
-    <td>pinterest.com</td>
-    <td>
-pinterest_pin
-    </td>
-    <td>
-http://pinterest.com/pin/197525133629352022/
-    </td>
-  </tr>
-  <tr>
-    <td>rhizome.org</td>
-    <td>
-rhizome_artist<br/>
-rhizome_artwork<br/>
-rhizome_collection<br/>
-rhizome_tag
-    </td>
-    <td>
-http://rhizome.org/profile/uiuuii/<br/>
-http://rhizome.org/artbase/artwork/3272/<br/>
-http://rhizome.org/artbase/collections/6/<br/>
-http://rhizome.org/artbase/tag/animation/
-    </td>
-  </tr>
-  <tr>
-    <td>rottentomatoes.com</td>
-    <td>
-rotten_movie<br/>
-rotten_person
-    </td>
-    <td>
-http://www.rottentomatoes.com/m/inglourious_basterds/<br/>
-http://www.rottentomatoes.com/celebrity/keir_dullea/
-    </td>
-  </tr>
-  <tr>
-    <td>samsclub.com</td>
-    <td>
-samsclub_mobile_product<br/>
-samsclub_product
-    </td>
-    <td>
-http://m.samsclub.com/ip/showtime-reclining-sectional-with-console-storage/180248<br/>
-http://www.samsclub.com/sams/cortina-pub-back-reclining-living-room-3-pcs/prod2360758.ip?navAction=push
-    </td>
-  </tr>
-  <tr>
-    <td>sciencedirect.com</td>
-    <td>
-science_direct_article
-    </td>
-    <td>
-http://www.sciencedirect.com/science/article/pii/S1570826808000693
-    </td>
-  </tr>
-  <tr>
-    <td>scopus.com</td>
-    <td>
-scopus_article<br/>
-scopus_author<br/>
-scopus_search
-    </td>
-    <td>
-http://www.scopus.com/record/display.url?eid=2-s2.0-35348863146&origin=resultslist&sort=plf-f&src=s&sot=aut&sdt=a&sl=35&s=AU-ID%28%22Huynh%2c+David+F.%22+7005439892%29<br/>
-http://www.scopus.com/record/display.url?eid=2-s2.0-49949098043&origin=resultslist&sort=plf-f&src=s&sot=aut&sdt=a&sl=35&s=AU-ID%28%22Huynh%2c+David+F.%22+7005439892%29<br/>
-http://www.scopus.com/authid/detail.url?authorId=7005439892<br/>
-http://www.scopus.com/results/citedbyresults.url?sort=plf-f&cite=2-s2.0-56049084874&src=s&imp=t&sot=cite&sdt=a&sl=0&origin=inward<br/>
-http://www.scopus.com/results/results.url?sort=plf-f&src=s&sot=aut&sdt=a&sl=17&s=AU-ID%287005439892%29&origin=AuthorProfile&reselectAuthorsLinkName=Huynh%2c+David+F.
-    </td>
-  </tr>
-  <tr>
-    <td>slashdot.org</td>
-    <td>
-slashdot_article
-    </td>
-    <td>
-http://science.slashdot.org/story/12/09/14/1834239/smooth-high-definition-video-of-curiositys-landing-on-mars
-    </td>
-  </tr>
-  <tr>
-    <td>tandfonline.com</td>
-    <td>
-informa_world
-    </td>
-    <td>
-http://www.tandfonline.com/doi/ref/10.1080/15332861.2012.689565
-    </td>
-  </tr>
-  <tr>
     <td>target.com</td>
     <td>
 target_mobile_product<br/>
@@ -433,20 +111,6 @@ target_product
     <td>
 http://m.target.com/p/threshold-farrah-fretwork-window-panel/-/A-13976559<br/>
 http://www.target.com/p/keurig-elite-single-cup-home-brewing-system-k40/-/A-10174593
-    </td>
-  </tr>
-  <tr>
-    <td>tate.org.uk</td>
-    <td>
-tate_artist<br/>
-tate_artwork<br/>
-tate_filter
-    </td>
-    <td>
-http://www.tate.org.uk/art/artists/cy-twombly-2079<br/>
-http://www.tate.org.uk/art/artworks/fontana-spatial-concept-waiting-t00694<br/>
-http://www.tate.org.uk/art/artworks/guerrilla-girls-no-title-p78793<br/>
-http://www.tate.org.uk/art/artworks?st=227
     </td>
   </tr>
   <tr>
@@ -470,26 +134,6 @@ http://www.tripadvisor.com/Attraction_Review-g60713-d104675-Reviews-Golden_Gate_
     </td>
   </tr>
   <tr>
-    <td>tv.com</td>
-    <td>
-tv_com_show
-    </td>
-    <td>
-http://www.tv.com/shows/house
-    </td>
-  </tr>
-  <tr>
-    <td>twitter.com</td>
-    <td>
-twitter_microblog<br/>
-twitter_search_results
-    </td>
-    <td>
-https://twitter.com/nytimes<br/>
-https://twitter.com/search?q=%23socialinnovation
-    </td>
-  </tr>
-  <tr>
     <td>urbanspoon.com</td>
     <td>
 urban_spoon_genre<br/>
@@ -501,104 +145,12 @@ http://www.urbanspoon.com/r/114/875031/restaurant/College-Station/Christophers-W
     </td>
   </tr>
   <tr>
-    <td>uspto.gov</td>
-    <td>
-patent_classification
-    </td>
-    <td>
-http://www.uspto.gov/web/patents/classification/uspc725/defs725.htm
-    </td>
-  </tr>
-  <tr>
-    <td>walmart.com</td>
-    <td>
-walmart_product
-    </td>
-    <td>
-http://www.walmart.com/ip/The-Hobbit-An-Unexpected-Journey-DVD-UltraViolet-Widescreen/23263613<br/>
-http://www.walmart.com/ip/Twister-Dance/21097609
-    </td>
-  </tr>
-  <tr>
-    <td>whitney.org</td>
-    <td>
-whitney_art<br/>
-whitney_search<br/>
-whitney_watch_and_listen
-    </td>
-    <td>
-http://whitney.org/Collection/OscarBluemner/6766<br/>
-http://whitney.org/Search?query=Georgia+O%27Keeffe<br/>
-http://whitney.org/WatchAndListen/Artists?play_id=903
-    </td>
-  </tr>
-  <tr>
-    <td>wikipedia.org</td>
-    <td>
-wikipedia_category<br/>
-wikipedia_page
-    </td>
-    <td>
-http://en.wikipedia.org/wiki/Category:Brand_name_materials<br/>
-http://en.wikipedia.org/wiki/Category:Theoretical_physicists<br/>
-http://en.wikipedia.org/wiki/Type_system<br/>
-http://en.wikipedia.org/wiki/Velcro
-    </td>
-  </tr>
-  <tr>
-    <td>wordpress.com</td>
-    <td>
-wordpress_blog<br/>
-wordpress_post
-    </td>
-    <td>
-http://babydot74.wordpress.com/<br/>
-http://chocolatebottle.wordpress.com/<br/>
-http://dirophil.wordpress.com/<br/>
-http://ohnaturelle.wordpress.com/<br/>
-http://poffdevblog.wordpress.com/<br/>
-http://readcookdevour.wordpress.com/<br/>
-http://thingswemake.wordpress.com/<br/>
-http://traveleat.wordpress.com/<br/>
-http://babydot74.wordpress.com/2012/09/17/whats-for-dinner/<br/>
-http://chocolatebottle.wordpress.com/2012/09/13/disney-social-media-moms-on-the-road-charlotte/<br/>
-http://ohnaturelle.wordpress.com/2012/09/11/the-waterfront-restaurant/
-    </td>
-  </tr>
-  <tr>
-    <td>wund.com</td>
-    <td>
-wu_weather_mobile
-    </td>
-    <td>
-http://i.wund.com/US/TX/College_Station.html
-    </td>
-  </tr>
-  <tr>
-    <td>wunderground.com</td>
-    <td>
-wu_weather_report
-    </td>
-    <td>
-http://www.wunderground.com/US/77840?MR=1
-    </td>
-  </tr>
-  <tr>
     <td>yelp.com</td>
     <td>
 yelp_business
     </td>
     <td>
 http://www.yelp.com/biz/the-republic-college-station
-    </td>
-  </tr>
-  <tr>
-    <td>youtube.com</td>
-    <td>
-youtube_video
-    </td>
-    <td>
-http://www.youtube.com/watch?v=NLlGopyXT_g
     </td>
   </tr>
 </table>
