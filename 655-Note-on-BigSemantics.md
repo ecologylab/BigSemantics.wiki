@@ -166,7 +166,7 @@ yelp_business
 
 # Use the BigSemantics Service
 
-The BigSemantics Service provides convenient access to meta-metadata wrappers and extracted metadata over HTTP. See the [API documentation] for usage.
+The BigSemantics Service provides convenient access to meta-metadata wrappers and extracted metadata over HTTP. See the [API documentation](https://github.com/ecologylab/BigSemantics/wiki/Use-BigSemantics-Service#wiki-access-bigsemantics-service) for usage.
 
 Note that if you access the BigSemantics Service from JavaScript, you may want to use the JSONP format since it allows for cross-site service invocation. To use this format, you will need to provide a callback function which will be invoked with the returned metadata object when the service call finishes.
 
