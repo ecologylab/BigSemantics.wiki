@@ -163,3 +163,21 @@ yelp_business
     </td>
   </tr>
 </table>
+
+# Use the BigSemantics Service
+
+The BigSemantics Service provides convenient access to meta-metadata wrappers and extracted metadata over HTTP. See the [API documentation] for usage.
+
+Note that if you access the BigSemantics Service from JavaScript, you may want to use the JSONP format since it allows for cross-site service invocation. To use this format, you will need to provide a callback function which will be invoked with the returned metadata object when the service call finishes.
+
+# I Want More Wrappers!
+
+You are encouraged to author your own wrappers. Follow the following steps:
+
+1. Fork the [BigSemanticsWrapperRepository](https://github.com/ecologylab/BigSemanticsWrapperRepository) project which contains all wrappers.
+
+2. Follow the [development tutorials](https://github.com/ecologylab/BigSemantics/wiki#wiki-tutorials) to learn about how to author wrappers, and author wrappers for your target websites.
+
+3. Send a [Pull Request](https://help.github.com/articles/using-pull-requests) to us, to share your wrapper with other developers!
+
+Or, you can also file a [GitHub issue](https://github.com/ecologylab/BigSemanticsWrapperRepository/issues) to request new wrappers. Please include at least one example URL of the web resources you want to wrap, and provide descriptions of what information you need in the wrapper. In our spare time, we will try to address these requests.
