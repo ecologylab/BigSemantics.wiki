@@ -1,24 +1,27 @@
 BigSemantics provides a service that accepts a URL, extracts metadata, and returns as a document in a given format. The service can be used to build thin clients on desktop, mobile devices, and in the cloud.
 
-==Access BigSemantics service==
+== Access BigSemantics service ==
 
 The Interface Ecology Lab hosts a BigSemantics service at http://ecology-service.cse.tamu.edu, freely available for non-commercial uses. However, there is absolutely NO GUARANTEE of its availability, usability, or performance, and it may be changed without notice. Please do NOT abuse.
 
-===API===
+=== API ===
 
-The service features the following API by HTTP GET requests. For each request, &lt;format&gt; can be 'xml' for XML, 'json' for JSON, or 'jsonp' for JSONP (used with JavaScript). If the &lt;format&gt; is 'jsonp', the request can use another query parameter &lt;callback as the name of the callback function.
+The service features the following API by HTTP GET requests.
 
-; http://ecology-service.cse.tamu.edu/BigSemanticsService/mmdrepository.&lt;format&gt;
-: Returns the whole wrapper repository as a single file, in the given format. Supported formats include XML (xml), JSON (json), and JSONP (jsonp) for use with JavaScript. The format support applies to other requests for the service, too. For example, http://ecology-service.cse.tamu.edu/BigSemanticsService/mmdrepository.xml will return the wrapper repository in XML.
+* '''http://ecology-service.cse.tamu.edu/BigSemanticsService/mmdrepository.&lt;format&gt;''' : Returns the whole wrapper repository as a single file, in the given format.
 
-; http://ecology-service.cse.tamu.edu/BigSemanticsService/metametadata.&lt;format&gt;?name=&lt;mmd_name&gt;
-: Returns a wrapper by its name, as a &lt;meta_metadata&gt; object.
+* '''http://ecology-service.cse.tamu.edu/BigSemanticsService/mmd.&lt;format&gt;?name=&lt;mmd_name&gt;''' : Returns a wrapper by its name, as a &lt;meta_metadata&gt; object.
 
-; http://ecology-service.cse.tamu.edu/BigSemanticsService/metametadata.&lt;format&gt;?url=&lt;url&gt;
-: Returns a wrapper that will be selected for the given URL, as a &lt;meta_metadata&gt; object.
+* '''http://ecology-service.cse.tamu.edu/BigSemanticsService/mmd.&lt;format&gt;?url=&lt;url&gt;''' : Returns a wrapper that applies to the given URL, as a &lt;meta_metadata&gt; object.
 
-; http://ecology-service.cse.tamu.edu/BigSemanticsService/metadata.&lt;format&gt;?url=&lt;url&gt;
-: Returns a metadata object that is extracted from the given URL using appropriate wrapper.
+* '''http://ecology-service.cse.tamu.edu/BigSemanticsService/metadata.&lt;format&gt;?url=&lt;url&gt;''' : Returns a metadata object that is extracted from the given URL using appropriate wrapper.
+
+For each of the above requests, &lt;format&gt; can be '''xml''' for XML, '''json''' for JSON, or '''jsonp''' for JSONP (used with JavaScript).
+
+Specifically, if the &lt;format&gt; is '''jsonp''', the request can use another query parameter &lt;callback&gt; to pass in the name of the callback function:
+
+* '''http://ecology-service.cse.tamu.edu/BigSemanticsService/metadata.jsonp?url=&lt;url&gt&amp;callback=&lt;callback_function_name&gt;''' : This returns a metadata object wrapped in a function call. Therefore, you can write a JavaScript function that accepts a metadata object as its sole argument, e.g. to visualize and operate on extracted metadata. When the service call finishes, the callback function will be called with the extracted metadata object.
+
 
 ==Examples==
 
