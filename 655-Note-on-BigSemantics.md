@@ -2,7 +2,7 @@
 
 # Example Domains and Wrappers
 
-Here lists some existing wrappers that you may find useful:
+BigSemantics comes with [a repository of wrappers](https://github.com/ecologylab/BigSemantics/wiki#wiki-wrapper-repository) that you can use immediately. The following table shows some examples. You can use the [interactive wrapper ontology visualization](http://ecology-service.cse.tamu.edu/metametadata_ontology.html) to explore other wrappers.
 
 <table>
   <tr>
