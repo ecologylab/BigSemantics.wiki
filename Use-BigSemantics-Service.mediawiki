@@ -14,7 +14,7 @@ The service features the following API by HTTP GET requests.
 
 * '''http://ecology-service.cse.tamu.edu/BigSemanticsService/mmd.&lt;format&gt;?url=&lt;url&gt;''' : Returns a wrapper that applies to the given URL, as a &lt;meta_metadata&gt; object.
 
-* '''http://ecology-service.cse.tamu.edu/BigSemanticsService/metadata.&lt;format&gt;?url=&lt;url&gt;''' : Returns a metadata object that is extracted from the given URL using appropriate wrapper. Setting the reload flag to true tells the service to reload the page and extract fresh metadata. Try this if pages are working in a development environment but not in MICE.
+* '''http://ecology-service.cse.tamu.edu/BigSemanticsService/metadata.&lt;format&gt;?url=&lt;url&gt;&reload=&lt;true/false&gt;''' : Returns a metadata object that is extracted from the given URL using appropriate wrapper. Setting the reload flag to true tells the service to reload the page and extract fresh metadata. 
 
 For each of the above requests, &lt;format&gt; can be '''xml''' for XML, '''json''' for JSON, or '''jsonp''' for JSONP (used with JavaScript).
 
