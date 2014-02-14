@@ -1,56 +1,58 @@
 ==Introduction==
 
-'''BigSemantics''' is a free and open-source software architecture for developing powerful new interaction paradigms and other applications based on supporting metadata semantics from diverse information sources. BigSemantics includes the meta-metadata language (including inheritance mechanisms and code generators), a repository of meta-metadata wrappers, the BigSemantics service, and a powerful runtime library for clients and servers. 
-BigSemantics enables authoring a new class of dynamic interfaces to web semantics, such as [http://ecologylab.net/mice MICE].
+'''BigSemantics''' is a free and open-source software architecture for developing powerful applications that present interactive metadata semantics from diverse information sources. An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE)] which helps the user maintain context while exploring linked semantics.
+
+BigSemantics provides a meta-metadata language for defining metadata types, a repository of meta-metadata types supporting a wide range of sources, runtime libraries for conveniently accessing and using semantics in different programming languages, and a web service that is available to the public.
 
 ===Metadata===
 
-'''Metadata''' is defined as data about data. Suppose you had a library of music as a data set. The songs themselves would be considered data. Things such as genre and artist would be considered metadata because they are information about the data. Each individual piece of information, such as genre or artist, is often referred to as a '''property''' or a '''field'''. Metadata is also referred to as 'semantic data'.
+'''Metadata''' means data about data. Suppose you had a library of music as a data set. The songs themselves would be considered data. For each and every song, information such as title, artist, album, genre and duration would be considered metadata, because they are data about data (i.e. the songs in this case). Each individual piece of information, such as the title, is often referred to as a '''property''' or a '''field'''.
+
+Metadata is also referred to as 'semantic data' or 'semantics' in different contexts.
 
 ===Meta-Metadata===
 
-With BigSemantics, developers and other curators author application-independent, reusable code blocks, in the [http://ecologylab.net/research/publications/metaMetadataCIKM.pdf meta-metadata] language, called '''wrappers''', to specify data models, extraction rules, presentation rules, and semantic actions, for metadata. The wrappers represent deeply nested and cross-linked data, such as a movie, its actors, and their movies; a product, its best seller lists, and their products; and an article and its citation articles.
+With BigSemantics, developers and other curators author application-independent, reusable code blocks called '''wrappers''', in the [http://ecologylab.net/research/publications/metaMetadataCIKM.pdf meta-metadata] language, to specify data models, extraction rules, presentation semantics, and semantic actions of metadata. The meta-metadata language supports representing nested, cross-linked, and recursive data models. For example, metadata for books can contain metadata for their authors, while metadata for authors can again contain metadata for their books.
 
-The BigSemantics software architecture enables extraction and processing of metadata from web pages and web services, using wrappers. Wrappers are compiled into native classes, called '''metadata classes'''. Extracted metadata is mapped to instances of metadata classes for convenient use.
+At runtime, BigSemantics (in the form of a library or a web service) extracts metadata from web pages using wrappers. To make semantics conveniently accessible from Java or C# programs, BigSemantics automatically generates native classes using data models defined in wrappers, which are called '''metadata classes'''. Extracted metadata is mapped to native Java or C# instances of metadata classes for use in program.
 
 ===How it works===
 
-BigSemantics addresses different stages of '''the whole life-cycle of metadata''': data structure definition, information extraction, presentation, and actions. In contrast, RDF only addresses schema definition and metadata representation; however other stages such as producing and consuming RDF can be non-trivial.
+BigSemantics addresses different stages of the life-cycle of metadata: data structure definition, information extraction, presentation, and actions. In contrast, RDF only addresses schema definition and metadata representation. Publishing semantics in RDF and consuming RDF data can be difficult, and is less known to developers.
 
 <img src=http://ecologylab.net/research/bigsemantics/images/meta-metadataPipeline5-1.png />
 
-;Metadata Definition
-: Using BigSemantics begins with authoring wrappers in the meta-metadata language, first to specify the data structures that internally represent a particular type of metadata. This structure consists of a set of field declarations. The structures are strongly typed, and may be nested, as per the needs of use. Structure re-use, as in object-oriented programming, is also possible, so that the artist description above could be used both for musicians and, say, also for actors.
+;Data Structure Definition
+: Wrappers define the data models for different kinds of metadata, such as books or electronic products. Data models are strongly typed, consist of field declarations, and may be nested, cross-linked, or recursive. Defined data structures (i.e. types) can be reused by inheritance, like in object-oriented programming languages.
 
 ;Information Extraction
-: Information extraction describes how to populate instances of metadata from information sources. Thus, we can specify patterns, using XPath and regular expressions, for saying just how to extract the musician info from an MTV artist page.
+: For each metadata field, extraction rules can be specified on the corresponding field in the wrapper, to define where to find the relevant information from the source web page, and how to transform it. BigSemantics supports XPath and regular expressions for finding and transforming information.
 
 ;Semantic Actions
-: Semantic actions are the tasks to perform with the now processed information. Using these actions you can perform "bridge functions," which connect to the collection representation applications, such as to gather and crawl links, and present information to the user. You can also specify control structures, as in a typical programming language.
+: Wrapper authors can specify semantic actions which will be performed on extracted metadata. BigSemantics supports semantic actions such as normalizing the input URL, branching on condition, looping, and "bridge functions" that connect to the applications and execute user defined tasks.
 
-;Presentation
-: Presentation rules enable specifying CSS styles for particular fields, the order they are displayed in, whether some fields are hidden, and whether some serve as navigation links.
+;Presentation Semantics
+: Presentation semantics are high level directives or CSS styles for guiding the presentation of extracted metadata. For example, MICE uses presentation semantics to change font, re-order or hide fields, and create navigation links when displaying metadata.
 
 ===Wrapper Repository===
 
-The web is a heterogeneous and interconnected hypermedia space.
-User tasks often require multiple types and sources of metadata.
-BigSemantics addresses this heterogeneity by providing a repository of meta-metadata wrappers supporting different types and sources, and a polymorphic type system that maximizes reuse. This is where all the wrappers authored so far live, and where you will add new wrappers, if you choose to author them.
+The web is a heterogeneous and interconnected space of hypermedia.
+User tasks often require multiple metadata types and information sources.
+BigSemantics addresses this heterogeneity by providing a repository of meta-metadata wrappers supporting a wide range of types and sources, and a polymorphic type system that maximizes reuse.
 
-The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on, scaling BigSemantics up to a wide range of use cases. A meta-metadata wrapper encompasses data models, selectors, extraction rules, operations, and presentation rules.
+The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on. The repository is distributed with BigSemantics and is [https://github.com/ecologylab/BigSemanticsWrapperRepository hosted on GitHub].
 
+In the repository, wrappers written in meta-metadata are organized by inheritance, in a hierarchical type system, making it easy to reuse and extend.
 Click the following image to explore supported types and sources using our [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive wrapper ontology visualization].
+Polymorphism of the metadata type system enables seamlessly integrating new wrappers into existing systems. The repository and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web.
 
 [http://ecology-service.cse.tamu.edu/metametadata_ontology.html [[http://ecologylab.net/research/bigsemantics/images/types.svg|width=900px]]]
-
-In the repository, wrappers written in meta-metadata are organized by inheritance, with polymorphism, in a hierarchical type system, making it easy to reuse and extend.
-The polymorphic metadata type system enables seamlessly integrating new wrappers  into existing systems. The repository and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web. Curators and developers: fork the repository and author new wrappers to specify new metadata schemas or wrap new information sources.
-
-The [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project on GitHub contains the wrapper repository and mapping classes in different languages.
 
 ===Research===
 
 For publications related to BigSemantics (previously known as meta-metadata), see [http://ecologylab.net/bigsemantics our research page].
+
+
 
 ==Scenarios==
 
