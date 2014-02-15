@@ -123,4 +123,4 @@ Code samples can be found <a href="https://github.com/ecologylab/BigSemanticsJav
 
 ==Support==
 
-For general support, please contact us at '''&#109;&#101;&#116;&#97;&#109;&#101;&#116;&#97;&#100;&#97;&#116;&#97;&#64;&#103;&#111;&#111;&#103;&#108;&#101;&#103;&#114;&#111;&#117;&#112;&#115;&#46;&#99;&#111;&#109;'''.
+For general support, please contact us at <a href='&#109;a&#105;lto&#58;b%&#54;&#57;%67s&#101;ma%6Etic%73&#64;g%6F&#111;g&#37;&#54;Ce%&#54;7rou%70&#115;&#46;c&#111;&#37;6D'>&#98;igs&#101;mant&#105;cs&#64;go&#111;g&#108;egr&#111;&#117;p&#115;&#46;&#99;o&#109;</a>.
