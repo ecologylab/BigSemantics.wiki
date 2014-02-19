@@ -136,6 +136,7 @@ The solution is a delicate structure called ''selectors'' that helps BigSemantic
 
 One wrapper can have multiple selectors, to specify multiple situations that this wrapper should be used. If the input URL matches '''''any''''' of the selectors for a wrapper, the wrapper will be used.
 
+Note: ampersands in URL's will cause an error. Replace any '&' with '&amp;'.
 ===Using URL Patterns===
 
 The most widely used selectors specify the URL pattern for information resources that a wrapper should handle. There are 3 types of patterns:
