@@ -87,13 +87,15 @@ Check out the <a href="#wiki-i-want-more-wrappers">I Want More Wrappers!</a> sec
 
 ===Develop Web Applications with BigSemantics===
 
-TBD
+With the '''BigSemantics Web Service''', web developers can:
+* access semantics from web documents on supported websites by calling the service with the document URL;
+* access the corresponding wrapper that includes schema and presentation semantics, for the interface to present semantics in usable ways.
 
-[[Metadata-In-Context-Expander-(MICE)|Metadata In-Context Expander (MICE)]] is a JavaScript application built upon BigSemantics. With MICE, you can dynamically extract metadata from supported websites and see it in your browser with a clean interface. You can also click on the plus sign (+) to expand connected metadata just in place, without having to go to that page.
+The BigSemantics Web Service supports XML and JSON as return formats. In addition, the service supports a JSONP format, which wraps the JSON response in a JavaScript callback function for convenient use with JavaScript. The callback function will be invoked when the JSON response is returned to the client web application, with the extracted metadata in JSON as its first argument. Checkout the [https://github.com/ecologylab/BigSemantics/wiki/Use-BigSemantics-Service#wiki-access-bigsemantics-service API documentation] for its usage.
 
-This [http://ecologylab.net/research/bigsemantics/MICE/index.html demo] allows you to also see the wrapper and structure of extracted semantic data. '''It's a great way of getting a feel of what BigSemantics can do for you.'''
+[[Metadata-In-Context-Expander-(MICE)|Metadata In-Context Expander (MICE)]] is a example web application in JavaScript that is built upon the BigSemantics Web Service. MICE supports exploring linked metadata by clicking on the plus sign (+) on applicable fields. Linked metadata will be brought into the current index, without actually navigating to the target page, to reduce the cost of switching contexts.
 
-For the code of and development with MICE, see [https://github.com/ecologylab/BigSemanticsJavaScript <code>BigSemanticsJavaScript</code>].
+For hosting your own BigSemantics Web Service, check out the [https://github.com/ecologylab/BigSemanticsService BigSemanticsService] project and [https://github.com/ecologylab/BigSemanticsService/wiki its wiki]. For using and developing MICE, see the [https://github.com/ecologylab/BigSemanticsJavaScript BigSemanticsJavaScript] project.
 
 * [[Use BigSemantics service]]
 
