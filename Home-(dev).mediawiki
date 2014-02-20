@@ -97,14 +97,25 @@ The BigSemantics Web Service supports XML and JSON as return formats. In additio
 
 For hosting your own BigSemantics Web Service, check out the [https://github.com/ecologylab/BigSemanticsService BigSemanticsService] project and [https://github.com/ecologylab/BigSemanticsService/wiki its wiki]. For using and developing MICE, see the [https://github.com/ecologylab/BigSemanticsJavaScript BigSemanticsJavaScript] project.
 
-* [[Use BigSemantics service]]
-
 ===Develop Java / C# Applications with BigSemantics===
 
-TBD
+You can also use BigSemantics in your Java or C# applications.
 
+To make it easy to use semantics in these applications, BigSemantics automatically generates native '''metadata classes''' in the target programming language, which have the same data structures as the metadata defined by wrappers, through the process of ''compiling''. At runtime, BigSemantics will map extracted semantics to instances of these metadata classes, and your program can operate on these instances the same way as it operates on native objects.
+
+===Tutorials===
+
+* [[Tutorial on compiling wrappers | Compile wrappers]]
 * [[Use extracted metadata in program]]
-* [[Exchange semantic data across system boundaries]]
+* [[Exchange semantic data across system boundaries | Exchange (serialize / deserialize) semantics]]
+
+===Code Samples===
+
+Code samples can be found <a href="https://github.com/ecologylab/BigSemanticsJava/tree/master/BigSemanticsSDK/src/ecologylab/bigsemantics/example">in the <code>BigSemanticsSDK</code> project</a>:
+
+* [[Code-samples#wiki-Weather_Data_Collector | Weather data collector]]
+* [[Code-samples#wiki-Search_Multiple_Engines | Search multiple engines]]
+* [[Code-samples#wiki-Linking_Semantics | Link semantic data from different web sites]]
 
 
 
@@ -112,28 +123,19 @@ TBD
 
 It is possible that you want to work with semantics from a web site but BigSemantics has not yet provided support for that site. Don't worry, one of the advantages of using BigSemantics is that you can author your own wrapper and then be able to work with that site!
 
-This section will show you how to author your own wrapper for an unsupported web site. First, you need to set up a development environment. Then, you will learn about the in-and-outs of wrappers: defining data structures, attaching extraction rules, and so on. The Wrapper Dev Assist tool can help you handle some details.
-
-Don't forget to use [https://github.com/ecologylab/BigSemanticsWrapperRepository/pull/new/master Pull Requests] to share your wrappers to the world!
+This section will show you how to author your own wrapper for an unsupported web site. First, you need to set up a development environment. Then, you will learn about the in-and-outs of wrappers: defining data structures, extracting semantics, and attaching presentation semantics and semantic actions. The Wrapper Dev Assist tool can help you handle some details.
 
 ===Tutorials===
 
-* [[Check out code and set up development environment]]
-* [[Tutorial on wrapper dev assist | Run the wrapper development assist]]
+* [[Check out code and set up a development environment]]
+* [[Tutorial on wrapper dev assist | Run the Wrapper Dev Assist]]
 * [[Tutorial on data structure definition | Define data structures]]
-* [[Tutorial on information extraction| Extract semantics]]
+* [[Tutorial on information extraction | Extract semantics]]
 * [[Tutorial on semantic actions| Attach presentation semantics and semantic actions]]
 * [[Tutorial on testing in mice | Visualize semantics in MICE]]
-* [[Tutorial on compiling wrappers | Compile wrappers]]
 * [[Tutorial on advanced wrapper features | Advanced wrapper features]]
 
-===Code Samples===
-
-Code samples can be found <a href="https://github.com/ecologylab/BigSemanticsJava/tree/master/BigSemanticsSDK/src/ecologylab/bigsemantics/example">in the <code>BigSemanticsSDK</code> project</a>.
-
-* [[Code-samples#wiki-Weather_Data_Collector|Weather data collector]]
-* [[Code-samples#wiki-Search_Multiple_Engines|Search multiple engines]]
-* [[Code-samples#wiki-Linking_Semantics|Link semantic data from different web sites]]
+Don't forget to use [https://github.com/ecologylab/BigSemanticsWrapperRepository/pull/new/master Pull Requests] to share your wrappers to the world!
 
 ===Specifications===
 
