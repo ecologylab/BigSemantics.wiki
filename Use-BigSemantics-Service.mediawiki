@@ -10,11 +10,11 @@ The service can be accessed through HTTP GET requests. Different functionalities
 
 The paths shown in the table are partial paths, and should be accessed by concatenating them with the base URL. The base URL for the service is <code>http://<your-bigsemantics-service-host>/BigSemanticsService</code>, where you can fill in your own service host name. We provide a service host at <code>ecology-service.cse.tamu.edu</code>.
 
-<code>&lt;format&gt;</code> in the table can be <code>xml</code>, <code>json</code>, or <code>jsonp</code> (for metadata requests only). In particular, when you use <code>jsonp</code> for a metadata request, the <code>callback</code> parameter should be a JavaScript function name that accepts one parameter. It will be used to wrap the extracted metadata object (as the argument) in a call to the callback function. In this way, when metadata is extracted and returned, the callback function -- implemented in your web application -- will be called to process and present the extracted metadata.
+<code><format></code> in the table can be <code>xml</code>, <code>json</code>, or <code>jsonp</code> (for metadata requests only). In particular, when you use <code>jsonp</code> for a metadata request, the <code>callback</code> parameter should be a JavaScript function name that accepts one parameter. It will be used to wrap the extracted metadata object (as the argument) in a call to the callback function. In this way, when metadata is extracted and returned, the callback function -- implemented in your web application -- will be called to process and present the extracted metadata.
 
 <table>
   <tr>
-    <th>Path (after base URL)</th>
+    <th width="20%">Path (after base URL)</th>
     <th>Parameters</th>
     <th>Description</th>
     <th>Example</th>
@@ -22,20 +22,34 @@ The paths shown in the table are partial paths, and should be accessed by concat
   <tr>
     <td>/mmdrepository.&lt;format&gt;</td>
     <td></td>
-    <td>Returns the whole wrapper repository as a single file, in the given format.</td>
-    <td>http://ecology-service.cse.tamu.edu/BigSemanticsService/mmdrepository.json</td>
+    <td>
+<ul>
+<li>Returns the whole wrapper repository as a single file, in the given format.</li>
+</ul>
+    </td>
+    <td><a href="http://ecology-service.cse.tamu.edu/BigSemanticsService/mmdrepository.xml">Repository</a></td>
   </tr>
   <tr>
     <td>/mmd.&lt;format&gt;</td>
     <td>name<br>url</td>
-    <td>Returns the wrapper with the specified name or the wrapper that applies to the specified URL. The two parameters should not be used together.</td>
-    <td>http://ecology-service.cse.tamu.edu/BigSemanticsService/mmd.xml?url=http%3A%2F%2Fdl.acm.org%2Fcitation.cfm%3Fid%3D1871437.1871580</td>
+    <td>
+<ul>
+<li>Returns the wrapper with the specified name or the wrapper that applies to the specified URL. The two parameters should not be used together.</li>
+</ul>
+    </td>
+    <td><a href="http://ecology-service.cse.tamu.edu/BigSemanticsService/mmd.xml?url=http%3A%2F%2Fdl.acm.org%2Fcitation.cfm%3Fid%3D1871437.1871580">Wrapper</a></td>
   </tr>
   <tr>
     <td>/metadata.&lt;format&gt;</td>
     <td>url<br>reload<br>callback</td>
-    <td>Returns a metadata object that is extracted from the given URL using appropriate wrapper.<br>In most cases, the service will cache extracted metadata for a certain amount of time to reduce network load, unless the <code>reload</code> is set to true, in which case the service will refresh its cache and extract fresh metadata. Caching can be disabled for particular type or source in the wrapper.<br>When you use the <code>jsonp</code> format, the <code>callback</code> parameter is required, as explained before.</td>
-    <td>http://ecology-service.cse.tamu.edu/BigSemanticsService/metadata.xml?url=http%3A%2F%2Fdl.acm.org%2Fcitation.cfm%3Fid%3D1871437.1871580</td>
+    <td>
+<ul>
+<li>Returns a metadata object that is extracted from the given URL using appropriate wrapper.</li>
+<li>In most cases, the service will cache extracted metadata for a certain amount of time to reduce network load, unless the <code>reload</code> is set to true, in which case the service will refresh its cache and extract fresh metadata. Caching can be disabled for particular type or source in the wrapper.</li>
+<li>When you use the <code>jsonp</code> format, the <code>callback</code> parameter is required, as explained before.</li>
+</ul>
+    </td>
+    <td><a href="http://ecology-service.cse.tamu.edu/BigSemanticsService/metadata.xml?url=http%3A%2F%2Fdl.acm.org%2Fcitation.cfm%3Fid%3D1871437.1871580">Metadata</a></td>
   </tr>
 </table>
 
