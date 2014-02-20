@@ -1,4 +1,4 @@
-Exchanging semantic data is supported by serializing and deserializing metadata object through [[S.IM.PL]].
+Exchanging semantic data is supported by serializing and deserializing metadata object through [https://github.com/ecologylab/simpl/wiki S.IM.PL].
 
 ==Serializing metadata==
 
