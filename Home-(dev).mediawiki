@@ -117,13 +117,13 @@ Don't forget to use [https://github.com/ecologylab/BigSemanticsWrapperRepository
 ===Tutorials===
 
 * [[Check out code and set up development environment]]
-* [[Tutorial on data structure definition | data structure definition]]
-* [[Tutorial on information extraction| information extraction]]
-* [[Tutorial on semantic actions| semantic actions]]
-* [[Tutorial on compiling wrappers | compiling wrappers]]
-* [[Tutorial on running MmTest | running MmTest]]
-* [[Tutorial on common problems with wrapper authoring | common problems with wrapper authoring]]
-* [[Tutorial on advanced wrapper features | advanced wrapper features]]
+* [[Tutorial on wrapper dev assist | Run the wrapper development assist]]
+* [[Tutorial on data structure definition | Define data structures]]
+* [[Tutorial on information extraction| Extract semantics]]
+* [[Tutorial on semantic actions| Attach presentation semantics and semantic actions]]
+* [[Tutorial on testing in mice | Visualize semantics in MICE]]
+* [[Tutorial on compiling wrappers | Compile wrappers]]
+* [[Tutorial on advanced wrapper features | Advanced wrapper features]]
 
 ===Code Samples===
 
