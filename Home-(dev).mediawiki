@@ -77,7 +77,7 @@ These tools are not necessary but we have found them helpful in authoring meta-m
 
 ===Supported Sites and Examples===
 
-Check out examples of supported sites, wrappers, and documents [http://ecology-service.cse.tamu.edu/domain_type_examples.html at this page]. In the table, click on the link to see BigSemantics in action.
+Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using MICE.
 
 ===Author Wrappers for Existing BigSemantics-supported Applications===
 
