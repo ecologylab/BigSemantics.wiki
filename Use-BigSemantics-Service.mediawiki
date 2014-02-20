@@ -14,7 +14,7 @@ The paths shown in the table are partial paths, and should be accessed by concat
 
 <table>
   <tr>
-    <th>PathAfterBaseURL)</th>
+    <th>Path after base URL</th>
     <th>Parameters</th>
     <th>Description</th>
     <th>Example</th>
