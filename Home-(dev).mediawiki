@@ -79,9 +79,11 @@ These tools are not necessary but we have found them helpful in authoring meta-m
 
 Check out examples of supported sites, wrappers, and documents [http://ecology-service.cse.tamu.edu/domain_type_examples.html at this page]. In the table, click on the link to see BigSemantics in action.
 
-===Develop Wrappers for Existing BigSemantics-supported Applications===
+===Author Wrappers for Existing BigSemantics-supported Applications===
 
-TBD
+If you have an application that uses BigSemantics to acquire and present semantics, such as [http://ideamache.ecologylab.net ideaMA&#770;CHE&#769;], you can easily incorporate semantics from new web sites by authoring new wrappers for these sites.
+
+Check out the <a href="#wiki-i-want-more-wrappers">I Want More Wrappers!</a> section to learn about how to author wrappers.
 
 ===Develop Web Applications with BigSemantics===
 
