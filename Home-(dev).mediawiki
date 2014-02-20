@@ -64,7 +64,7 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 
 * '''Regular Expression''': Regular expression are used often in meta-metadata for specifying either URLs or parts of text. [http://gnosis.cx/publish/programming/regular_expressions.html Regex tutorial].
 
-* '''S.IM.PL''': For a deeper understanding of how Meta-Metadata works, it might be helpful to understand some of the core concepts behind [[S.IM.PL serialization]].
+* '''S.IM.PL''': For a deeper understanding of how Meta-Metadata works, it might be helpful to understand some of the core concepts behind [https://github.com/ecologylab/simpl/wiki S.IM.PL].
 
 ===Recommended Tools===
 
