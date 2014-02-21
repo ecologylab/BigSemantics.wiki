@@ -101,6 +101,8 @@ For hosting your own BigSemantics Web Service, check out the [https://github.com
 
 You can also use BigSemantics in your Java or C# applications. The following of this section focuses on Java, but the process and paradigm applies to C# too.
 
+First of all, you need to [[Check out code and set up development environment | set up a development environment]].
+
 To make it easy to use semantics in these applications, BigSemantics automatically generates native '''metadata classes''' in the target programming language, which have the same data structures as the metadata defined by wrappers, through the process of ''compiling''. At runtime, BigSemantics will map extracted semantics to instances of these metadata classes, and your program can operate on these instances the same way as it operates on native objects. See the tutorial on [[Tutorial on compiling wrappers | Compiling Wrappers]].
 
 The BigSemantics runtime uses a callback mechanism to asynchronously return extracted metadata (as instances of metadata classes). You will need to first create a ''session'', and then request semantics with a callback method. See details in [[Use extracted metadata in program | Using BigSemantics in Program]].
