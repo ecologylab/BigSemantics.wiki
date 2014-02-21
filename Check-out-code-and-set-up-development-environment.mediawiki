@@ -56,7 +56,7 @@ The following tools are required:
 
 * '''A Git client'''. We use Git to manage our code. You can use any git client you prefer, including the git command line tools, the GitHub application ([http://windows.github.com for Windows], [http://mac.github.com for Mac]), or the [http://www.eclipse.org/egit/ EGit] plugin for Eclipse.
 
-* '''Java SE development environment (JDK)''' 1.6 or up. You can download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page].
+* '''Java SE development environment (JDK)''' 1.7. You can download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page]. Most of BigSemantics should work on JDK 1.6, but we only test it on JDK 1.7.
 
 * '''Apache Maven'''. We use [http://maven.apache.org maven] to manage dependencies for some projects. Maven can be installed as command line tools, however, if you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. To install it, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL displayed in the "Update Sites" section in [http://eclipse.org/m2e/download/ the m2e download page].
 
