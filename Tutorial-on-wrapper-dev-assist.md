@@ -23,7 +23,7 @@ The program can be started in one of the following ways:
 
 The interface is simple: a button that incorporates your changes with one click, and an area that shows logs.
 
-![Image showing the interface of the Wrapper Dev Assist](http://example.com/pic)
+![Image showing the interface of the Wrapper Dev Assist](https://raw2.github.com/ecologylab/BigSemantics/wiki_assets/wrapperDevAssist.png)
 
 ### Incorporating Wrapper Changes
 
