@@ -95,7 +95,7 @@ for ''collection'':
 
 To decide which information fields we want to gather, let's take a look at the restaurant page and see what is available and what we think could be useful (As a rule it is always better to get the information even if you are not sure if it will be needed):
 
-<img src="http://ecologylab.net/research/simplGuide/metaMetadata/images/christophers.png" />
+<img src="https://raw2.github.com/ecologylab/BigSemantics/wiki_assets/christophers.png" />
 
 I have boxed in blue the information which I think would be good to have:
 * Restaurant name
