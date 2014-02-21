@@ -131,7 +131,7 @@ This section will show you how to author your own wrapper for an unsupported web
 * [[Tutorial on data structure definition | Define data structures]]
 * [[Tutorial on information extraction | Extract semantics]]
 * [[Tutorial on semantic actions| Attach presentation semantics and semantic actions]]
-* [[Tutorial on testing in mice | Visualize semantics in MICE]]
+* [https://github.com/ecologylab/BigSemantics/wiki/Tutorial-on-wrapper-dev-assist#wiki-viewing-extracted-semantics Visualize semantics in MICE]
 * [[Tutorial on advanced wrapper features | Advanced wrapper features]]
 
 Don't forget to use [https://github.com/ecologylab/BigSemanticsWrapperRepository/pull/new/master Pull Requests] to share your wrappers to the world!
