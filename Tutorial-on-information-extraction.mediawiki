@@ -130,7 +130,7 @@ Note that XPaths may need change because websites may update their layout.
 
 ==Using Selectors==
 
-There is still a problem unresolved: given that many wrappers in the repository, how BigSemantics knows which to use for a specific information resource?
+There is still a problem unresolved: with many wrappers in the repository, how does BigSemantics knows which to use for a specific information resource?
 
 The solution is a delicate structure called ''selectors'' that helps BigSemantics automatically pick the appropriate wrapper for an input URL. The involving factors that BigSemantics considers to make this choice includes URL patterns, MIME types, and suffixes.
 
