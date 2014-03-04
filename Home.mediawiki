@@ -4,6 +4,8 @@
 
 BigSemantics provides a meta-metadata language for defining metadata types, a repository of meta-metadata types supporting a wide range of sources, runtime libraries for conveniently accessing and using semantics in different programming languages, and a web service that is available to the public.
 
+For more details, please see our [http://ecologylab.net/research/publications/metaMetadataCIKM.pdf CIKM 2010 paper].
+
 ===Metadata===
 
 '''Metadata''' means data about data. Suppose you had a library of music as a data set. The songs themselves would be considered data. For each and every song, information such as title, artist, album, genre and duration would be considered metadata, because they are data about data (i.e. the songs in this case). Each individual piece of information, such as the title, is often referred to as a '''property''' or a '''field'''.
