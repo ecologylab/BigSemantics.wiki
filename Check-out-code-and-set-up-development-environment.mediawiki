@@ -42,13 +42,13 @@ For each component, you may need to '''fork''' the corresponding project on GitH
 
 Different components are needed for different scenarios:
 
-* If you need to develop new wrappers (for creating new schemas or supporting new information sources), you will need to check out the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] projet.
+* If you need to develop new wrappers (for creating new schemas or supporting new information sources), you will need to check out the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project.
 
-* If you want to develop on BigSemantics itself, for example changing the way wrappers are handled or adding a completely new method to extract metadata, you will need to check out the [http://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] projet. If you work on wrappers in the same time, you will again need the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] projet.
+* If you want to develop on BigSemantics itself, for example changing the way wrappers are handled or adding a completely new method to extract metadata, you will need to check out the [http://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] project. If you work on wrappers in the same time, you will again need the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project.
 
-* If you want to develop on the BigSemanticsService, you will need to check out the [http://github.com/ecologylab/BigSemanticsService BigSemanticsService] projet. Note that if you only want to deploy your own BigSemantics service, you can simply use [[a pre-built war file]] and [[deploy it to a jetty installation]].
+* If you want to develop on the BigSemanticsService, you will need to check out the [http://github.com/ecologylab/BigSemanticsService BigSemanticsService] project. Note that if you only want to deploy your own BigSemantics service, you can simply use [[a pre-built war file]] and [[deploy it to a jetty installation]].
 
-* If you work with clients in a language other than Java, you will in general need to check out the corresponding project, such as [http://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp]. Again, If you work on wrappers in the same time, you will need the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] projet.
+* If you work with clients in a language other than Java, you will in general need to check out the corresponding project, such as [http://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp]. Again, If you work on wrappers in the same time, you will need the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project.
 
 ==Requirements and Optional Tools==
 
