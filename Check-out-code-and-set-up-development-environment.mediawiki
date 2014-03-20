@@ -132,7 +132,7 @@ Note that projects from different Git repositories do not depend on each other d
 
 * Clone the forked BigSemanticsCSharp project from GitHub. You may want to make sure that you are using the <a href="#Conventional_Folder_Layout">conventional folder layout</a>.
 
-* Include BigSemanticsCSharp solution and the [https://github.com/ecologylab/BigSemanticsWrapperRepository/tree/master/BigSemantics.GeneratedClassesCSharp BigSemantics.GeneratedClassesCSharp project] from the BigSemanticsWrapperRepository in your Visual Studio solution.
+* Include BigSemanticsCSharp solution and the [https://github.com/ecologylab/BigSemanticsWrapperRepository/tree/master/BigSemantics.GeneratedClassesCSharp BigSemantics.GeneratedClassesCSharp project] from BigSemanticsWrapperRepository in your Visual Studio solution.
 
 ===Building a JavaScript Development Environment===
 
