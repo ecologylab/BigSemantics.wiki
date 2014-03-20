@@ -126,7 +126,7 @@ Note that projects from different Git repositories do not depend on each other d
 
 * If you are using the conventional folder layout, the ant script will automatically copy the newly built jars so that they can be used by BigSemanticsJava projects. Otherwise, you will need to manually copy the built jars (BigSemanticsWrappers.jar and BigSemanticsGeneratedClassesJava.jar) to BigSemanticsJava/lib.
 
-===Building a C# (.NET, WinRT, Windows App Store) Development Environment===
+===Building a C# (.NET, Windows Store Apps) Development Environment===
 
 TBD
 
