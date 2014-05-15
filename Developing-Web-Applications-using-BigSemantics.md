@@ -86,7 +86,7 @@ This example shows presenting metadata in web pages using the default Metadata I
 
 &raquo; **SEMANTIC_SERVICE_URL**
 
-The base URL to the BigSemantics web service. By default, this points to the service hosted at the Interface Ecology Lab. However, you can check out the BigSemanticsService project and host your own instance for better performance.
+The base URL to the BigSemantics web service. By default, this points to the service hosted at the Interface Ecology Lab. Alternatively, you can check out the BigSemanticsService project, host your own instance of the service, and points this variable to it so that the library can use it.
 
 &raquo; MetadataLoader.**getMetadata**(*url*, *callback*)
 
@@ -110,11 +110,25 @@ Clears the collection of documents (metadata objects) that have been loaded or r
 
 &raquo; MetadataLoader.**isRenderedDocument**(*url*)
 
+Checks if a given URL has been rendered already. This can be useful if you want to avoid presenting encountered documents repeatedly to the user.
+
+Returns true if the document has been encountered, otherwise false.
+
 &raquo; MetadataLoader.**isFieldVisible**(*mmdField*, *metadata*, *url*, *parentField*)
 
-&raquo; MetadataLoader.**hasVisibleMetadata**(*fields*)
+Checks if a metadata field should be rendered or not. It uses not only the field value, but also the associated presentation rules, types of the field, and the encompassing field to determine.
+
+Returns true if the field should be rendered, otherwise false.
 
 &raquo; MetadataLoader.**getMetadataViewModel**(*parentField*, *mmdKids*, *metadata*, *depth*, *child_value_as_label*, *taskUrl*)
+
+Constructs and returns a MetadataViewModel object, which recursively integrates extracted metadata and the corresponding meta-metadata wrapper.
+
+&raquo; MetadataLoader.**hasVisibleMetadata**(*viewModelFields*)
+
+Checks if a set of MetadataViewModel objects contain contents that need to be rendered. This can be useful when the application needs to skip rendering empty containers.
+
+Returns true if there are contents that should be rendered, otherwise false.
 
 #### Utility functions
 
