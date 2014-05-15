@@ -11,56 +11,97 @@ This tutorial will show you how to use the two JavaScript libraries, and contain
 Before getting started, make sure that you have the BigSemanticsJavaScript project cloned to your local machine. Start a web server to serve scripts and style files from the project. For testing and development, the simplest way of doing so is to use the SimpleHTTPServer from Python:
 
 ```shell
-$ cd path-to-BigSemanticsJavaScript
+$ cd path-to-BigSemanticsJavaScript\..
 $ python -m SimpleHTTPServer
 Serving HTTP on 0.0.0.0 port 8000 ...
 ```
 
-You can find required JavaScript and CSS files in the BigSemanticsJavaScript project. Include them in the head of the HTML page as following (paths relative to the root folder of the BigSemanticsJavaScript project):
+Create a HTML file named as **index.html** in a folder so that it can be served through the web server. In the above example, the HTML file can be placed in the folder containing the BigSemanticsJavaScript project. Create a basic structure in the file:
 
 ```html
-<script type="text/javascript" src="simpl/simplDeserializer.js"></script>
-<script type="text/javascript" src="simpl/simplFieldTypes.js"></script>
-<script type="text/javascript" src="simpl/simplGraphCollapse.js"></script>
-<script type="text/javascript" src="simpl/simplGraphExpand.js"></script>
-<script type="text/javascript" src="simpl/simplTypeScope.js"></script>
-<script type="text/javascript" src="simpl/simplTypeScopeDeserialize.js"></script>
-<script type="text/javascript" src="simpl/simplTypeScopeSerialize.js"></script>
-<script type="text/javascript" src="interactiveSemantics/debi.js"></script>
-<script type="text/javascript" src="interactiveSemantics/mice.js"></script>
+<html>
+  <head>
+    <title>My First Example with BigSemanticsJavaScript</title>
+  </head>
+  <body>
+    My First Example with BigSemanticsJavaScript!
+  </body>
+</html>
 ```
 
-# Loading Metadata and Meta-Metadata
+Now, if you navigate to http://localhost:8000, you should see the text.
 
-MetadataLoader.getMetadata(url, callback)
+## Required modules
 
-MetadataLoader.getMMD(url, callback)
+Include the following code in the head of the HTML page (you may need to amend the path if you serve BigSemanticsJavaScript differently):
 
-MetadataLoader.getMMD(name, callback)
+```html
+    <script type="text/javascript" src="/BigSemanticsJavaScript/simpl/simplDeserializer.js"></script>
+    <script type="text/javascript" src="/BigSemanticsJavaScript/simpl/simplFieldTypes.js"></script>
+    <script type="text/javascript" src="/BigSemanticsJavaScript/simpl/simplGraphCollapse.js"></script>
+    <script type="text/javascript" src="/BigSemanticsJavaScript/simpl/simplGraphExpand.js"></script>
+    <script type="text/javascript" src="/BigSemanticsJavaScript/simpl/simplTypeScope.js"></script>
+    <script type="text/javascript" src="/BigSemanticsJavaScript/simpl/simplTypeScopeDeserialize.js"></script>
+    <script type="text/javascript" src="/BigSemanticsJavaScript/simpl/simplTypeScopeSerialize.js"></script>
+    <script type="text/javascript" src="/BigSemanticsJavaScript/interactiveSemantics/debi.js"></script>
+    <script type="text/javascript" src="/BigSemanticsJavaScript/interactiveSemantics/mice.js"></script>
+```
 
-MetadataLoader.clearDocumentCollection()
+## Metadata Rendering
+
+The next step is to actually add metadata renderings to the page.
+
+In the body of the HTML page, add the following code:
+
+```html
+    <div class="metadataRendering">
+      <a href="http://www.imdb.com/title/tt1707386/"></a>
+    </div>
+```
+
+Also, after this newly added div, add some JavaScript code to initialize the rendering:
+
+```html
+    <script>
+      MICE.initialize();
+    </script>
+```
+
+Now, if you navigate to http://localhost:8000, you should be able to see some metadata renderings! You can also expand fields to see further linked information.
 
 
 
-# Preparing Metadata for Presentation
+# API Documentation
 
-MetadataLoader.isRenderedDocument(url)
+## Loading Metadata and Meta-Metadata
 
-MetadataLoader.isFieldVisible(mmdField, metadata, url, parentField)
+&raquo; **SEMANTIC_SERVICE_URL**
 
-MetadataLoader.hasVisibleMetadata(fields)
+&raquo; MetadataLoader.**getMetadata**(url, callback)
 
-MetadataLoader.getMetadataViewModel(parentField, mmdKids, metadata, depth, child_value_as_label, taskUrl)
+&raquo; MetadataLoader.getMMD(url, callback)
 
-## Utility functions
+&raquo; MetadataLoader.getMMD(name, callback)
 
-MetadataLoader.getImageSource(viewModel)
+&raquo; MetadataLoader.clearDocumentCollection()
 
-MetadataLoader.toDisplayCase(s)
+## Preparing Metadata for Presentation
 
-MetadataLoader.cleanText(s)
+&raquo; MetadataLoader.isRenderedDocument(url)
 
+&raquo; MetadataLoader.isFieldVisible(mmdField, metadata, url, parentField)
 
+&raquo; MetadataLoader.hasVisibleMetadata(fields)
 
-# The Metadata In-Context Expander (MICE) UI Elements
+&raquo; MetadataLoader.getMetadataViewModel(parentField, mmdKids, metadata, depth, child_value_as_label, taskUrl)
+
+### Utility functions
+
+&raquo; MetadataLoader.getImageSource(viewModel)
+
+&raquo; MetadataLoader.toDisplayCase(s)
+
+&raquo; MetadataLoader.cleanText(s)
+
+## The Metadata In-Context Expander (MICE) UI Elements
 
