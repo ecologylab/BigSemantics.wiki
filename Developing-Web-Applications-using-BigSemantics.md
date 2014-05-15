@@ -77,31 +77,31 @@ Now, if you navigate to http://localhost:8000, you should be able to see some me
 
 &raquo; **SEMANTIC_SERVICE_URL**
 
-&raquo; MetadataLoader.**getMetadata**(url, callback)
+&raquo; MetadataLoader.**getMetadata**(*url*, *callback*)
 
-&raquo; MetadataLoader.getMMD(url, callback)
+&raquo; MetadataLoader.**getMMD**(*url*, *callback*)
 
-&raquo; MetadataLoader.getMMD(name, callback)
+&raquo; MetadataLoader.**getMMD**(*name*, *callback*)
 
-&raquo; MetadataLoader.clearDocumentCollection()
+&raquo; MetadataLoader.**clearDocumentCollection**()
 
 ## Preparing Metadata for Presentation
 
-&raquo; MetadataLoader.isRenderedDocument(url)
+&raquo; MetadataLoader.**isRenderedDocument**(*url*)
 
-&raquo; MetadataLoader.isFieldVisible(mmdField, metadata, url, parentField)
+&raquo; MetadataLoader.**isFieldVisible**(*mmdField*, *metadata*, *url*, *parentField*)
 
-&raquo; MetadataLoader.hasVisibleMetadata(fields)
+&raquo; MetadataLoader.**hasVisibleMetadata**(*fields*)
 
-&raquo; MetadataLoader.getMetadataViewModel(parentField, mmdKids, metadata, depth, child_value_as_label, taskUrl)
+&raquo; MetadataLoader.**getMetadataViewModel**(*parentField*, *mmdKids*, *metadata*, *depth*, *child_value_as_label*, *taskUrl*)
 
 ### Utility functions
 
-&raquo; MetadataLoader.getImageSource(viewModel)
+&raquo; MetadataLoader.**getImageSource**(*viewModel*)
 
-&raquo; MetadataLoader.toDisplayCase(s)
+&raquo; MetadataLoader.**toDisplayCase**(*s*)
 
-&raquo; MetadataLoader.cleanText(s)
+&raquo; MetadataLoader.**cleanText**(*s*)
 
 ## The Metadata In-Context Expander (MICE) UI Elements
 
