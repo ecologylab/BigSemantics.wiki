@@ -2,11 +2,11 @@ BigSemantics helps web developers to conveniently present and operate on semanti
 
 1. A REST style web service that provides a convenient way to get metadata for a web page.
 2. A JavaScript library that allows you to use the service through regular function calls and prepare metadata for presentation.
-3. A JavaScript library that provides a default UI for rendering and exploring metadata in a web page. Users can expand metadata to see further linked information.
+3. A JavaScript library that provides a default set of UI elements for rendering and exploring metadata in a web page. The same UI elements have been used to implement the Metadata In-Context Expander, with which users can expand metadata to see further linked information.
 
 This tutorial will show you how to use the two JavaScript libraries, and contains an API specification.
 
-# The First Example
+## The First Example
 
 Before getting started, make sure that you have the BigSemanticsJavaScript project cloned to your local machine. Start a web server to serve scripts and style files from the project. For testing and development, the simplest way of doing so is to use the SimpleHTTPServer from Python:
 
@@ -31,7 +31,7 @@ Create a HTML file named as **index.html** in a folder so that it can be served 
 
 Now, if you navigate to http://localhost:8000, you should see the text.
 
-## Required modules
+### Required Modules
 
 Include the following code in the head of the HTML page (you may need to amend the path if you serve BigSemanticsJavaScript differently):
 
@@ -47,7 +47,7 @@ Include the following code in the head of the HTML page (you may need to amend t
     <script type="text/javascript" src="/BigSemanticsJavaScript/interactiveSemantics/mice.js"></script>
 ```
 
-## Metadata Rendering
+### Metadata Rendering
 
 The next step is to actually add metadata renderings to the page.
 
@@ -68,6 +68,8 @@ Also, after this newly added div, add some JavaScript code to initialize the ren
 ```
 
 Now, if you navigate to http://localhost:8000, you should be able to see some metadata renderings! You can also expand fields to see further linked information.
+
+This example shows presenting metadata in web pages using the default Metadata In-Context Expander (MICE) interface. The MICE interface looks for containers with the **metadataRendering** class, and replaces anchors inside containers to expandable presentations using metadata extracted from the anchored page.
 
 
 
