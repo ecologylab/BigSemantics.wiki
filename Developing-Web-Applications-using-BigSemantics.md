@@ -146,6 +146,6 @@ Cleans newlines and other control characters from the input string.
 
 ### The Metadata In-Context Expander (MICE) UI Elements
 
-&raquo; MICE.*initialize*()
+&raquo; MICE.**initialize**()
 
 Initializes MICE interface. This will looks for containers with class **metadataRendering** in the current page, and replaces anchors in them with expandable presentations of metadata extracted from anchored web pages.
