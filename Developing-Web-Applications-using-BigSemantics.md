@@ -36,6 +36,9 @@ Now, if you navigate to http://localhost:8000, you should see the text.
 Include the following code in the head of the HTML page (you may need to amend the path if you serve BigSemanticsJavaScript differently):
 
 ```html
+    <link href="/BigSemanticsJavaScript/interactiveSemantics/metadataRenderer.css" rel="stylesheet" type="text/css" />
+    <link href="/BigSemanticsJavaScript/MICE/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+
     <script type="text/javascript" src="/BigSemanticsJavaScript/simpl/simplDeserializer.js"></script>
     <script type="text/javascript" src="/BigSemanticsJavaScript/simpl/simplFieldTypes.js"></script>
     <script type="text/javascript" src="/BigSemanticsJavaScript/simpl/simplGraphCollapse.js"></script>
@@ -46,6 +49,10 @@ Include the following code in the head of the HTML page (you may need to amend t
     <script type="text/javascript" src="/BigSemanticsJavaScript/interactiveSemantics/debi.js"></script>
     <script type="text/javascript" src="/BigSemanticsJavaScript/interactiveSemantics/mice.js"></script>
 ```
+
+The CSS files define basic styles for the rendering. The S.IM.PL related scripts help convert JSON strings received from the BigSemantics web service into object graphs.
+
+If you will use your own interface to present metadata (instead of using the MICE interface), you don't have to include **metadataRenderer.css** and **mice.js**.
 
 ### Metadata Rendering
 
