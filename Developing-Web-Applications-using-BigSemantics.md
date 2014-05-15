@@ -73,21 +73,33 @@ This example shows presenting metadata in web pages using the default Metadata I
 
 
 
-# API Documentation
+## API Documentation
 
-## Loading Metadata and Meta-Metadata
+### Loading Metadata and Meta-Metadata
 
 &raquo; **SEMANTIC_SERVICE_URL**
 
+The base URL to the BigSemantics web service. By default, this points to the service hosted at the Interface Ecology Lab. However, you can check out the BigSemanticsService project and host your own instance for better performance.
+
 &raquo; MetadataLoader.**getMetadata**(*url*, *callback*)
 
-&raquo; MetadataLoader.**getMMD**(*url*, *callback*)
+Extracts metadata for the given URL from the service, and call the callback function when it is ready. The passed in callback function should accept one parameter which is the extracted metadata, as an object.
 
-&raquo; MetadataLoader.**getMMD**(*name*, *callback*)
+The extracted metadata objects are also called "documents". All extracted metadata objects will be placed in a document collection.
+
+&raquo; MetadataLoader.**getMmdByUrl**(*url*, *callback*)
+
+Loads the meta-metadata wrapper for the given URL from the service, and call the callback function when it is ready. The passed in callback function should accept one parameter which is the corresponding meta-metadata object, as an object.
+
+&raquo; MetadataLoader.**getMmdByName**(*name*, *callback*)
+
+Loads the meta-metadata wrapper with the given name from the service, and call the callback function when it is ready. The passed in callback function should accept one parameter which is the corresponding meta-metadata object, as an object.
 
 &raquo; MetadataLoader.**clearDocumentCollection**()
 
-## Preparing Metadata for Presentation
+Clears the collection of documents (metadata objects) that have been loaded or rendered.
+
+### Preparing Metadata for Presentation
 
 &raquo; MetadataLoader.**isRenderedDocument**(*url*)
 
@@ -97,7 +109,7 @@ This example shows presenting metadata in web pages using the default Metadata I
 
 &raquo; MetadataLoader.**getMetadataViewModel**(*parentField*, *mmdKids*, *metadata*, *depth*, *child_value_as_label*, *taskUrl*)
 
-### Utility functions
+#### Utility functions
 
 &raquo; MetadataLoader.**getImageSource**(*viewModel*)
 
@@ -105,5 +117,5 @@ This example shows presenting metadata in web pages using the default Metadata I
 
 &raquo; MetadataLoader.**cleanText**(*s*)
 
-## The Metadata In-Context Expander (MICE) UI Elements
+### The Metadata In-Context Expander (MICE) UI Elements
 
