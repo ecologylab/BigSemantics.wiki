@@ -134,9 +134,18 @@ Returns true if there are contents that should be rendered, otherwise false.
 
 &raquo; MetadataLoader.**getImageSource**(*viewModel*)
 
+Extracts the source URL of an image from its MetadataViewModel object.
+
 &raquo; MetadataLoader.**toDisplayCase**(*s*)
+
+Converts a type or field name from underscore_separated_format to Display Ready Forms.
 
 &raquo; MetadataLoader.**cleanText**(*s*)
 
+Cleans newlines and other control characters from the input string.
+
 ### The Metadata In-Context Expander (MICE) UI Elements
 
+&raquo; MICE.*initialize*()
+
+Initializes MICE interface. This will looks for containers with class **metadataRendering** in the current page, and replaces anchors in them with expandable presentations of metadata extracted from anchored web pages.
