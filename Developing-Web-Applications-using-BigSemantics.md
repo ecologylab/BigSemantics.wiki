@@ -1,14 +1,14 @@
 BigSemantics helps web developers to conveniently present and operate on semantic information in web applications. To use it in your application, you will interact with three components:
 
-1. A REST style web service that provides a convenient way to get metadata for a web page.
+1. A [REST style web service](https://github.com/ecologylab/BigSemantics/wiki/Use-BigSemantics-Service) that provides a convenient way to get metadata for a web page.
 2. A JavaScript library that allows you to use the service through regular function calls and prepare metadata for presentation.
-3. A JavaScript library that provides a default set of UI elements for rendering and exploring metadata in a web page. The same UI elements have been used to implement the Metadata In-Context Expander, with which users can expand metadata to see further linked information.
+3. A JavaScript library that provides a default set of UI elements for rendering and exploring metadata in a web page. The same UI elements have been used to implement the [Metadata In-Context Expander (MICE)](https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE)), with which users can expand metadata to see further linked information.
 
 This tutorial will show you how to use the two JavaScript libraries, and contains an API specification.
 
 ## The First Example
 
-Before getting started, make sure that you have the BigSemanticsJavaScript project cloned to your local machine. Start a web server to serve scripts and style files from the project. For testing and development, the simplest way of doing so is to use the SimpleHTTPServer from Python:
+Before getting started, make sure that you have the [BigSemanticsJavaScript](https://github.com/ecologylab/BigSemanticsJavaScript) project cloned to your local machine. Start a web server to serve scripts and style files from the project. For testing and development, the simplest way of doing so is to use the [SimpleHTTPServer](https://docs.python.org/2/library/simplehttpserver.html) from Python:
 
 ```shell
 $ cd path-to-BigSemanticsJavaScript\..
