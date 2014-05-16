@@ -1,6 +1,6 @@
 ==Introduction==
 
-'''BigSemantics''' is a free and open-source software architecture for developing powerful applications that present interactive metadata semantics from diverse information sources. An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE)] which helps the user maintain context while exploring linked semantics.
+'''BigSemantics''' is a free and open-source software architecture for developing powerful applications that present interactive metadata semantics from diverse information sources. An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE)] which helps the user maintain context while exploring linked semantics. [https://github.com/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics This wiki page] shows how you can use the MICE interface in your own web applications.
 
 BigSemantics provides a meta-metadata language for defining metadata types, a repository of meta-metadata types supporting a wide range of sources, runtime libraries for conveniently accessing and using semantics in different programming languages, and a web service that is available to the public.
 
@@ -92,7 +92,7 @@ The '''BigSemantics Web Service''' helps extract metadata from web documents, wi
 
 We provide a set of JavaScript functions as a library to help developers work with the service through regular function calls. The library also help prepare extracted metadata for presentation, by recursively binding metadata with meta-metadata which contains presentation semantics. We also provide another JavaScript library to render extracted metadata with a default interface consisted of styled HTML5 elements. The same libraries have been used to implement the [[Metadata-In-Context-Expander-(MICE)|Metadata In-Context Expander (MICE)]]  that supports presenting and exploring metadata without leaving the page.
 
-For an example showing the usage of the libraries and their API specifications, see [https://github.com/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics this wiki page].
+<b>For an example showing the usage of the libraries and their API specifications, see [https://github.com/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics this wiki page].</b>
 
 ===Develop Java / C# Applications with BigSemantics===
 
