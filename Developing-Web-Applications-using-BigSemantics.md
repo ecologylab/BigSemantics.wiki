@@ -144,7 +144,7 @@ Converts a type or field name from underscore_separated_format to Display Ready 
 
 Cleans newlines and other control characters from the input string.
 
-### The Metadata In-Context Expander (MICE) UI Elements
+### Using the Metadata In-Context Expander (MICE) Interface
 
 &raquo; MICE.**initialize**()
 
