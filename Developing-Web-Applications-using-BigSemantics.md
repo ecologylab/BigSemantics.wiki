@@ -89,11 +89,16 @@ The MetadataLoader class in debi.js
 The simplest way to get displayable metadata is to call MetadataLoader.render().
 MetadataLoader.render() accepts four or five parameters:
 1. renderer - a function built by the user to display metadata gathered by the MetadataLoader. After creating a MetadataViewModel, MetadataLoader will call the renderer, supplying it with a **task** and **metadataFields**. See MICE.render in mice.js for an example.
+
 2. container - an HTML node to render metadata in. This container can be accessed in your rendered function by calling task.visual.
+
 3. url - the target webpage's url
+
 4. isRoot - a boolean flag that communicated whether the metadata being requested is the parent of other metadata in **container**. When in doubt, set to true.
+
 5. clipping - an optional metadata clipping. If you already have parsed metadata to render, pass it in here.
- 
+
+
 ### MICE.render()
 
 
