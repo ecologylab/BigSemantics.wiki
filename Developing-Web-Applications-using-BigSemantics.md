@@ -81,13 +81,17 @@ This example shows presenting metadata in web pages using the default Metadata I
 
 ## Using the MetadataLoader and MICE
 
+Core to using metadata in your web application are two functions: MetadataLoader.render() and MICE.addMetadataDisplay(). MetadataLoader.render takes a URL and sends a MetadataViewModel to whatever rendering function you pass in. MICE.addMetadataDisplay takes a URL and builds a MICE table to display its metadata.
+
 ### MetadataViewModel
 
-The MetadataLoader class in debi.js 
+MetadataViewModels are held in an object called metadataFields. In order to display metadata in a custom interface, your application must be able to parse these objects for metadata. See MICE.buildMetadatatable for an example.
+
 ### MetadataLoader.render()
 
 The simplest way to get displayable metadata is to call MetadataLoader.render().
 MetadataLoader.render() accepts four or five parameters:
+
 1. renderer - a function built by the user to display metadata gathered by the MetadataLoader. After creating a MetadataViewModel, MetadataLoader will call the renderer, supplying it with a **task** and **metadataFields**. See MICE.render in mice.js for an example.
 
 2. container - an HTML node to render metadata in. This container can be accessed in your rendered function by calling task.visual.
