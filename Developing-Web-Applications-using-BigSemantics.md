@@ -31,6 +31,7 @@ Create a HTML file named as **index.html** in a folder so that it can be served 
 
 Now, if you navigate to http://localhost:8000, you should see the text.
 
+
 ### Required Modules
 
 Include the following code in the head of the HTML page (you may need to amend the path if you serve BigSemanticsJavaScript differently):
@@ -78,6 +79,22 @@ Now, if you navigate to http://localhost:8000, you should be able to see some me
 
 This example shows presenting metadata in web pages using the default Metadata In-Context Expander (MICE) interface. The MICE interface looks for containers with the **metadataRendering** class, and replaces anchors inside containers to expandable presentations using metadata extracted from the anchored page.
 
+## Using the MetadataLoader and MICE
+
+### MetadataViewModel
+
+The MetadataLoader class in debi.js 
+### MetadataLoader.render()
+
+The simplest way to get displayable metadata is to call MetadataLoader.render().
+MetadataLoader.render() accepts four or five parameters:
+1. renderer - a function built by the user to display metadata gathered by the MetadataLoader. After creating a MetadataViewModel, MetadataLoader will call the renderer, supplying it with a **task** and **metadataFields**. See MICE.render in mice.js for an example.
+2. container - an HTML node to render metadata in. This container can be accessed in your rendered function by calling task.visual.
+3. url - the target webpage's url
+4. isRoot - a boolean flag that communicated whether the metadata being requested is the parent of other metadata in **container**. When in doubt, set to true.
+5. clipping - an optional metadata clipping. If you already have parsed metadata to render, pass it in here.
+ 
+### MICE.render()
 
 
 ## API Documentation
