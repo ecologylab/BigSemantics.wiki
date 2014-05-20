@@ -94,13 +94,22 @@ MetadataLoader.render() accepts four or five parameters:
 
 3. url - the target webpage's url
 
-4. isRoot - a boolean flag that communicated whether the metadata being requested is the parent of other metadata in **container**. When in doubt, set to true.
+4. isRoot - a boolean flag that communicates whether the metadata being requested is the parent of other metadata in **container**. When in doubt, set to true.
 
 5. clipping - an optional metadata clipping. If you already have parsed metadata to render, pass it in here.
 
 
-### MICE.render()
+### MICE.addMetadataDisplay()
 
+addMetadataDisplay() builds a MICE table in whatever container you pass to it. It accepts the following parameters:
+
+1. container - an HTML node for MICE to render itself in.
+
+2. url - the target webpage's url
+
+3. isRoot - a boolean flag that communicates whether the metadata being requested is the parent of other metadata in **container**. When in doubt, set to true.
+
+4. clipping - an optional metadataclipping. Use this if you already have metadata to pass into MICE.
 
 ## API Documentation
 
