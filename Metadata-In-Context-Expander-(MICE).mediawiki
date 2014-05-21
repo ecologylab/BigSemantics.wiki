@@ -28,7 +28,7 @@ The above examples highlight some features of MICE:
 
 ==For Developers==
 
-MICE is available as a JavaScript library. MICE allows developers to dynamically render extracted semantics into rich interactive UI components using HTML and CSS. MICE relies on AJAX requests to a [[Use-BigSemantics-Service|back-end service]] to provide the semantics and corresponding wrapper (which contains the needed presentation rules) for a given source document URL.
+MICE is available as a JavaScript library. MICE allows developers to dynamically render extracted semantics into rich interactive UI components using HTML and CSS. MICE relies on debis.js to make AJAX requests to a [[Use-BigSemantics-Service|back-end service]] to provide the semantics and corresponding wrapper (which contains the needed presentation rules) for a given source document URL. 
 
 [https://github.com/ecologylab/BigSemanticsJavaScript View the Github project]
 
