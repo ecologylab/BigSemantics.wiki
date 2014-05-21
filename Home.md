@@ -86,9 +86,19 @@ You can also use the [http://ecology-service.cse.tamu.edu/metametadata_ontology.
 
 ===Develop Web Applications with BigSemantics===
 
-We provide a REST style BigSemantics Web Service and JavaScript libraries to help web developers build web applications that use and operate on semantic information.
+Using BigSemantics for your very own web application is simple. We provide three ways to obtain and display metadata, depending on your needs.
+###"I want to display metadata in a pre-built interface"
+
+Just use MICE: [Getting Started with MICE](https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE))
+
+###"I want to display metadata in my own interface"
+
+Use MetadataLoader.render(). It grabs metadata from a url and supplies a convenient metadataViewModel to whatever callback function you pass into it. See [MetadataLoader.render() ](https://github.com/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics#using-the-metadataloader-and-mice)
+###"I want to manually manipulate metadata in a JSON format"
 
 The '''BigSemantics Web Service''' helps extract metadata from web documents, with corresponding wrappers that contain schema information and presentation instructions. Extracted metadata and corresponding wrappers are returned as either XML or JSON data, and can be wrapped in a callback function for use with JavaScript based web applications. The [https://github.com/ecologylab/BigSemantics/wiki/Use-BigSemantics-Service#wiki-access-bigsemantics-service BigSemantics Service API specification] contains details.
+
+We provide a REST style BigSemantics Web Service and JavaScript libraries to help web developers build web applications that use and operate on semantic information.
 
 We provide a set of JavaScript functions as a library to help developers work with the service through regular function calls. The library also help prepare extracted metadata for presentation, by recursively binding metadata with meta-metadata which contains presentation semantics. We also provide another JavaScript library to render extracted metadata with a default interface consisted of styled HTML5 elements. The same libraries have been used to implement the [[Metadata-In-Context-Expander-(MICE)|Metadata In-Context Expander (MICE)]]  that supports presenting and exploring metadata without leaving the page.
 
