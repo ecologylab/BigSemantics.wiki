@@ -37,19 +37,29 @@ To use MICE, the MICE css and js files must be included in your HTML file.
 
 It'll probably look something like this:
 ```html
-<link href="mice.css" rel="stylesheet" type="text/css">
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script type="text/javascript" src="../simpl/simplDeserializer.js"></script>
+<script type="text/javascript" src="../simpl/simplFieldTypes.js"></script>
+<script type="text/javascript" src="../simpl/simplGraphCollapse.js"></script>
+<script type="text/javascript" src="../simpl/simplGraphExpand.js"></script>
+<script type="text/javascript" src="../simpl/simplTypeScope.js"></script>
+<script type="text/javascript" src="../simpl/simplTypeScopeDeserialize.js"></script>
+<script type="text/javascript" src="../simpl/simplTypeScopeSerialize.js"></script>
+<script type="text/javascript" src="debi.js"></script>
 <script type="text/javascript" src="mice.js"></script>
 ```
 
 Next up, you'll need to give the MICE somewhere to live on your HTML page. In the ''body'' tag, simple create a ''div''. It could look something like this:
+
 ```html
 <body>
-  <div id="myMice"></div>
+  <div id="mice"></div>
 </body>
 ```
 
-At the very end of the ''body'', you must initiate the MICE Metadata render. The ''body'' should now look like this:
+If you want MICE to render metadata for some url as soon as the page loads, include the following HTML.
 
+MICE.initialize() searches for all metadataRendering's and builds a MICE table for the anchor inside them.
 ```html
 <body>
    <div id="content" class="metadataRendering">
@@ -61,11 +71,13 @@ At the very end of the ''body'', you must initiate the MICE Metadata render. The
    </script>
 
 </body>
+
 ```
+
 
 ===Using MICE===
 
-To give MICE a target URL and render the In-Context Expander with the metadata, you need to include a single call to the MetadataRenderer in your javascript code. The ''addMetadataDisplay'' function takes three arguments: 
+To give MICE a target URL and render the In-Context Expander with the metadata, you need to include a single call to the MICE in your javascript code. The ''addMetadataDisplay'' function takes three arguments: 
 * The ''div'' object where you want to render MICE
 * The target URL (a string) to pull metadata from
 * A boolean of whether or not the metadata is root metadata (Should generally be true, I think).
@@ -75,5 +87,5 @@ Your javascript code to use MICE will look something like this:
   var url = http://www.amazon.com/Discovery-Daft-Punk/dp/B000059MEK/ref=sr_1_1?s=music&ie=UTF8&qid=1365793732;
   var content = document.getElementById("myMice");
 
-  MetadataRenderer.addMetadataDisplay(content, url, true);
+  MICE.addMetadataDisplay(content, url, true);
 ```
