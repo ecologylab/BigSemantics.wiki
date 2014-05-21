@@ -93,13 +93,13 @@ We provide a set of JavaScript functions as a library to help developers work wi
 ===="I want to display metadata in a pre-made interface"====
 
 Just use MICE, which builds an HTML5 display that allows for expanding and collapsing dsiplayed metadata.
-See [Metadata-In-Context-Expander-(MICE)].
+See [[Metadata-In-Context-Expander-(MICE)|Metadata In-Context Expander (MICE)]].
 
 ===="I want to display metadata in my own interface"====
 
 Use MetadataLoader.render(). It grabs metadata from a url and supplies a convenient metadataViewModel javascript object to whichever callback function you pass into it.
 
-See [MetadataLoader.render() ](https://github.com/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics#using-the-metadataloader-and-mice)
+See [[Developing-Web-Applications-using-BigSemantics#using-the-metadataloader-and-mice]]
 
 ===="I want to manually manipulate metadata in a JSON or XML format"====
 
