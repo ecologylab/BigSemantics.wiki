@@ -52,10 +52,12 @@ At the very end of the ''body'', you must initiate the MICE Metadata render. The
 
 ```html
 <body>
-   <div id="myMice"></div>
+   <div id="content" class="metadataRendering">
+       <a href="http://en.wikipedia.org/wiki/Exploratory_search"> </a>			
+   </div>
 
    <script>
-      MetadataRenderer.initMetadataRenderings();
+      MICE.initialize();
    </script>
 
 </body>
