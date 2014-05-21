@@ -93,7 +93,7 @@ We provide a set of JavaScript functions as a library to help developers work wi
 ===="I want to display metadata in a pre-made interface"====
 
 Just use MICE, which builds an HTML5 display that allows for expanding and collapsing dsiplayed metadata.
-See [Getting Started with MICE](https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE)).
+See [Metadata-In-Context-Expander-(MICE)].
 
 ===="I want to display metadata in my own interface"====
 
