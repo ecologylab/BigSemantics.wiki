@@ -80,7 +80,7 @@ MICE.initialize() searches for all metadataRendering's and builds a MICE table f
 To give MICE a target URL and render the In-Context Expander with the metadata, you need to include a single call to the MICE in your javascript code. The ''addMetadataDisplay'' function takes three arguments: 
 * The ''div'' object where you want to render MICE
 * The target URL (a string) to pull metadata from
-* A boolean of whether or not the metadata is root metadata (Should generally be true, I think).
+* A boolean of whether or not the metadata is root metadata. This is true for your div, but false when nested calls are made from within MICE to recursively expand metadata when the user dynamically explores.
 
 Your javascript code to use MICE will look something like this:
 ```javascript
