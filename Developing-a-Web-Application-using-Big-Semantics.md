@@ -4,42 +4,20 @@ BigSemantics helps web developers to conveniently present and operate on semanti
 2. A [JavaScript library](https://github.com/ecologylab/BigSemanticsJavaScript/blob/master/interactiveSemantics/debi.js) that allows you to use the service through regular function calls and prepare metadata for presentation.
 3. A [JavaScript library](https://github.com/ecologylab/BigSemanticsJavaScript/blob/master/interactiveSemantics/mice.js) that provides a default set of UI elements for rendering and exploring metadata in a web page. The same UI elements have been used to implement the [Metadata In-Context Expander (MICE)](https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE)), with which users can expand metadata to see further linked information.
 
+###Displaying Metadata in a Pre-made Interface (MICE)
 
-## Using the MetadataLoader and MICE
+To easily display metadata, consult the [MICE](https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-%28MICE%29) documentation. Be sure to have already set up BigSemantics Service.
+
+###Displaying Metadata in a Custom Interface
+
+To obtain a metadataView object, which contains metadata and its associated presentation semantics, consult the [Metadata Loader](https://github.com/ecologylab/BigSemantics/wiki/MetadataLoader).
+
+###Manually Manipulating Meta-Metadata (BS Service)
+
+The BigSemantics Service accepts URL's and returns raw metametadata. Only advanced users should interact with the service directly. Consult [Setting up BigSemantics Service](https://github.com/ecologylab/BigSemantics/wiki/Setting-up-BigSemantics-Service) for setting up the service, and [BigSemantics Service API](https://github.com/ecologylab/BigSemantics/wiki/Use-BigSemantics-Service) for a detailed API.
 
 Core to using metadata in your web application are two functions: MetadataLoader.render() and MICE.addMetadataDisplay(). MetadataLoader.render takes a URL and sends a MetadataViewModel to whatever rendering function you pass in. MICE.addMetadataDisplay takes a URL and builds a MICE table to display its metadata.
 
-### MetadataViewModel
-
-MetadataViewModels are held in an object called metadataFields. In order to display metadata in a custom interface, your application must be able to parse these objects for metadata. See MICE.buildMetadatatable for an example.
-
-### MetadataLoader.render()
-
-The simplest way to get displayable metadata is to call MetadataLoader.render().
-MetadataLoader.render() accepts four or five parameters:
-
-1. renderer - a function built by the user to display metadata gathered by the MetadataLoader. After creating a MetadataViewModel, MetadataLoader will call the renderer, supplying it with a **task** and **metadataFields**. See MICE.render in mice.js for an example.
-
-2. container - an HTML node to render metadata in. This container can be accessed in your rendered function by calling task.visual.
-
-3. url - the target webpage's url
-
-4. isRoot - a boolean flag that communicates whether the metadata being requested is the parent of other metadata in **container**. When in doubt, set to true.
-
-5. clipping - an optional metadata clipping. If you already have parsed metadata to render, pass it in here.
-
-
-### MICE.addMetadataDisplay()
-
-addMetadataDisplay() builds a MICE table in whatever container you pass to it. It accepts the following parameters:
-
-1. container - an HTML node for MICE to render itself in.
-
-2. url - the target webpage's url
-
-3. isRoot - a boolean flag that communicates whether the metadata being requested is the parent of other metadata in **container**. When in doubt, set to true.
-
-4. clipping - an optional metadataclipping. Use this if you already have metadata to pass into MICE.
 
 ## API Documentation
 
