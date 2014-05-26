@@ -16,4 +16,3 @@ To obtain a metadataView object, which contains metadata and its associated pres
 
 The BigSemantics Service accepts URL's and returns raw metametadata. Only advanced users should interact with the service directly. Consult [Setting up BigSemantics Service](https://github.com/ecologylab/BigSemantics/wiki/Setting-up-BigSemantics-Service) for setting up the service, and [BigSemantics Service API](https://github.com/ecologylab/BigSemantics/wiki/Use-BigSemantics-Service) for a detailed API.
 
-Core to using metadata in your web application are two functions: MetadataLoader.render() and MICE.addMetadataDisplay(). MetadataLoader.render takes a URL and sends a MetadataViewModel to whatever rendering function you pass in. MICE.addMetadataDisplay takes a URL and builds a MICE table to display its metadata.
