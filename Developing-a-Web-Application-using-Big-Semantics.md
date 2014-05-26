@@ -6,11 +6,11 @@ BigSemantics helps web developers to conveniently present and operate on semanti
 
 ###Displaying Metadata in a Pre-made Interface (MICE)
 
-To easily display metadata, consult the [MICE](https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-%28MICE%29) documentation. Be sure to have already set up BigSemantics Service.
+To easily display metadata, use MICE. Consult the [MICE](https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-%28MICE%29) documentation and tutorial. Be sure to have already set up BigSemantics Service.
 
 ###Displaying Metadata in a Custom Interface
 
-To obtain a metadataView object, which contains metadata and its associated presentation semantics, consult the [Metadata Loader](https://github.com/ecologylab/BigSemantics/wiki/MetadataLoader).
+To obtain a metadataView object, which contains metadata and its associated presentation semantics, utilize the MetadataLoader. Consult the [Metadata Loader](https://github.com/ecologylab/BigSemantics/wiki/MetadataLoader) for details on use
 
 ###Manually Manipulating Meta-Metadata (BS Service)
 
