@@ -14,5 +14,6 @@ To obtain a metadataView object, which contains metadata and its associated pres
 
 ###Manually Manipulating Meta-Metadata (BS Service)
 
-The BigSemantics Service accepts URL's and returns raw metametadata. Only advanced users should interact with the service directly. Consult [Setting up BigSemantics Service](https://github.com/ecologylab/BigSemantics/wiki/Setting-up-BigSemantics-Service) for setting up the service, and [BigSemantics Service API](https://github.com/ecologylab/BigSemantics/wiki/Use-BigSemantics-Service) for a detailed API.
+The '''BigSemantics Web Service''' helps extract metadata from web documents, with corresponding wrappers that contain schema information and presentation instructions. Extracted metadata and corresponding wrappers are returned as either XML or JSON data, and can be wrapped in a callback function for use with JavaScript based web applications. The [https://github.com/ecologylab/BigSemantics/wiki/Use-BigSemantics-Service#wiki-access-bigsemantics-service BigSemantics Service API specification] contains details.
+
 
