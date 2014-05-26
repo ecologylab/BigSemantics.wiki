@@ -1,5 +1,4 @@
-This tutorial will show you how to use the two JavaScript libraries, and contains an API specification.
-
+This tutorial will show you how to set up the BS Service and add set up an example MICE rendering.
 ## The First Example
 
 Before getting started, make sure that you have the [BigSemanticsJavaScript](https://github.com/ecologylab/BigSemanticsJavaScript) project cloned to your local machine. Start a web server to serve scripts and style files from the project. For testing and development, the simplest way of doing so is to use the [SimpleHTTPServer](https://docs.python.org/2/library/simplehttpserver.html) from Python:
