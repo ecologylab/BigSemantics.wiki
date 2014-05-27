@@ -58,3 +58,22 @@ With dozens of wrappers to choose from, each wrapper must have some way of being
 
 For most wrappers, you should include at least two example_url's which serve as, well, examples for the webpages that the wrapper will be used on.
 
+===Inheritance===
+
+What do we mean when we say a Wrapper inherits from another wrapper?
+
+Practically, we mean that a wrapper may implement all fields provided by its parent. For example, if the parent wrapper includes
+
+```xml
+<scalar name="review" scalar_type="String/>
+```
+
+then the child can use
+
+```xml
+<scalar name="review">
+  <xpath>//div[@id='review']/text()</xpath> 
+</scalar>
+```
+
+without needing to specify that "review" is of type "String". 
