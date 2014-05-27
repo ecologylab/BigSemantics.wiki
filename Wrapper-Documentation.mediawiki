@@ -1,0 +1,14 @@
+This page will serve as a one-stop reference for all Wrapper features, including xpath extraction, regex filtering, ect. 
+
+==Basics: Scalars, Composites, and Collections==
+
+; Scalar: A field for that accepts a scalar value. It contains the following attributes.
+: ''name'' -  A unique (within the object) name for the field.
+: ''scalar_type'' - usually of type "String", this determines the type of data. "Int" and "ParsedURL" are also available as types.
+: ''comment'' - A helpful comment.
+
+'''Example'''
+```xml
+<scalar name="title" scalar_type="String" comment="The document name"/>
+```
+; Composite: A composite represents a single element defined by a metadata wrapper. A composite 
