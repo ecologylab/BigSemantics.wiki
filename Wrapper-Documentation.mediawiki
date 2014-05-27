@@ -21,6 +21,20 @@ This page will serve as a one-stop reference for all Wrapper features, including
 ```xml
 <composite name="related_page" type="compound_document" comment="A related web page">
   <scalar name="title"/>
-  <scalar name="location">
+  <scalar name="location"/>
+</composite>
+```
+
+; Collection: A collection of multiple elements, either scalar or composite
+: ''name'' - A unique (within the object) name for the field.
+: ''child_type'' - The type of composites contained within the collection.
+: ''child_scalar_type'' - The type of scalars contained within the collection. 
+: ''comment'' - A helpful comment.  This attribute is not required.
+
+''Example:''
+```xml
+<collection name="related_pages" child_type="compound_document" comment="A related web page">
+  <scalar name="title"/>
+  <scalar name="location"/>
 </composite>
 ```
