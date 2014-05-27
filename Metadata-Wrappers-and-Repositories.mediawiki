@@ -50,4 +50,11 @@ Example:
 </meta_metadata>
 ```
 
+====Selecting a Wrapper====
+
+With dozens of wrappers to choose from, each wrapper must have some way of being uniquely selected, unless that wrapper is only used as a type for a composite or collection to dump values into. See [https://github.com/ecologylab/BigSemantics/wiki/Selectors selectors] for details.
+
+====Example URL's====
+
+For most wrappers, you should include at least two example_url's which serve as, well, examples for the webpages that the wrapper will be used on.
 
