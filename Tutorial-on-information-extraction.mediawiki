@@ -35,7 +35,7 @@ The new wrapper will contain all the fields we defined for in <code>restaurant</
   <scalar name="price_range">
     <xpath></xpath>
   </scalar>
-<scalar name="map">
+  <scalar name="map">
     <xpath></xpath>
   </scalar>
  <collection name="genres">
@@ -53,12 +53,13 @@ The new wrapper will contain all the fields we defined for in <code>restaurant</
 The following key changes were made from the previous tutorial:
 * Element ''selector'' is added. We will address it in this tutorial after explaining extraction rules.
 * Element ''example_url'' provides a way for attaching an exemplar input URL for this wrapper. Multiple ''example_url'' elements are allowed. It is a good practice to attach exemplar URLs to authored wrappers, since they help testing and maintenance.
-* Attribute ''type'' is used instead of ''extends'', which means using the data structure defined by that wrapper (<code>restaurant</code> in the example) directly and only (in terms of its attributes and fields), without defining any new fields. In other words, this wrapper does not define an actually new type; it is only reusing an existing type.
+* Attribute ''type'' is used instead of ''extends'', which means using the data structure defined by that wrapper (<code>restaurant</code> in the example) directly and only (in terms of its attributes and fields), without defining any new fields. In other words, this wrapper does not define an actually new type; it is only reusing an existing type. 
 * Attribute ''parser="xpath"'' means this wrapper will use the XPath parser to extract metadata from the raw HTML. When the data is presented as XML, such as RSS or a web service API, direct binding (''parser="direct"'') can be used to directly map XML tree to metadata;
+* Xpaths are XML fields. You may add multiple xpath fields if, for example, the name of a restaurant may be in one of two places on a web page, but you cannot guarantee which it will be in.
 
 Note that when a wrapper is reusing another one directly through ''type'', one cannot define new fields, or use ''nested meta-metadata'' or ''generic fields'' in it. In those cases one will need to use ''extends'' to create a new type. We will talk about the two advanced topics later.
 
-Also note that there are now two fields in ''genres''. Remember that ''genres'' was defined with ''child_type="compound_document"''. These are the fields from the ''compound_document'' type that we will be using, ''title - String'' and ''location - ParsedURL'', to store the name of the food genre and a link to the respective UrbanSpoon search page.
+Also note that there are now two fields in ''genres''. Remember that ''genres'' was defined with ''child_type="compound_document"''. These are the fields from the ''compound_document'' type that we will be using, ''title - String'' and ''location - ParsedURL'', to store the name of the food genre and a link to the respective UrbanSpoon search page. When including collections of web pages, regardless of the source page's type, using ''compound_document'' with the ''title'' and ''location'' fields will allow for the user to expand those webpages using MICE. 
 
 ===XPath Expressions===
 
@@ -66,7 +67,7 @@ If you are not familiar with XPath expressions please visit [http://www.w3school
 
 We will look closely at the XPath for three distinct elements: ''title'', ''pic'', and ''genres''. 
 
-Using Firebug we can see that the restaurant's title in the HTML: 
+Using the Chrome web inspecter we can see that the restaurant's title in the HTML: 
 ```html
 <div class='hreview-aggregate' id='directory'>
   <div class='item'>
@@ -74,10 +75,12 @@ Using Firebug we can see that the restaurant's title in the HTML:
   ...
 ```
 
-Therefore a correct XPath expression for extracting the restaurant title would be: <pre>//div[@id='directory']/div/h1</pre>
+Therefore a correct XPath expression for extracting the restaurant title would be: <xpath>//div[@id='directory']/div/h1</xpath>
 
 ; Strategy 1: Using the ''class'' and ''id'' attributes to precisely specify the piece of information you want.
 : Many websites uses meaningful ''class'' and ''id'' attributes to layout their web pages. Proper use of them can make your XPath expressions more accurate and succinct, and more possible to endure visual style changes made by the website.
+
+; Strategy 2: If you want to extract text from a node that is formatted, ie, some of the text may be strong, use the xpath "../parentNode" instead of "../parentNode/text()".
 
 Now we will look at extracting an image source URL. 
 ```html
@@ -87,36 +90,42 @@ Now we will look at extracting an image source URL.
 ```
 
 There are many images on the page and none of the &lt;div&gt;'s ''class'' or ''id'' attributes are very helpful. Instead of forming a path like the previous one I used XPather to help me deduce the correct expression:
-<pre>
+<xpath>
 //div[@id='aside']/div[@class='list photos']/ul[1]/li[1]/ div[@class='photo']/div[@class='image']/a/img/@srcd
-</pre> 
+</xpath> 
 Note the ''srcd'' attribute is what we really need.
 
 The last XPath we will explore will be for ''genres''. Because the ''genres'' field is a collection, the XPath will need to be for a list of nodes. Looking through the HTML and using XPather I have formulated a correct expression:
-<pre>
+<xpath>
 //div[@id='secondary']/div[@class='cuisines']/fieldset/a 
-</pre>
+</xpath>
 
 It returns three nodes, one for each of the listed genres.
 
 For each genre we want the name as a ''String'' and the link to its respective search page as a ''ParsedURL''. We can use relative XPaths for fields nested in a composite or collection field, though global XPaths are still allowed. Here these XPaths will be:
-<pre>
+<xpath>
 ./text()
-</pre>
+</xpath>
 and
-<pre>
+<xpath>
 ./@href
-</pre>
+</xpath>
 
 The XPath expressions for ''title'' and ''phone'' begin with the same sequence (that is, the two nodes are inside a common parent node). We can define a variable to store the common component of the XPath expressions to reduce repetition and assist maintenance. We use the ''def_var'' tag to define a variable of type ''node'' with the common XPath component. 
 ```xml
-<def_var name="main_block" type="node" xpath="//div[@id='center']/div[1]" />
+<def_var name="main_block" type="node">
+ <xpath>//div[@id='center']/div[1]</xpath>
+</def_var>
 ```
 
 We can then reference this variable in the ''context_node'' attribute for ''title'' and ''phone'', and shorten the XPath expressions for these fields to contain only the unique ending:
 ```xml
-<scalar name="title" context_node="main_block" xpath="./h1" />
-<scalar name="phone" context_node="main_block" xpath="./h3" />
+<scalar name="title" context_node="main_block" />
+  <xpath>./h1</xpath>
+</scalar>
+<scalar name="phone" context_node="main_block">
+  <xpath>./h3</xpath>
+</scalar>
 ```
 
 Here shows the full wrapper:
