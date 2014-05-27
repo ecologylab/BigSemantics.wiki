@@ -20,16 +20,32 @@ The new wrapper will contain all the fields we defined for in <code>restaurant</
   <selector url_path_tree="http://www.urbanspoon.com/r/" />
   <example_url url="http://www.urbanspoon.com/r/114/875031/restaurant/College-Station/Christophers-World-Grill-Bryan" />
   
-  <scalar name="title" xpath="" />
-  <scalar name="phone" xpath="" />
-  <scalar name="pic" xpath="" />
-  <scalar name="link" xpath="" />
-  <scalar name="rating" xpath="" />
-  <scalar name="price_range" xpath="" />
-  <scalar name="map" xpath="" />
-  <collection name="genres" xpath="">
-    <scalar name="title" xpath="" />
-    <scalar name="location" xpath="" />
+  <scalar name="title">
+    <xpath></xpath>
+  </scalar>
+  <scalar name="phone">
+    <xpath></xpath>
+  </scalar>
+  <scalar name="pic">
+    <xpath></xpath>
+  </scalar>
+  <scalar name="rating">
+    <xpath></xpath>
+  </scalar>
+  <scalar name="price_range">
+    <xpath></xpath>
+  </scalar>
+<scalar name="map">
+    <xpath></xpath>
+  </scalar>
+ <collection name="genres">
+    <xpath></xpath>
+    <scalar name="title">
+      <xpath></xpath>
+    </scalar>
+    <scalar name="location">
+      <xpath></xpath>
+    </scalar>
   </collection>
 </meta_metadata>
 ```
