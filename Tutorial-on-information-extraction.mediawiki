@@ -134,19 +134,36 @@ Here shows the full wrapper:
   comment="UrbanSpoon restaurant description page">
   <selector url_path_tree="http://www.urbanspoon.com/r/" />
   <example_url url="http://www.urbanspoon.com/r/114/875031/restaurant/College-Station/Christophers-World-Grill-Bryan" />
+   <def_var name="main_block" type="node">
+     <xpath>//div[@id='center']/div[1]</xpath>
+   </def_var>
   
-  <def_var name="main_block" type="node" xpath="//div[@id='center']/div[1]" />
-  
-  <scalar name="title" context_node="main_block" xpath="./h1" />
-  <scalar name="phone" context_node="primary" xpath="./h3" />
-  <scalar name="pic" xpath="//div[@id='aside']/div[@class='list photos']/ul[1]/li[1]/div[@class='photo']/div[@class='image']/a/img/@srcd" />
-  <scalar name="link" context_node="primary" xpath="./p[@class='website']/a[@class='ext']/@href" />
-  <scalar name="rating" xpath="//div[@id='vote_block']/div[@class='score up']/div[@class='number']/span[@class='digits percent-text rating average']" />
-  <scalar name="price_range" xpath="//div[@id='secondary']/div[@class='menu']/fieldset/div[@class='price']/span[@class='pricerange']" />
-  <scalar name="map" context_node="primary" xpath="./div[@class='address adr']/a[1]/@href" />
-  <collection name="genres" xpath="//div[@id='secondary']/div[@class='cuisines']/fieldset/a">
-    <scalar name="title" xpath="./text()" />
-    <scalar name="location" xpath="./@href" />
+  <scalar name="title" context_node="main_block">
+    <xpath>./h1</xpath>
+  </scalar>
+  <scalar name="phone" context_node="main_block">
+    <xpath>./h3</xpath>
+  </scalar>
+  <scalar name="pic">
+    <xpath>//div[@id='aside']/div[@class='list photos']/ul[1]/li[1]/div[@class='photo']/div[@class='image']/a/img/@srcd</xpath>
+  </scalar>
+  <scalar name="rating">
+    <xpath>//div[@id='vote_block']/div[@class='score up']/div[@class='number']/span[@class='digits percent-text rating average']</xpath>
+  </scalar>
+  <scalar name="price_range">
+    <xpath>//div[@id='secondary']/div[@class='menu']/fieldset/div[@class='price']/span[@class='pricerange']  </xpath>
+  </scalar>
+  <scalar name="map" context_node="main_block>
+    <xpath>./div[@class='address adr']/a[1]/@href</xpath>
+  </scalar>
+ <collection name="genres">
+    <xpath>//div[@id='secondary']/div[@class='cuisines']/fieldset/a</xpath>
+    <scalar name="title">
+      <xpath>./text()</xpath>
+    </scalar>
+    <scalar name="location">
+      <xpath>./@href</xpath>
+    </scalar>
   </collection>
 </meta_metadata>
 ```
@@ -162,6 +179,7 @@ The solution is a delicate structure called ''selectors'' that helps BigSemantic
 One wrapper can have multiple selectors, to specify multiple situations that this wrapper should be used. If the input URL matches '''''any''''' of the selectors for a wrapper, the wrapper will be used.
 
 Note: ampersands in URL's will cause an error. Replace any '&' with "&_amp;" (without the '_').
+
 ===Using URL Patterns===
 
 The most widely used selectors specify the URL pattern for information resources that a wrapper should handle. There are 3 types of patterns:
