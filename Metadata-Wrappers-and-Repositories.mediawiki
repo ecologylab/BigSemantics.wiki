@@ -18,3 +18,36 @@ Example:
 ```
 
 In addition to ''name'' and ''package'', a repository may also have a ''default_user_agent_name'', which may effect what page is obtained for a given URL (ie: mobile vs desktop).
+
+===meta_metadata Wrapper===
+
+Any reference to a metadata wrapper corresponds directly to a meta_metadata field. Each meta_metadata field may contain a mixture of [https://github.com/ecologylab/BigSemantics/wiki/Data-Fields data fields], selectors, and operations.
+
+A meta_metadata field should have the following attributes:
+
+*''name'' - A unique name
+*''type'' or ''extends'' - ''type'' indicates that a wrapper will inherit all fields from a parent wrapper and cannot add any new fields. ''extends'' indicates that a wrapper will inherit all fields from a parent wrapper and can add new fields. 
+*''parser'' - for wrappers operating on HTML documents, the parser should be set to "xpath". For wrappers operating on XML docs, the parser should be set to "direct".
+
+Example:
+
+```xml
+<meta_metadata name="league_champion" extends="compound_document" parser="xpath">
+    <selector url_path_tree="http://gameinfo.na.leagueoflegends.com/en/game-info/champions/" />
+
+    <example_url url="http://gameinfo.na.leagueoflegends.com/en/game-info/champions/diana/" />
+    <example_url url="http://gameinfo.na.leagueoflegends.com/en/game-info/champions/caitlyn/" />
+
+    <scalar name="title" label="champion_name">
+      <xpath>//div[@id='champ_header']/h1</xpath>
+    </scalar>
+    <scalar name="epithet" scalar_type="String">
+      <xpath>//div[@id='champ_header']/h3</xpath>
+    </scalar>
+    <scalar name="description" label="lore">
+      <xpath>//div[@id='champion-lore']//div[@class='gs-container']/div[1]</xpath>
+    </scalar>
+</meta_metadata>
+```
+
+
