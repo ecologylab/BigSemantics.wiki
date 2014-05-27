@@ -1,6 +1,6 @@
 Meta-metadata Wrappers place extracted metadata in one of three types of fields. Scalars hold a single, scalar value. Composites hold a single value as defined by a metadata-wrapper. Collections hold either multiple scalars or multiple composites.
 
-Aside from those basic fields, there are some basic metadata-types which you should be familiar with if you want to incorporate images, videos, and other web pages into your wrapper. See here.
+Aside from those basic fields, there are some basic metadata-types which you should be familiar with if you want to incorporate images, videos, and other web pages into your wrapper. See below for details.
 
 In addition to the attributes listed below, each field can also have (link to styles page) styles applied to it. For information on other operations see here. For information on other fields see here.
 
@@ -56,7 +56,13 @@ The xpath for a composite's field can be relative to the xpath for the whole com
 ```
 
 ====Important Composite Types====
+
 *compound_document - this type is commonly used as a base class for much metadata. If you want to link to a webpage and aren't sure of what type it is, use compound_document.
+
+*image - a .jpeg, .gif, .png, or .bmp image. Make sure to include a ''location'' scalar so that the service knows where to find the source image.
+
+*video - a .mp4, .ogg, .flv, .m4v, .mov, or .wmv video. Make sure to include a ''location'' scalar so that the service knows where to find the source video.
+
 ===Collections===
 
 A grouping of multiple elements, either scalar or composite. They typically have the following attributes, and they must have either a ''child_type'' or 'child_scalar_type''.
