@@ -93,7 +93,7 @@ for ''collection'':
 * ''child_type'' - The type of values contained within the collection. If values are scalars, use ''child_scalar_type'' instead.
 * ''comment'' - A helpful comment.  This attribute is not required.
 
-To decide which information fields we want to gather, let's take a look at the restaurant page and see what is available and what we think could be useful (As a rule it is always better to get the information even if you are not sure if it will be needed):
+To decide which information fields we want to gather, let's take a look at the restaurant page and see what is available and what we think could be useful (As a rule it is always better to get the information even if you are not sure if it will be needed). If you are authoring a wrapper to be used with the BigSemantics Service, [https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE) MICE], or the [https://github.com/ecologylab/BigSemantics/wiki/MetadataLoader MetadataLoader], it is a good idea to disable Javascript before loading the source page, as our current extraction method does not allow for accessing data created by Javascript.:
 
 <img src="https://raw2.github.com/ecologylab/BigSemantics/wiki_assets/christophers.png" />
 
