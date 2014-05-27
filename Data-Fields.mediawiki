@@ -1,5 +1,7 @@
 Meta-metadata Wrappers place extracted metadata in one of three types of fields. Scalars hold a single, scalar value. Composites hold a single value as defined by a metadata-wrapper. Collections hold either multiple scalars or multiple composites.
 
+Aside from those basic fields, there are some basic metadata-types which you should be familiar with if you want to incorporate images, videos, and other web pages into your wrapper. See here.
+
 In addition to the attributes listed below, each field can also have (link to styles page) styles applied to it. For information on other operations see here. For information on other fields see here.
 
 ===Scalars=== 
@@ -22,9 +24,15 @@ Scalars often have the following basic attributes
 *Date
 *Int
 *???
+
+====Important Scalars====
+
+*''title'' - The name of your document. 
+*''location'' - The document's url
+
 ===Composites===
 
-Composites must be of an already-existing type.
+Composites must be of an already-existing type. If you are linking to another web page, regardless of its type, your composite should only include a ''title'' and ''location''.
 
 *''name'' - A unique (to that object) name.
 *''type'' - The type of the field, defined by a wrapper.  
