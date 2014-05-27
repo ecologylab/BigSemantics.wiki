@@ -43,7 +43,7 @@ This page will serve as a one-stop reference for all Wrapper features, including
 
 The most common way to extract metadata is via xpaths. Any given field can have multiple xpaths. A collection of related pages might draw from two lists in the source page, for example. 
 
-''xpath's for scalars:''
+''''xpath's for scalars:''''
 
 Extracts text from the node or attribute addressed.
 ```xml
@@ -52,7 +52,7 @@ Extracts text from the node or attribute addressed.
 </scalar>
 ```
 
-''xpath's for composites:''
+''''xpath's for composites:''''
 
 Selects a node that the composite's scalar field can make relative xpath's from.
 ```xml
@@ -67,7 +67,7 @@ Selects a node that the composite's scalar field can make relative xpath's from.
 </composite>
 ```
 
-''xpath's for collections''
+''''xpath's for collections:''''
 
 Selects all nodes that fit an xpath and makes children from them. Each child has its field filled in by xpath's which may be relative to the collection's xpath.
 
