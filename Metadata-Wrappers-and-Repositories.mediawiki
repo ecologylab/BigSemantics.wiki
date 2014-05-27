@@ -65,7 +65,7 @@ What do we mean when we say a Wrapper inherits from another wrapper?
 Practically, we mean that a wrapper may implement all fields provided by its parent. For example, if the parent wrapper includes
 
 ```xml
-<scalar name="review" scalar_type="String/>
+<scalar name="review" scalar_type="String"/>
 ```
 
 then the child can use
