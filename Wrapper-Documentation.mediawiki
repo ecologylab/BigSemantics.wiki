@@ -38,3 +38,47 @@ This page will serve as a one-stop reference for all Wrapper features, including
   <scalar name="location"/>
 </composite>
 ```
+
+===Xpath Extraction===
+
+The most common way to extract metadata is via xpaths. Any given field can have multiple xpaths. A collection of related pages might draw from two lists in the source page, for example. 
+
+''xpath's for scalars:''
+
+Extracts text from the node or attribute addressed.
+```xml
+<scalar name="title">
+  <xpath>//div[@id='title']/text()</xpath>
+</scalar>
+```
+
+''xpath's for composites:''
+
+Selects a node that the composite's scalar field can make relative xpath's from.
+```xml
+<composite name="related_page">
+  <xpath>//div[@id='title']/a</xpath>
+  <scalar name="title">
+    <xpath>./text()</xpath>
+  </scalar>
+  <scalar name="location">
+    <xpath>./@href</xpath>
+  </scalar>
+</composite>
+```
+
+''xpath's for collections''
+
+Selects all nodes that fit an xpath and makes children from them. Each child has its field filled in by xpath's which may be relative to the collection's xpath.
+
+```xml
+<collection name="related_pages" child_type="compound_document">
+  <xpath>//ul[@id='links']/li</xpath>
+  <scalar name="title">
+    <xpath>./text()</xpath>
+  </scalar>
+  <scalar name="location">
+    <xpath>./a/@href</xpath>
+  </scalar>
+</collection >
+```
