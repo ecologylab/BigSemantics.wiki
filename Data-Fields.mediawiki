@@ -5,20 +5,28 @@ In addition to the attributes listed below, each field can also have (link to st
 ===Scalars=== 
 
 Scalars often have the following basic attributes
-: ''name'' -  A unique (within the object) name for the field.
-: ''scalar_type'' - usually of type "String", this determines the type of data. "Int" and "ParsedURL" are also available as types.
-: ''comment'' - A helpful comment.
+
+*''name'' -  A unique (within the object) name for the field.
+*''scalar_type'' - usually of type "String", this determines the type of data. "Int" and "ParsedURL" are also available as types.
+*''comment'' - A helpful comment.
 
 ''Example:''
 ```xml
 <scalar name="title" scalar_type="String" comment="The document name"/>
 ```
 
+====List of scalar_type's====
+*String
+*Date
+*Int
+*???
 ===Composites===
-; Composite: A composite represents a single element defined by a metadata wrapper.
-: ''name'' - A unique (within the object) name for the field.
-: ''type'' - The type of the field, defined by a wrapper.  
-: ''comment'' - A helpful comment. This attribute is not required.
+
+Composites must be of an already-existing type.
+
+*''name'' - A unique (to that object) name.
+*''type'' - The type of the field, defined by a wrapper.  
+*''comment'' - A helpful comment. This attribute is not required.
 
 
 ''Example:''
@@ -30,7 +38,9 @@ Scalars often have the following basic attributes
 ```
 
 ===Collections===
-; Collection: A collection of multiple elements, either scalar or composite
+
+A grouping of multiple elements, either scalar or composite. They typically have the following attributes, and they must have either a ''child_type'' or 'child_scalar_type''.
+
 : ''name'' - A unique (within the object) name for the field.
 : ''child_type'' - The type of composites contained within the collection.
 : ''child_scalar_type'' - The type of scalars contained within the collection. 
