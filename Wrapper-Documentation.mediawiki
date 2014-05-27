@@ -7,7 +7,7 @@ This page will serve as a one-stop reference for all Wrapper features, including
 : ''scalar_type'' - usually of type "String", this determines the type of data. "Int" and "ParsedURL" are also available as types.
 : ''comment'' - A helpful comment.
 
-'''Example'''
+''Example:''
 ```xml
 <scalar name="title" scalar_type="String" comment="The document name"/>
 ```
@@ -17,7 +17,7 @@ This page will serve as a one-stop reference for all Wrapper features, including
 : ''comment'' - A helpful comment. This attribute is not required.
 
 
-'''Example'''
+''Example:''
 ```xml
 <composite name="related_page" type="compound_document" comment="A related web page">
   <scalar name="title"/>
