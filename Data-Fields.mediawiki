@@ -34,6 +34,8 @@ Scalars often have the following basic attributes
 
 Composites must be of an already-existing type. If you are linking to another web page, regardless of its type, your composite should only include a ''title'' and ''location''.
 
+The xpath for a composite's field can be relative to the xpath for the whole composite, as in the following example.
+
 *''name'' - A unique (to that object) name.
 *''type'' - The type of the field, defined by a wrapper.  
 *''comment'' - A helpful comment. This attribute is not required.
@@ -54,6 +56,8 @@ Composites must be of an already-existing type. If you are linking to another we
 ===Collections===
 
 A grouping of multiple elements, either scalar or composite. They typically have the following attributes, and they must have either a ''child_type'' or 'child_scalar_type''.
+
+The xpath for a collection's field can be relative to the xpath for the whole composite, as in the following example.
 
 *''name'' - A unique (within the object) name for the field.
 *''child_type'' - The type of composites contained within the collection.
