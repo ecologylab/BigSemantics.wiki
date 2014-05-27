@@ -81,19 +81,16 @@ Frequently used attributes for each field type are described below:
 for ''scalar'': 
 * ''name'' - A unique (within the object) name for the field.
 * ''scalar_type'' - The type of the data, like ''String'', ''ParsedURL'' or ''Int''.
-* ''xpath'' - An XPath expression to the desired information. This attribute is not required.
 * ''comment'' - A helpful comment. This attribute is not required.
 
 for ''composite'':
 * ''name'' - A unique (within the object) name for the field.
 * ''type'' - The type of the field, defined by a wrapper. 
-* ''xpath'' - An XPath expression to the desired information. This attribute is not required.
 * ''comment'' - A helpful comment. This attribute is not required.
 
 for ''collection'':
 * ''name'' - A unique (within the object) name for the field.
 * ''child_type'' - The type of values contained within the collection. If values are scalars, use ''child_scalar_type'' instead.
-* ''xpath'' - An XPath expression to the desired information.  This attribute is not required.
 * ''comment'' - A helpful comment.  This attribute is not required.
 
 To decide which information fields we want to gather, let's take a look at the restaurant page and see what is available and what we think could be useful (As a rule it is always better to get the information even if you are not sure if it will be needed):
