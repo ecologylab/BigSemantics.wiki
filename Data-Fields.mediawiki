@@ -1,6 +1,10 @@
-===Basics: Scalars, Composites, and Collections===
+Meta-metadata Wrappers place extracted metadata in one of three types of fields. Scalars hold a single, scalar value. Composites hold a single value as defined by a metadata-wrapper. Collections hold either multiple scalars or multiple composites.
 
-; Scalar: A field for that accepts a scalar value. It contains the following attributes.
+In addition to the attributes listed below, each field can also have (link to styles page) styles applied to it. For information on other operations see here. For information on other fields see here.
+
+===Scalars=== 
+
+Scalars often have the following basic attributes
 : ''name'' -  A unique (within the object) name for the field.
 : ''scalar_type'' - usually of type "String", this determines the type of data. "Int" and "ParsedURL" are also available as types.
 : ''comment'' - A helpful comment.
@@ -9,6 +13,8 @@
 ```xml
 <scalar name="title" scalar_type="String" comment="The document name"/>
 ```
+
+===Composites===
 ; Composite: A composite represents a single element defined by a metadata wrapper.
 : ''name'' - A unique (within the object) name for the field.
 : ''type'' - The type of the field, defined by a wrapper.  
@@ -23,6 +29,7 @@
 </composite>
 ```
 
+===Collections===
 ; Collection: A collection of multiple elements, either scalar or composite
 : ''name'' - A unique (within the object) name for the field.
 : ''child_type'' - The type of composites contained within the collection.
