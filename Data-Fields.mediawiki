@@ -12,7 +12,9 @@ Scalars often have the following basic attributes
 
 ''Example:''
 ```xml
-<scalar name="title" scalar_type="String" comment="The document name"/>
+<scalar name="title" scalar_type="String" comment="The document name">
+  <xpath>//div/h3/text()</xpath>
+</scalar>
 ```
 
 ====List of scalar_type's====
@@ -32,8 +34,12 @@ Composites must be of an already-existing type.
 ''Example:''
 ```xml
 <composite name="related_page" type="compound_document" comment="A related web page">
-  <scalar name="title"/>
-  <scalar name="location"/>
+  <xpath>//div[@id='related']</xpath>
+  <scalar name="title">
+    <xpath>./text()>
+  <scalar name="location">
+    <xpath>./a/@href>   
+  </scalar>
 </composite>
 ```
 
@@ -41,10 +47,10 @@ Composites must be of an already-existing type.
 
 A grouping of multiple elements, either scalar or composite. They typically have the following attributes, and they must have either a ''child_type'' or 'child_scalar_type''.
 
-: ''name'' - A unique (within the object) name for the field.
-: ''child_type'' - The type of composites contained within the collection.
-: ''child_scalar_type'' - The type of scalars contained within the collection. 
-: ''comment'' - A helpful comment.  This attribute is not required.
+*''name'' - A unique (within the object) name for the field.
+*''child_type'' - The type of composites contained within the collection.
+*''child_scalar_type'' - The type of scalars contained within the collection. 
+*''comment'' - A helpful comment.  This attribute is not required.
 
 ''Example:''
 ```xml
