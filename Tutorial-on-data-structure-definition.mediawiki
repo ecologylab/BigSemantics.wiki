@@ -14,6 +14,7 @@ There are many different types of information pages on UrbanSpoon: pages for ind
 
 We call the data structure about a restaurant or a user profile as an '''information resource'''. It is essentially metadata about a real world entity, just like a library catalog for a real book. The difference between restaurants and user profiles is characterized by '''types''', that is, there could be a type for restaurants which includes restaurant name, genre, cuisines, and ratings, while there could be another type for user profiles which includes name, photos, favorites, and reviews.
 
+
 ;Inheritance
 
 Information resource types are related to each other. Restaurants and hotels are different, yet sharing a lot of properties: location, price, service quality, reviews, and so on. Conceptually, either of them is a specific type of service; in other words, type "restaurant" and type "hotel" are both '''subtypes''' of type "service" which is associated with the common properties. The idea of inheritance roots here.
@@ -21,6 +22,8 @@ Information resource types are related to each other. Restaurants and hotels are
 Therefore, when creating a new wrapper, <u>the first step is to determine the ''information resource type'' that your wrapper will address, and which base type it can inherit from</u>. Determining the base type can help reuse fields already defined, and promote interoperability. For example, an application working with "service" can automatically work with "restaurant" or "hotel" since the latter two share common properties with "service".
 
 The best practice is to start with the lowest level of information page, and work up. For our example with UrbanSpoon, we will start with restaurant information pages such as [http://www.urbanspoon.com/r/114/875031/restaurant/College-Station/Christophers-World-Grill-Bryan this one]. Also, note that such a type can be generalized to any other restaurant pages that are hosted or not hosted by UrbanSpoon. Therefore, it makes more sense to have a base "restaurant" type, and derive our type for UrbanSpoon restaurants from this base type, in case that we will have wrappers for other restaurant sites later.
+
+To gain an understanding of the inheritance structure of our meta-metadata, launch the Wrapper Dev Assist and navigate to http://localhost:8080/mmdOntoVis/metametadata_ontology.html .
 
 ==Adding an Repository File==
 
