@@ -1,0 +1,4 @@
+In addition to basic data fields, metadata wrappers support a variety of operations to ease with data extraction and post-extraction manipulation. Some of these are known as Semantics Actions, which support loops and if statements. See [https://github.com/ecologylab/BigSemantics/wiki/Tutorial-on-semantic-actions semantics actions] for details. Everything else is cataloged here.
+
+===Regex===
+
