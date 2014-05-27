@@ -76,4 +76,6 @@ then the child can use
 </scalar>
 ```
 
-without needing to specify that "review" is of type "String". 
+without needing to specify that "review" is of type "String". We could also specify additional attributes for the scalar, for example.
+
+However, a wrapper must ''extend'' another wrapper in order to add new fields. 
