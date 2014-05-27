@@ -1,0 +1,7 @@
+All metadata wrappers are stored inside XML documents called metadata repositories. Each repository can hold any number of wrappers, and each wrapper is defined inside of one repository. Wrappers can inherit from wrappers in other repositories.
+
+We have two conventions for organizing wrappers into repositories. For highly-complicated websites like IMDB, we have one repository that holds all wrappers required to store IMDB information. For less-complicated websites that share a common super-type, we often group them together. For example, we place all products and services in on repository. Use your best judgement on how to organize your wrappers.
+
+===meta_metadata_repository===
+
+A respository is stored in an XML document. Typically, we store the source file in <code>./BigSemanticsWrapperRepository/BigSemanticsWrappers/MmdRepository/mmdrepository/repositorySources</code>.
