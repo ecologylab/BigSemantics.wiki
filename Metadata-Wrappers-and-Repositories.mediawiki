@@ -5,3 +5,16 @@ We have two conventions for organizing wrappers into repositories. For highly-co
 ===meta_metadata_repository===
 
 A respository is stored in an XML document. Typically, we store the source file in <code>./BigSemanticsWrapperRepository/BigSemanticsWrappers/MmdRepository/mmdrepository/repositorySources</code>.
+
+Each repository must have a unique ''name'' and ''package'' attribute.
+
+Example:
+(from the document named "example.xml" stored in <code>./BigSemanticsWrapperRepository/BigSemanticsWrappers/MmdRepository/mmdrepository/repositorySources</code>)
+
+```xml
+<meta_metadata_repository name="relevant_name"
+  package="ecologylab.bigsemantics.generated.library.example" default_user_agent_name="chrome_2">
+</meta_metadata_repository>
+```
+
+In addition to ''name'' and ''package'', a repository may also have a ''default_user_agent_name'', which may effect what page is obtained for a given URL (ie: mobile vs desktop).
