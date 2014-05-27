@@ -34,7 +34,7 @@ Most metadata wrappers extend the type ''document'' in some way. These three fie
 
 ===Composites===
 
-Composites must be of an already-existing type. If you are linking to another web page, regardless of its type, your composite should only include a ''title'' and ''location''.
+Composites must be of an already-existing type. Any time a composite includes a scalar field named 'location', it will only extract 'title' and 'location' from the original document. In MICE, a composite with a location can easily be expanded to show metadata from the page it links to. 
 
 The xpath for a composite's field can be relative to the xpath for the whole composite, as in the following example.
 
@@ -55,6 +55,8 @@ The xpath for a composite's field can be relative to the xpath for the whole com
 </composite>
 ```
 
+====Important Composite Types====
+*compound_document - this type is commonly used as a base class for much metadata. If you want to link to a webpage and aren't sure of what type it is, use compound_document.
 ===Collections===
 
 A grouping of multiple elements, either scalar or composite. They typically have the following attributes, and they must have either a ''child_type'' or 'child_scalar_type''.
