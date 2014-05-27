@@ -23,7 +23,9 @@ Scalars often have the following basic attributes
 *String
 *Date
 *Int
-*???
+*Double
+*Float
+*ParsedURL
 
 ====Important Scalars====
 
