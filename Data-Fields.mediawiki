@@ -27,7 +27,9 @@ Scalars often have the following basic attributes
 
 ====Important Scalars====
 
-*''title'' - The name of your document. 
+Most metadata wrappers extend the type ''document'' in some way. These three fields are used in most wrappers.
+*''title'' - The name of your document.
+*''description'' - A synopsis, overview, ect. of the current document.
 *''location'' - The document's url
 
 ===Composites===
