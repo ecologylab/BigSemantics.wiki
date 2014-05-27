@@ -11,4 +11,16 @@ This page will serve as a one-stop reference for all Wrapper features, including
 ```xml
 <scalar name="title" scalar_type="String" comment="The document name"/>
 ```
-; Composite: A composite represents a single element defined by a metadata wrapper. A composite 
+; Composite: A composite represents a single element defined by a metadata wrapper.
+: ''name'' - A unique (within the object) name for the field.
+: ''type'' - The type of the field, defined by a wrapper.  
+: ''comment'' - A helpful comment. This attribute is not required.
+
+
+'''Example'''
+```xml
+<composite name="related_page" type="compound_document" comment="A related web page">
+  <scalar name="title"/>
+  <scalar name="location">
+</composite>
+```
