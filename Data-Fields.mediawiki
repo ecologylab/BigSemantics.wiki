@@ -36,21 +36,19 @@ Scalars often have the following basic attributes
 *''context_node'' - Can be set to any variable defined in a wrapper. These let you use an xpath relative to the context_node. If you have a lot of scalars that are extracted from nearby nodes, this can save a lot of computation.
 
 ```xml
-
-  <def_var name="rating_summary" type="node">
-      <xpath>//div[@class='CustomerRatings']</xpath>
-    </def_var>
-    <scalar name="overall_rating" context_node="rating_summary">
-      <xpath>.//div[@class='BVRROverallRatingContainer']//img/@alt</xpath>
-    </scalar>
-    <scalar name="num_reviews" context_node="rating_summary">
-      <xpath>.//div[@class='BVRRRatingSummaryLinks']//span[@class='BVRRNumber']</xpath>
-    </scalar>
-    <scalar name="reviews_location" context_node="rating_summary">
-      <xpath>.//span[@class='BVRRRatingSummaryLinkReadWithCountID']/a/@href</xpath> 
-    </scalar>
-
-```` 
+<def_var name="rating_summary" type="node">
+  <xpath>//div[@class='CustomerRatings']</xpath>
+</def_var>
+<scalar name="overall_rating" context_node="rating_summary">
+  <xpath>.//div[@class='BVRROverallRatingContainer']//img/@alt</xpath>
+</scalar>
+<scalar name="num_reviews" context_node="rating_summary">
+  <xpath>.//div[@class='BVRRRatingSummaryLinks']//span[@class='BVRRNumber']</xpath>
+</scalar>
+<scalar name="reviews_location" context_node="rating_summary">
+  <xpath>.//span[@class='BVRRRatingSummaryLinkReadWithCountID']/a/@href</xpath> 
+</scalar>
+```
 
 *''navigate_to'' - tbd likely a typo
 
