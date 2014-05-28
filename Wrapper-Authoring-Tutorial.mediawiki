@@ -29,4 +29,16 @@ There are a lot of wrappers in there, but for now focus on the first tag:
 
 It may look intimidating, but all it does is declare that it contains metadata wrappers in a repository named "product_and_service" and name the package it's in. Every metadata wrapper must be in a repository, and each repository must declare itself to be in a package. See [https://github.com/ecologylab/BigSemantics/wiki/Metadata-Wrappers-and-Repositories metadata repositories] for details on how to create your own.
 
+Now it's time to make add your own wrapper! Add 
+```xml
+<meta_metadata name="microcenter_product" extends="product" parser="xpath">  
+</meta_metadata>
+```
+inside the <code><meta_metadata_repository></code> tag (but not inside another meta_metadata tag). This meta_metadata tag is essentially an individual metadata wrapper. It's first attribute is self-explanatory - we must give the wrapper a name. The second, extends="product", means that the type ''microcenter_product'' inherits all fields from ''product'', and it can also add new fields.
+
+Let's see what it gets from ''product''. Product includes a scalar field (a field with one value) for a model and a collection called detailed specifications. Product also extends from ''commodity'' and ''compound_document''. Without listing every field ''microcenter_product'' inherits, we'll focus on the key ones:
+*''title'' - The name of your product. Inherited from ''document'' via ''compound_document''.
+*''description'' - A description or summary of the product. Inherited from ''document'' via ''compound_document''.
+*''price'' - The price of a product.
+*''detailed specification'' - This collection will enable you to extract detailed information on a product.
 
