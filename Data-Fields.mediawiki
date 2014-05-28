@@ -27,6 +27,49 @@ Scalars often have the following basic attributes
 *Float
 *ParsedURL
 
+====List of important Attributes====
+
+ *''field_parser_key'' - see [https://github.com/ecologylab/BigSemantics/wiki/Wrapper-Operations Wrapper operations] for details
+
+*''tag'' - can be set any string value. tbd
+
+*''context_node'' - Can be set to any variable defined in a wrapper. These let you use an xpath relative to the context_node. If you have a lot of scalars that are extracted from nearby nodes, this can save a lot of computation.
+
+```xml
+  <def_var name="rating_summary" type="node">
+      <xpath>//div[@class='CustomerRatings']</xpath>
+    </def_var>
+    <scalar name="overall_rating" context_node="rating_summary">
+      <xpath>.//div[@class='BVRROverallRatingContainer']//img/@alt</xpath>
+    </scalar>
+    <scalar name="num_reviews" context_node="rating_summary">
+      <xpath>.//div[@class='BVRRRatingSummaryLinks']//span[@class='BVRRNumber']</xpath>
+    </scalar>
+    <scalar name="reviews_location" context_node="rating_summary">
+      <xpath>.//span[@class='BVRRRatingSummaryLinkReadWithCountID']/a/@href</xpath>
+    </scalar>
+``` 
+
+*''navigate_to'' - tbd likely a typo
+
+*''schema_org_itemprop'' - associates a metadata value with a field from schema.
+
+*''hint'' - tbd
+
+*''as_composite_scalar'' - tbd
+
+*''ignore_in_term_vector - tbd
+
+*''extract_as_html'' - instructs the service to take the html from a node instead of the text
+
+```xml
+<scalar name="description" hide_label="true" extract_as_html="true">
+  <xpath>./p[@class='js-tweet-text tweet-text']</xpath>
+  <xpath>.//p[@class='ProfileTweet-text js-tweet-text u-dir']</xpath>
+</scalar>
+```
+
+
 ====Important Scalars====
 
 Most metadata wrappers extend the type ''document'' in some way. These three fields are used in most wrappers.
