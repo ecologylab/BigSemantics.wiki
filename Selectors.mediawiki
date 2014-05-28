@@ -1,4 +1,4 @@
-How does BigSemantics knows which to use for a specific information resource?
+How does BigSemantics knows which Wrapper to use for a specific information resource?
 
 The solution is a delicate structure called ''selectors'' that helps BigSemantics automatically pick the appropriate wrapper for an input URL. The involving factors that BigSemantics considers to make this choice includes URL patterns, MIME types, and suffixes.
 
@@ -18,6 +18,10 @@ The most widely used selectors specify the URL pattern for information resources
 
 ; ''url_regex'' and ''url_regex_fragment''
 : These allow you to write a Regular Expression to match against the input URL. The former must match the whole input URL, while the latter can match a fragment of the input URL. When these are used, you must specify the ''domain'' attribute for the selector to limit matching for a specific domain, for performance considerations.
+
+```xml
+<selector url_regex_fragment="http://www.amazon.com/[^/]*/dp/[^/]*" domain="amazon.com" />
+```
 
 When ''url_stripped'' or ''url_regex'' is used, the selector can use inner element ''param'' to further matches URL query parameters. For example:
 
