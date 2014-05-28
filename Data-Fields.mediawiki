@@ -48,9 +48,9 @@ Scalars often have the following basic attributes
     </scalar>
     <scalar name="reviews_location" context_node="rating_summary">
       <xpath>.//span[@class='BVRRRatingSummaryLinkReadWithCountID']/a/@href</xpath> 
-</scalar>
+    </scalar>
 
-``` 
+```` 
 
 *''navigate_to'' - tbd likely a typo
 
