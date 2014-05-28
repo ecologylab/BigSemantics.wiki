@@ -11,3 +11,24 @@ In addition to basic data fields, metadata wrappers support a variety of operati
 *''regex'' - matches and replaces parts of the location
 *''alternative_host'' - does something
 
+```xml
+    <filter_location>
+      <set_param name="preflayout" value="flat" />
+      <strip_param name="coll" />
+      <strip_param name="dl" />
+      <strip_param name="CFID" />
+      <strip_param name="CFTOKEN" />
+      <regex match="id=\d+\.(\d+)" replace="id=$1" />
+      <alternative_host>portal.acm.org</alternative_host>
+      <alternative_host>dl.acm.org</alternative_host>
+    </filter_location>
+
+```
+===Other===
+
+ *''url_generator'' 
+
+```xml
+<url_generator type="search" engine="acm_portal" use_id="title" />
+```
+
