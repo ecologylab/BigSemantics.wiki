@@ -2,6 +2,9 @@ Our meta-metadata wrappers allow for the inclusion of presentation information (
 
 ===List of Styles===
 
+;style_name
+*Signals that some data should be displayed in a certain style. MICE adds the given name to the field's class list, allowing for easy manipulation of style with CSS.
+
 ; label
 * A string to use as the label for a metadata field instead of the field's ''name'' attribute.
 
