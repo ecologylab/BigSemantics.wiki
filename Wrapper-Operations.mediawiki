@@ -26,7 +26,7 @@ In addition to basic data fields, metadata wrappers support a variety of operati
 ```
 ===Other===
 
- *''url_generator'' 
+''url_generator'' 
 
 ```xml
 <url_generator type="search" engine="acm_portal" use_id="title" />
