@@ -1,4 +1,13 @@
 In addition to basic data fields, metadata wrappers support a variety of operations to ease with data extraction and post-extraction manipulation. Some of these are known as Semantics Actions, which support loops and if statements. See [https://github.com/ecologylab/BigSemantics/wiki/Tutorial-on-semantic-actions semantics actions] for details. Everything else is cataloged here.
 
-===Regex===
+'''this page is a work in-progress. Information on this page may be incomplete or wildly inaccurate'''
+===Filters===
+
+
+'''Filter location''' performs on operations on the current document's location (URL, typically).It supports the following operations:
+
+*''strip_param'' - Removes the parameter and its value from the document's location.
+*''set_param'' - Sets the value of a parameter
+*''regex'' - matches and replaces parts of the location
+*''alternative_host'' - does something
 
