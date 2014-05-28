@@ -29,7 +29,7 @@ Scalars often have the following basic attributes
 
 ====List of important Attributes====
 
- *''field_parser_key'' - see [https://github.com/ecologylab/BigSemantics/wiki/Wrapper-Operations Wrapper operations] for details
+*''field_parser_key'' - see [https://github.com/ecologylab/BigSemantics/wiki/Wrapper-Operations Wrapper operations] for details
 
 *''tag'' - can be set any string value. tbd
 
