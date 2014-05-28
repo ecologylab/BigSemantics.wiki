@@ -45,3 +45,9 @@ Let's see what it gets from ''product''. Product includes a scalar field (a fiel
 ==Extracting Metadata==
 
 Since we already have some great fields, let's talk about how to get information into them! Most data extraction is done with xpaths - see [http://www.w3schools.com/XPath/ here] for a great resource on using them.
+
+Open up [http://www.microcenter.com/product/433221/MacBook_Air_MD711LL-B_116_Laptop_Computer_-_Silver] in Chrome. Activate the web inspector by pressing CTRL+SHIFT+I. We are going to find ourselves a ''title''. 
+
+Click on the small magnifying glass in the upper-left corner of the web inspector and then click on the title. As you can see in the elements panel, it is stored in a div with the attribute 'itemprop' equal to 'name'. Using the Chrome Web Inspector's console, test out entering <code>$x("//div[@itemprop='name']")</code>. As of May 28th, 2014, the xpath returns exactly one element, and therefore it's perfect.
+ 
+
