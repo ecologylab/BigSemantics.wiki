@@ -17,6 +17,15 @@ Field parsers enabled advanced manipulation of fields with regular expressions. 
 ```
 In the above example, the fielder parser finds five values from the string at the provided xpath (each value is delineated by a set of parenthesis). Each scalar has a ''field_parser_key'' which indicates that it should receive a particular value. 
 
+A parser can also be used in conjunction with the ''regex_split'' option, which returns two fields ($0 and $1).
+
+```xml
+<collection name="authors" label="authors">
+  <xpath>ul/li[@class='author']</xpath>
+  <field_parser name="regex_split" regex=",\s" trim="true" />
+  <scalar name="title" field_parser_key="$0" />
+</collection>
+```
 ===Filters===
 
 
