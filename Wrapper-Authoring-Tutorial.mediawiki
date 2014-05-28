@@ -1,0 +1,32 @@
+==Overview==
+
+'''Wrappers''' conjoin information about different aspects of metadata: data structure, extraction rules, semantic actions, and presentation rules.
+
+BigSemantics comes with a repository of wrappers for popular websites, including Google Search, Amazon products, and IMDB movies. However, there are still millions of websites that are not addressed by the existing wrappers, and you may want to use semantic data from one of them. To do that, you can author new wrappers for the website.
+
+The process of writing a wrapper is usually iterative, adding pieces of information step by step: first determining what type to reuse and defining the data structure, then attaching extraction rules, then applying semantic actions and presentation rules if necessary.
+
+
+==Setup==
+
+We assume you have already downloaded the Wrapper Repository and have set up the [https://github.com/ecologylab/BigSemantics/wiki/Tutorial-on-wrapper-dev-assist Wrapper Dev Assist].
+
+We recommend using the latest version Chrome to find xpath's for the information to be extracted. Installing a utility like the [https://chrome.google.com/webstore/detail/quick-javascript-switcher/geddoclleiomckbhadiaipdggiiccfje?hl=en Quick Javascript Switcher] to easily disable javascript is recommended, as our current extraction methods don't support information created by javascript.
+
+==Your First Wrapper==
+
+For this tutorial, we are going to make a wrapper for microcenter.com, an electronics store (due to potential changes in site layout, the xpaths used here may not work). 
+
+Before we get started on your first wrapper, you should be aware that each wrapper has a ''type''. These types allow for inheritance between wrappers, and they're part of our ongoing effort to provide a cohesive ontology for our metadata. Our wrapper will be extracting information on microcenter's products, so it makes sense for us to ''inherit'' from the already-made ''product'' class in productsAndServices.xml. For more details on inheritance, see [https://github.com/ecologylab/BigSemantics/wiki/Metadata-Wrappers-and-Repositories#inheritance inheritance].
+
+Open up <code>./BigSemanticsWrapperRepository/BigSemanticsWrappers/MmdReposiory/mmdrespository/repositorySources/productsAndServices.xml</code> in your preferred .xml editor (we use Eclipse).
+
+There are a lot of wrappers in there, but for now focus on the first tag:
+```xml
+<meta_metadata_repository name="product_and_service"
+  package="ecologylab.bigsemantics.generated.library.product_and_service">
+```
+
+It may look intimidating, but all it does is declare that it contains metadata wrappers in a repository named "product_and_service" and name the package it's in. Every metadata wrapper must be in a repository, and each repository must declare itself to be in a package. See [https://github.com/ecologylab/BigSemantics/wiki/Metadata-Wrappers-and-Repositories metadata repositories] for details on how to create your own.
+
+
