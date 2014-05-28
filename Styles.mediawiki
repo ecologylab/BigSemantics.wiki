@@ -68,3 +68,8 @@ Our meta-metadata wrappers allow for the inclusion of presentation information (
     </scalar>
   </composite>
 ```
+
+;show_expanded_initially
+* If true, the collection's children will be displayed without needing to expand the collection in mice.
+;show_expanded_always
+* If true, the collection is shown expanded initially and no buttons will be rendered that enable collapsing it in MICE. 
