@@ -1,0 +1,47 @@
+Our meta-metadata wrappers allow for the inclusion of presentation information (styling). The following are all the currently used methods to style data.
+
+; label
+* A string to use as the label for a metadata field instead of the field's ''name'' attribute.
+
+```xml
+<scalar name="title" label="restaurant">
+  <xpath>//div/h2</xpath>
+</scalar>
+```
+
+; format
+* Determines what format the data field will be in. Only accepts the value ''text''
+
+```xml
+<scalar name="title" format="text">
+  <xpath>//div/h2</xpath>
+</scalar>
+```
+
+;navigates_to
+* tbd
+
+;is_facet
+* tbd
+
+;layer
+* A floating point value. When displayed, a field with a larger layer value should be rendered above a field with a lower layer value.
+
+```xml
+<scalar name="review_content" layer="4.0"/>
+```
+
+;hidden
+* A boolean value. Set to true to hide metadata from display. This is identical to ''hide''
+
+```xml
+<scalar name="location" hidden="true" />
+```
+;use_value_as_label
+* Allows you to use the value of another field, or collection of fields, including images, as the label for a field. 
+
+```xml
+ <scalar name="title" use_value_as_label="main_images">
+   <xpath>//div[@id='breadcrumbs']/ul/li[last()]</xpath>
+ </scalar>
+```
