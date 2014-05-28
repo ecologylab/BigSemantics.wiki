@@ -2,7 +2,7 @@ Meta-metadata Wrappers place extracted metadata in one of three types of fields.
 
 Aside from those basic fields, there are some basic metadata-types which you should be familiar with if you want to incorporate images, videos, and other web pages into your wrapper. See below for details.
 
-In addition to the attributes listed below, each field can also have [https://github.com/ecologylab/BigSemantics/wiki/Styles styles] applied to it. For information on other operations see here. For information on other fields see here.
+In addition to the attributes listed below, each field can also have [https://github.com/ecologylab/BigSemantics/wiki/Styles styles] applied to it. For information on other [https://github.com/ecologylab/BigSemantics/wiki/Wrapper-Operations operations see here].
 
 ===Scalars=== 
 
