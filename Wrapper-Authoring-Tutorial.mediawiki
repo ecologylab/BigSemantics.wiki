@@ -42,3 +42,6 @@ Let's see what it gets from ''product''. Product includes a scalar field (a fiel
 *''price'' - The price of a product.
 *''detailed specification'' - This collection will enable you to extract detailed information on a product.
 
+==Extracting Metadata==
+
+Since we already have some great fields, let's talk about how to get information into them! Most data extraction is done with xpaths - see [http://www.w3schools.com/XPath/ here] for a great resource on using them.
