@@ -1,5 +1,7 @@
 Our meta-metadata wrappers allow for the inclusion of presentation information (styling). The following are all the currently used methods to style data.
 
+===List of Styles===
+
 ; label
 * A string to use as the label for a metadata field instead of the field's ''name'' attribute.
 
@@ -44,4 +46,22 @@ Our meta-metadata wrappers allow for the inclusion of presentation information (
  <scalar name="title" use_value_as_label="main_images">
    <xpath>//div[@id='breadcrumbs']/ul/li[last()]</xpath>
  </scalar>
+```
+
+;hide
+* When true, the data for a field is extracted, but the field is not displayed.
+```xml
+<scalar name="arbitrary_field" hide="true">
+```
+
+;always_show
+* Indicates that some data should never be hidden.
+```xml
+ <composite name="photo" hide_label="true">
+    <xpath>//a[@class='profile-picture media-thumbnail js-tooltip']/img</xpath>
+    <xpath>//img[@class='ProfileAvatar-image ']</xpath>
+    <scalar name="location" always_show="true">
+      <xpath>./@src</xpath>
+    </scalar>
+  </composite>
 ```
