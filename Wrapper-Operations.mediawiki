@@ -1,6 +1,22 @@
 In addition to basic data fields, metadata wrappers support a variety of operations to ease with data extraction and post-extraction manipulation. Some of these are known as Semantics Actions, which support loops and if statements. See [https://github.com/ecologylab/BigSemantics/wiki/Tutorial-on-semantic-actions semantics actions] for details. Everything else is cataloged here.
 
 '''this page is a work in-progress. Information on this page may be incomplete or wildly inaccurate'''
+
+===Field Parser===
+
+Field parsers enabled advanced manipulation of fields with regular expressions. In particular, it can be used to split a single string into multiple fields.
+
+```xml
+<composite name="artist_info" type="getty_artist_info">
+  <xpath>//p[@class='bio'][1]</xpath>
+  <field_parser name="regex_find" regex="(.*)(\n.*)(\n.*)(\n.*)(\n.*)" />
+  <scalar name="lifespan" field_parser_key="$1" />
+  <scalar name="professions" field_parser_key="$3" />
+  <scalar name="languages" field_parser_key="$5" />
+</composite>
+```
+In the above example, the fielder parser finds five values from the string at the provided xpath (each value is delineated by a set of parenthesis). Each scalar has a ''field_parser_key'' which indicates that it should receive a particular value. 
+
 ===Filters===
 
 
