@@ -106,7 +106,7 @@ to the ''product'' ''meta_metadata'' wrapper will benefit future meta_metadata a
 
 Unlike simple scalar fields, composite fields have a type that must be defined by another meta_metadata wrapper. Composites are much more powerful, and provide the ability to group related information together.
 
-==Extracting Collections===
+==Extracting Collections==
 
 Collections allow us to extract multiple scalars or composites with similar xpaths at once. Each collection must specify either a ''child_type'' or ''child_scalar_type'', depending on whether it's children are composites or scalars.
 
@@ -121,3 +121,25 @@ The xml for this example is quite simple:
 </collection>
 ```
 It extracts the text it finds at all nodes returned from the xpath and puts each string in a scalar in the collection.
+
+Collections of composites are extracted similarly to composites. They are of the form:
+```xml
+<collection name="collection_name" child_type="some_type">
+  <xpath>root xpath</xpath>
+  <scalar name="some_scalar_in_the_type">
+    <xpath>some relative xpath>
+  </scalar>
+</collection>
+```
+For this tutorial, we will focus on using the ''detailed_specifications'' collection inherited from ''product''. As you can see, the microcenter product contains a list of tables, each of which contains label/value pairs. The ''detailed_specifications'' collection is designed to extract information in this (fairly common) form.
+
+''detailed_specifications'' contains elements of the type ''product_specs'', which is defined as follows:
+```xml
+<meta_metadata name="product_specs" extends="compound_document" parser="xpath">
+  <collection name="specifications" child_type="compound_document"/>
+</meta_metadata>
+```
+Essentially, ''detailed_specifications'' is a collection of collections of compound documents, and each compound document has a title and description.
+
+Be aware that the following xpath's are quite complicated; focus on how the fields from ''detailed_specifications'' are included instead of the xpath's if you are uncomfortable with them.
+
