@@ -57,7 +57,7 @@ In this case add
 ```xml
 <selector url_path_tree="http://www.microcenter.com/product/"/>
 ```
-==Extracting Metadata==
+==Extracting Scalar Fields==
 
 Since we already have some great fields, let's talk about how to get information into them! Most data extraction is done with xpaths - see [http://www.w3schools.com/XPath/ here] for a great resource on using them.
 
@@ -80,8 +80,16 @@ To test and see if our title extraction works, save the productsAndServices.xml 
 
 You should see that our title has been properly extracted and that an auto-generated description is available.
 
-Adding in the next two fields, ''description'' and ''price'' works similarly. For most simple fields, the process is as simple as:
+Adding in the next two fields, ''description'' and ''price'' works similarly. For fields inherited from an ancestor, the process is as simple as:
 #Find the element on the page.
 #Inspect the element.
 #Make an xpath to the element.
 #Add a field in the metametadata wrapper.
+
+In the cases where you want to add data for which a field has not been defined by an ancestor, you must additionally add a ''scalar_type''. The Macbook Air product page lists that it is "Available for In-Store Pickup Only.", but no current field represents this inventory data. We can easily represent this by adding the field:
+```xml
+<scalar name="inventory_status" scalar_type="String">
+  <xpath>//p[@class='inventory']</xpath>
+</scalar>
+```
+We use the attribute ''scalar_type="String"'' because inventory status is stored as a String. You may also use the ''int'' and ''float'' scalar_type's. See [https://github.com/ecologylab/BigSemantics/wiki/Data-Fields#list-of-scalar_types scalar types] for complete documentation.
