@@ -2,7 +2,6 @@ One unique contribution of the Meta-Metadata language is its integration of data
 
 Polymorphism of the metadata type system enables seamlessly integrating new wrappers into existing systems. The 
 [/ecologylab/BigSemanticsWrapperRepository/wiki repository]
-
 and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web.
 
 
