@@ -12,14 +12,15 @@ With BigSemantics, developers and other curators author application-independent,
 
 At runtime, BigSemantics (in the form of a library or a web service) extracts metadata from web pages using wrappers. To make semantics conveniently accessible from Java or C# programs, BigSemantics automatically generates native classes using data models defined in wrappers, which are called '''metadata classes'''. Extracted metadata is mapped to native Java or C# instances of metadata classes for use in program.
 
-===How It Works===
+====How It Works====
 
-BigSemantics addresses different stages of the life-cycle of metadata: data structure definition, information extraction, presentation, and actions. In contrast, RDF only addresses schema definition and metadata representation. Publishing semantics in RDF and consuming RDF data can be difficult, and is less known to developers.
-
+A unique contribution of the Meta-Metadata language is its integration of data model definition, information extraction, presentation, and subsequent semantic actions. 
 <img src=http://ecologylab.net/research/bigsemantics/images/meta-metadataPipeline5-1.png />
 
-;Data Structure Definition
-: Wrappers define the data models for different kinds of metadata, such as books or electronic products. Data models are strongly typed, consist of field declarations, and may be nested, cross-linked, or recursive. Defined data structures (i.e. types) can be reused by inheritance, like in object-oriented programming languages.
+;Data Model Definition
+: Wrappers define the data models for different kinds of metadata, such as books or electronic products. Data models are strongly typed, consist of field declarations, and may be nested, cross-linked, or recursive. Defined data structures (i.e. types) can be reused by inheritance, like in object-oriented programming languages. 
+
+Data structures are defined just as they are in object-oriented programming languages, like C++, Java, and C#. In contrast, the popular Semantic Web language RDF defines data models using "triples", which can be more difficult to understand for programmers.
 
 ;Information Extraction
 : For each metadata field, extraction rules can be specified on the corresponding field in the wrapper, to define where to find the relevant information from the source web page, and how to transform it. BigSemantics supports XPath and regular expressions for finding and transforming information.
