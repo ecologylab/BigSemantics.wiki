@@ -99,3 +99,23 @@ In this case, we see that ''inventory_status'' may be useful for other products,
 <scalar name="inventory_status" scalar_type="String"/>
 ```
 to the ''product'' ''meta_metadata'' wrapper will benefit future meta_metadata authors and application developers. Once added, you may remove the attribute 'scalar_type="String"' from the ''inventory_status'' tag in the microcenter wrapper.
+
+==Extracting Composite Fields==
+
+Unlike simple scalar fields, composite fields have a type that must be defined by another meta_metadata wrapper. Composites are much more powerful, and provide the ability to group related information together.
+
+==Extracting Collections===
+
+Collections allow us to extract multiple scalars or composites with similar xpaths at once. Each collection must specify either a ''child_type'' or ''child_scalar_type'', depending on whether it's children are composites or scalars.
+
+The microcenter product has a list of key features. Although we could  manually create fields for "key_feature_1" ect. it's much faster and more flexible to use a collection. 
+
+First, identify the xpath all the collection's elements have in common. The number of results returned by this xpath will be the number of child elements included in the collection.
+
+The xml for this example is quite simple:
+```xml
+<collection name="key_features" child_scalar_type="String">
+  <xpath>//div[@itemprop='description']/ul/li</xpath>
+</collection>
+```
+It extracts the text it finds at all nodes returned from the xpath and puts each string in a scalar in the collection.
