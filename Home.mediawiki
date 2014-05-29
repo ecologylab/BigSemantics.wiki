@@ -9,7 +9,7 @@ Learn about the [/ecologylab/BigSemantics/wiki/BigSemantics-Software-Architectur
 
 ===Meta-Metadata: Language for Authoring Wrappers===
 
-With BigSemantics, developers and other curators author application-independent, reusable code blocks called '''wrappers''', in the [http://ecologylab.net/research/publications/metaMetadataCIKM.pdf meta-metadata] language, to specify data models, extraction rules, presentation semantics, and semantic actions of metadata. The meta-metadata language supports representing nested, cross-linked, and recursive data models. For example, metadata for books can contain metadata for their authors, while metadata for authors can again contain metadata for their books.
+With BigSemantics, developers and other curators author application-independent, reusable code blocks called '''wrappers''', in the [/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers meta-metadata] language, to specify data models, extraction rules, presentation semantics, and semantic actions of metadata. The meta-metadata language supports representing nested, cross-linked, and recursive data models. For example, metadata for books can contain metadata for their authors, while metadata for authors can again contain metadata for their books.
 
 At runtime, BigSemantics (in the form of a library or a web service) extracts metadata from web pages using wrappers. To make semantics conveniently accessible from Java or C# programs, BigSemantics automatically generates native classes using data models defined in wrappers, which are called '''metadata classes'''. Extracted metadata is mapped to native Java or C# instances of metadata classes for use in program.
 
@@ -21,7 +21,7 @@ BigSemantics addresses this heterogeneity by providing a repository of meta-meta
 
 The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on. In the repository, wrappers written in the 
 [/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers meta-metadata language]
-are organized by '''inheritance''', in a hierarchical type system, making it easy to reuse and extend. Polymorphism of the metadata type system enables seamlessly integrating new wrappers into existing systems. The repository and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web.
+are organized by '''inheritance''', in a hierarchical type system, making it easy to reuse and extend. 
 
 Click the following image to explore supported types and sources using our [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization].
 Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using MICE.
