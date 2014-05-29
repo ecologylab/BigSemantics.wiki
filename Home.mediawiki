@@ -45,8 +45,6 @@ Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the tab
 You can also use the [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization] to see what types and wrappers are available.
 
 
-==Getting Started==
-
 ===Develop Web Applications with BigSemantics===
 
 Using BigSemantics for your very own web application is simple. We provide three options for obtaining and displaying semantic information from our REST style BigSemantics Web Service, depending on your needs..
