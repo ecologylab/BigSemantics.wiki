@@ -93,3 +93,9 @@ In the cases where you want to add data for which a field has not been defined b
 </scalar>
 ```
 We use the attribute ''scalar_type="String"'' because inventory status is stored as a String. You may also use the ''int'' and ''float'' scalar_type's. See [https://github.com/ecologylab/BigSemantics/wiki/Data-Fields#list-of-scalar_types scalar types] for complete documentation.
+
+In this case, we see that ''inventory_status'' may be useful for other products, not just microcenter's. Adding the field 
+```xml
+<scalar name="inventory_status" scalar_type="String"/>
+```
+to the ''product'' ''meta_metadata'' wrapper will benefit future meta_metadata authors and application developers. Once added, you may remove the attribute 'scalar_type="String"' from the ''inventory_status'' tag in the microcenter wrapper.
