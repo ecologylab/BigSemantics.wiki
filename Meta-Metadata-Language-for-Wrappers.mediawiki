@@ -4,7 +4,9 @@ Polymorphism of the metadata type system enables seamlessly integrating new wrap
 [/ecologylab/BigSemanticsWrapperRepository/wiki repository]
 and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web.
 
-
+Informative research papers include the
+[http://ecologylab.net/research/publications/metaMetadataCIKM.pdf 2010 CIKM paper] and the
+[http://ecologylab.net/research/publications/eics2014debi.pdf 2014 EICS paper]
 ==Data Model Definition==
 : Wrappers define the data models for different kinds of metadata, such as books or electronic products. Data models are strongly typed, consist of field declarations, and may be nested, cross-linked, or recursive. Defined data structures (i.e. types) can be reused by inheritance, like in object-oriented programming languages. 
 
