@@ -6,12 +6,6 @@ BigSemantics provides a meta-metadata language for defining metadata types, a re
 
 For more details, please see our [http://ecologylab.net/research/publications/metaMetadataCIKM.pdf CIKM 2010 paper].
 
-===Metadata===
-
-'''Metadata''' means data about data. Suppose you had a library of music as a data set. The songs themselves would be considered data. For each and every song, information such as title, artist, album, genre and duration would be considered metadata, because they are data about data (i.e. the songs in this case). Each individual piece of information, such as the title, is often referred to as a '''property''' or a '''field'''.
-
-Metadata is also referred to as 'semantic data' or 'semantics' in different contexts.
-
 ===Meta-Metadata: Language for Authoring Wrappers===
 
 With BigSemantics, developers and other curators author application-independent, reusable code blocks called '''wrappers''', in the [http://ecologylab.net/research/publications/metaMetadataCIKM.pdf meta-metadata] language, to specify data models, extraction rules, presentation semantics, and semantic actions of metadata. The meta-metadata language supports representing nested, cross-linked, and recursive data models. For example, metadata for books can contain metadata for their authors, while metadata for authors can again contain metadata for their books.
@@ -51,6 +45,12 @@ Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the tab
 
 The repository is distributed with BigSemantics and is also [https://github.com/ecologylab/BigSemanticsWrapperRepository hosted on GitHub].
 
+===Supported Sites and Examples===
+
+Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using MICE.
+
+You can also use the [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization] to see what types and wrappers are available.
+
 ===Research===
 
 For publications related to BigSemantics (previously known as meta-metadata), see [http://ecologylab.net/bigsemantics our research page].
@@ -58,16 +58,6 @@ For publications related to BigSemantics (previously known as meta-metadata), se
 
 
 ==Getting Started==
-
-===Prerequisites===
-
-* '''XML''': A basic understanding of XML is needed because meta-metadata is an XML based language. If needed please see an [http://www.w3schools.com/xml/default.asp XML tutorial].
-
-* '''XPath''': The ability to form XPath expressions is necessary. These expressions are heavily used to retrieve data from HTML pages. [http://www.w3schools.com/xpath/default.asp XPath tutorial].
-
-* '''Regular Expression''': Regular expression are used often in meta-metadata for specifying either URLs or parts of text. [http://gnosis.cx/publish/programming/regular_expressions.html Regex tutorial].
-
-* '''S.IM.PL''': For a deeper understanding of how Meta-Metadata works, it might be helpful to understand some of the core concepts behind [https://github.com/ecologylab/simpl/wiki S.IM.PL].
 
 ===Recommended Tools===
 
@@ -77,12 +67,6 @@ These tools are not necessary but we have found them helpful in authoring meta-m
 ** For XPath authoring, we recommend using <code>$x("XPATH-EXPRESSION-HERE")</code> in its JavaScript console, or the [https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl XPath Helper] extension.
 * If you use [http://www.mozilla.org/en-US/firefox/new/ Firefox], we recommend the [https://addons.mozilla.org/en-US/firefox/addon/firebug/ Firebug] add-on to help identify the parts of the HTML code which contain the information you need.
 ** For XPath authoring, use [https://addons.mozilla.org/en-US/firefox/addon/xpather/ XPather] or [https://addons.mozilla.org/en-US/firefox/addon/firefinder-for-firebug/ Firefinder for Firebug]. 
-
-===Supported Sites and Examples===
-
-Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using MICE.
-
-You can also use the [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization] to see what types and wrappers are available.
 
 ===Develop Web Applications with BigSemantics===
 
