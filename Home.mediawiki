@@ -13,31 +13,15 @@ With BigSemantics, developers and other curators author application-independent,
 
 At runtime, BigSemantics (in the form of a library or a web service) extracts metadata from web pages using wrappers. To make semantics conveniently accessible from Java or C# programs, BigSemantics automatically generates native classes using data models defined in wrappers, which are called '''metadata classes'''. Extracted metadata is mapped to native Java or C# instances of metadata classes for use in program.
 
-===Meta-Metadata Language Components===
-
-One unique contribution of the Meta-Metadata language is its integration of data model definition, information extraction, presentation, and subsequent semantic actions. Another, for web semantics, is its polymorphic type system and support for inheritance.
-
-;Data Model Definition
-: Wrappers define the data models for different kinds of metadata, such as books or electronic products. Data models are strongly typed, consist of field declarations, and may be nested, cross-linked, or recursive. Defined data structures (i.e. types) can be reused by inheritance, like in object-oriented programming languages. 
-
-Data structures are defined just as they are in object-oriented programming languages, like C++, Java, and C#. In contrast, the popular Semantic Web language RDF defines data models using "triples", which can be more difficult to understand for programmers.
-
-;Information Extraction
-: For each metadata field, extraction rules can be specified on the corresponding field in the wrapper, to define where to find the relevant information from the source web page, and how to transform it. BigSemantics supports XPath and regular expressions for finding and transforming information.
-
-;Semantic Actions
-: Wrapper authors can specify semantic actions which will be performed on extracted metadata. BigSemantics supports semantic actions such as normalizing the input URL, branching on condition, looping, and "bridge functions" that connect to the applications and execute user defined tasks.
-
-;Presentation Semantics
-: Presentation semantics are high level directives or CSS styles for guiding the presentation of extracted metadata. For example, MICE uses presentation semantics to change font, re-order or hide fields, and create navigation links when displaying metadata.
-
 ===Wrapper Repository===
 
 The web is a heterogeneous and interconnected space of hypermedia.
 User tasks often require multiple metadata types and information sources.
 BigSemantics addresses this heterogeneity by providing a repository of meta-metadata wrappers supporting a wide range of types and sources, and a polymorphic type system that maximizes reuse.
 
-The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on. In the repository, wrappers written in meta-metadata are organized by '''inheritance''', in a hierarchical type system, making it easy to reuse and extend. Polymorphism of the metadata type system enables seamlessly integrating new wrappers into existing systems. The repository and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web.
+The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on. In the repository, wrappers written in the 
+[./Meta-Metadata-Language-for-Wrappers meta-metadata language]
+are organized by '''inheritance''', in a hierarchical type system, making it easy to reuse and extend. Polymorphism of the metadata type system enables seamlessly integrating new wrappers into existing systems. The repository and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web.
 
 Click the following image to explore supported types and sources using our [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization].
 Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using MICE.
