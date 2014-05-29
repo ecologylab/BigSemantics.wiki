@@ -5,6 +5,7 @@
 BigSemantics provides a meta-metadata language for defining metadata types, a repository of meta-metadata types supporting a wide range of sources, runtime libraries for conveniently accessing and using semantics in different programming languages, and a web service that is available to the public.
 
 Check out the [http://ecologylab.net/research/bigsemantics/ research papers] and [/ecologylab/BigSemantics/wiki/Background-for-Students background for students].
+Learn about the [/ecologylab/BigSemantics/wiki/BigSemantics-Software-Architecture software achitecture].
 
 ===Meta-Metadata: Language for Authoring Wrappers===
 
@@ -15,8 +16,6 @@ At runtime, BigSemantics (in the form of a library or a web service) extracts me
 ===Meta-Metadata Components===
 
 One unique contribution of the Meta-Metadata language is its integration of data model definition, information extraction, presentation, and subsequent semantic actions. Another, for web semantics, is its polymorphic type system and support for inheritance.
-
-<img src=http://ecologylab.net/research/bigsemantics/images/meta-metadataPipeline5-1.png />
 
 ;Data Model Definition
 : Wrappers define the data models for different kinds of metadata, such as books or electronic products. Data models are strongly typed, consist of field declarations, and may be nested, cross-linked, or recursive. Defined data structures (i.e. types) can be reused by inheritance, like in object-oriented programming languages. 
