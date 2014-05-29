@@ -12,7 +12,7 @@ For more details, please see our [http://ecologylab.net/research/publications/me
 
 Metadata is also referred to as 'semantic data' or 'semantics' in different contexts.
 
-===Meta-Metadata===
+===Meta-Metadata: Language for Authoring Wrappers===
 
 With BigSemantics, developers and other curators author application-independent, reusable code blocks called '''wrappers''', in the [http://ecologylab.net/research/publications/metaMetadataCIKM.pdf meta-metadata] language, to specify data models, extraction rules, presentation semantics, and semantic actions of metadata. The meta-metadata language supports representing nested, cross-linked, and recursive data models. For example, metadata for books can contain metadata for their authors, while metadata for authors can again contain metadata for their books.
 
