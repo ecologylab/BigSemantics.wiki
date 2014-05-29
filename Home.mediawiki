@@ -7,6 +7,14 @@ BigSemantics provides a meta-metadata language for defining metadata types, a re
 Check out the [http://ecologylab.net/research/bigsemantics/ research papers] and [/ecologylab/BigSemantics/wiki/Background-for-Students background for students].<br/>
 Learn about the [/ecologylab/BigSemantics/wiki/BigSemantics-Software-Architecture software achitecture].
 
+Develop code with BigSemantics:
+*[Wrappers]
+*[HTML5 Web Applications]
+*[Java Applications]
+*[C# Applications]
+*[BigSemantics Service (Java)]
+*[BigSemantics Core (Java)]
+
 ===Meta-Metadata: Language for Authoring Wrappers===
 
 With BigSemantics, developers and other curators author application-independent, reusable code blocks called '''wrappers''', in the [/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers meta-metadata] language, to specify data models, extraction rules, presentation semantics, and semantic actions of metadata. The meta-metadata language supports representing nested, cross-linked, and recursive data models. For example, metadata for books can contain metadata for their authors, while metadata for authors can again contain metadata for their books.
