@@ -13,7 +13,7 @@ With BigSemantics, developers and other curators author application-independent,
 
 At runtime, BigSemantics (in the form of a library or a web service) extracts metadata from web pages using wrappers. To make semantics conveniently accessible from Java or C# programs, BigSemantics automatically generates native classes using data models defined in wrappers, which are called '''metadata classes'''. Extracted metadata is mapped to native Java or C# instances of metadata classes for use in program.
 
-===Meta-Metadata Components===
+===Meta-Metadata Language Components===
 
 One unique contribution of the Meta-Metadata language is its integration of data model definition, information extraction, presentation, and subsequent semantic actions. Another, for web semantics, is its polymorphic type system and support for inheritance.
 
