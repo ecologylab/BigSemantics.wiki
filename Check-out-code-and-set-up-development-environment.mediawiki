@@ -66,6 +66,7 @@ Optional but recommended:
 
 * '''Eclipse'''. A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
 
+
 ==Detailed Steps==
 
 ===Fork and Clone the Wrapper Repository===
@@ -107,11 +108,17 @@ The MmTest tool extracts metadata from URLs listed in a file, '''MmTestURLs.lst'
 '''Note that in this file, a single line of double slashes (//) terminates the input, and all the lines after it will be ignored.'''
 
 
-===Building a JavaScript Development Environment===
+==Development Environments for Programming Languages ==
+
+===Set up a Wrapper Development Environment===
 
 TBD
 
-===Building a Java (Java SE/EE, Android) Development Environment===
+===Set up a JavaScript Development Environment===
+
+TBD
+
+===Set up a Java (Java SE/EE, Android) Development Environment===
 
 In most cases, when you only want to use existing or author new wrappers, you only need the above wrapper repository. However, if you want to develop on BigSemantics Java modules, you need to set up a development environment for it:
 
@@ -131,7 +138,7 @@ Note that projects from different Git repositories do not depend on each other d
 
 * If you are using the conventional folder layout, the ant script will automatically copy the newly built jars so that they can be used by BigSemanticsJava projects. Otherwise, you will need to manually copy the built jars (BigSemanticsWrappers.jar and BigSemanticsGeneratedClassesJava.jar) to BigSemanticsJava/lib.
 
-===Building a C# (Windows Store Apps) Development Environment===
+===Set up a C# (Windows Store Apps) Development Environment===
 
 * Fork the [https://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp] project.
 
