@@ -20,7 +20,7 @@ User tasks often require multiple metadata types and information sources.
 BigSemantics addresses this heterogeneity by providing a repository of meta-metadata wrappers supporting a wide range of types and sources, and a polymorphic type system that maximizes reuse.
 
 The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on. In the repository, wrappers written in the 
-[./Meta-Metadata-Language-for-Wrappers meta-metadata language]
+[/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers meta-metadata language]
 are organized by '''inheritance''', in a hierarchical type system, making it easy to reuse and extend. Polymorphism of the metadata type system enables seamlessly integrating new wrappers into existing systems. The repository and the type system help us and interested developers curate wrappers, forming an infrastructural basis to support applications working with heterogeneous and interconnected metadata on the web.
 
 Click the following image to explore supported types and sources using our [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization].
