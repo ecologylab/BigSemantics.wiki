@@ -42,12 +42,46 @@ Let's see what it gets from ''product''. Product includes a scalar field (a fiel
 *''price'' - The price of a product.
 *''detailed specification'' - This collection will enable you to extract detailed information on a product.
 
+
+==Selectors==
+
+Now that we've made a wrapper, we need to tell the service when to use it. we do this by adding [https://github.com/ecologylab/BigSemantics/wiki/Selectors selectors] to our wrapper. Selectors match certain URL's based on domains, regex, and more. 
+
+For the microcenter site, we see that URL's for products are of the form <code>http://www.microcenter.com/product/'product number'/'product name'</code>. Because of this, we will use the selector ''url_path_tree'', which matches all URL's that begin with the same path.
+
+The form for using a ''url_path_tree'' selector is 
+```xml
+<selector url_path_tree="path"/>
+```
+In this case add
+```xml
+<selector url_path_tree="http://www.microcenter.com/product/"/>
+```
 ==Extracting Metadata==
 
 Since we already have some great fields, let's talk about how to get information into them! Most data extraction is done with xpaths - see [http://www.w3schools.com/XPath/ here] for a great resource on using them.
 
 Open up [http://www.microcenter.com/product/433221/MacBook_Air_MD711LL-B_116_Laptop_Computer_-_Silver] in Chrome. Activate the web inspector by pressing CTRL+SHIFT+I. We are going to find ourselves a ''title''. 
 
-Click on the small magnifying glass in the upper-left corner of the web inspector and then click on the title. As you can see in the elements panel, it is stored in a div with the attribute 'itemprop' equal to 'name'. Using the Chrome Web Inspector's console, test out entering <code>$x("//div[@itemprop='name']")</code>. As of May 28th, 2014, the xpath returns exactly one element, and therefore it's perfect.
- 
+Note that the xpath's used in this tutorial may no longer work if the website is changed. 
 
+Click on the small magnifying glass in the upper-left corner of the web inspector and then click on the title. As you can see in the elements panel, it is stored in a div with the attribute 'itemprop' equal to 'name'. Using the Chrome Web Inspector's console, test out entering <code>$x("//div[@itemprop='name']")</code>. As of May 28th, 2014, the xpath returns exactly one element, which is precisely how many we need.
+
+
+To include these extraction rules in the wrapper, add 
+```xml
+<scalar name="title">
+  <xpath>//div[@itemprop='name']</xpath>
+</scalar>
+```
+to the meta_metadata field.
+
+To test and see if our title extraction works, save the productsAndServices.xml file, launch Assist App, and press "Update Backend With New Wrappers". Then, load http://localhost:8080/interactiveSemantics/testLocal.html in your browser. Copy and past the URL for the microcenter product page we've been using into search box and press "Show Metadata".
+
+You should see that our title has been properly extracted and that an auto-generated description is available.
+
+Adding in the next two fields, ''description'' and ''price'' works similarly. For most simple fields, the process is as simple as:
+#Find the element on the page.
+#Inspect the element.
+#Make an xpath to the element.
+#Add a field in the metametadata wrapper.
