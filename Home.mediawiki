@@ -51,11 +51,6 @@ Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the tab
 
 You can also use the [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization] to see what types and wrappers are available.
 
-===Research===
-
-For publications related to BigSemantics (previously known as meta-metadata), see [http://ecologylab.net/bigsemantics our research page].
-
-
 
 ==Getting Started==
 
