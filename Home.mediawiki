@@ -1,10 +1,10 @@
 ==Introduction==
 
-'''BigSemantics''' is a free and open-source software architecture for developing powerful applications that present interactive metadata semantics from diverse information sources. An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE)] which helps the user maintain context while exploring linked semantics. [https://github.com/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics This wiki page] shows how you can use the MICE interface in your own web applications.
+'''BigSemantics''' is a free and open-source software architecture for developing powerful applications that present interactive metadata semantics from diverse information sources. An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE)] which helps the user maintain context while exploring linked semantics. [/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics This wiki page] shows how you can use the MICE interface in your own web applications.
 
 BigSemantics provides a meta-metadata language for defining metadata types, a repository of meta-metadata types supporting a wide range of sources, runtime libraries for conveniently accessing and using semantics in different programming languages, and a web service that is available to the public.
 
-Check out the [http://ecologylab.net/research/bigsemantics/ background for researchers] and [/Background-for-Students background for students].
+Check out the [http://ecologylab.net/research/bigsemantics/ background for researchers] and [/ecologylab/BigSemantics/wiki/Background-for-Students background for students].
 
 ===Meta-Metadata: Language for Authoring Wrappers===
 
