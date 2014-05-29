@@ -1,15 +1,15 @@
 One unique contribution of the Meta-Metadata language is its integration of data model definition, information extraction, presentation, and subsequent semantic actions. Another, for web semantics, is its polymorphic type system and support for inheritance.
 
-;Data Model Definition
+==Data Model Definition==
 : Wrappers define the data models for different kinds of metadata, such as books or electronic products. Data models are strongly typed, consist of field declarations, and may be nested, cross-linked, or recursive. Defined data structures (i.e. types) can be reused by inheritance, like in object-oriented programming languages. 
 
 Data structures are defined just as they are in object-oriented programming languages, like C++, Java, and C#. In contrast, the popular Semantic Web language RDF defines data models using "triples", which can be more difficult to understand for programmers.
 
-=Information Extraction=
+==Information Extraction==
 : For each metadata field, extraction rules can be specified on the corresponding field in the wrapper, to define where to find the relevant information from the source web page, and how to transform it. BigSemantics supports XPath and regular expressions for finding and transforming information.
 
-=Semantic Actions=
+==Semantic Actions==
 : Wrapper authors can specify semantic actions which will be performed on extracted metadata. BigSemantics supports semantic actions such as normalizing the input URL, branching on condition, looping, and "bridge functions" that connect to the applications and execute user defined tasks.
 
-=Presentation Semantics=
+==Presentation Semantics==
 : Presentation semantics are high level directives or CSS styles for guiding the presentation of extracted metadata. For example, MICE uses presentation semantics to change font, re-order or hide fields, and create navigation links when displaying metadata.
