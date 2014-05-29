@@ -8,12 +8,13 @@ Check out the [http://ecologylab.net/research/bigsemantics/ research papers] and
 Learn about the [/ecologylab/BigSemantics/wiki/BigSemantics-Software-Architecture software achitecture].
 
 Develop code with BigSemantics:
-*[Wrappers]
-*[HTML5 Web Applications]
-*[Java Applications]
-*[C# Applications]
-*[BigSemantics Service (Java)]
-*[BigSemantics Core (Java)]
+*[/ecologylab/BigSemanticsWrapperRepository/wiki Wrappers]
+*[/ecologylab/BigSemanticsJavaScript/wiki HTML5 Web Applications]
+*[/ecologylab/BigSemanticsInteractiveWinRT/wiki C# Applications]
+*[/ecologylab/BigSemanticsJava Java Desktop Applications]
+*[/ecologylab/TransSurfaceAndroid Java Android Applications]
+*[/ecologylab/BigSemanticsService/wiki BigSemantics Service (Java)]
+*[/ecologylab/BigSemanticsJavaBigSemantics Core (Java)]
 
 ===Meta-Metadata: Language for Authoring Wrappers===
 
