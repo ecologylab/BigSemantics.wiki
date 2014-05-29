@@ -106,6 +106,11 @@ BigSemantics provides a tool called MmTest for users to test wrappers. This tool
 The MmTest tool extracts metadata from URLs listed in a file, '''MmTestURLs.lst''', in the same directory. You can change the contents of the file to try different URLs. The results are printed to the standard output, as well as a temporary XML file. The path of this temporary file depends on your machine configuration, and will be printed in the standard output.
 '''Note that in this file, a single line of double slashes (//) terminates the input, and all the lines after it will be ignored.'''
 
+
+===Building a JavaScript Development Environment===
+
+TBD
+
 ===Building a Java (Java SE/EE, Android) Development Environment===
 
 In most cases, when you only want to use existing or author new wrappers, you only need the above wrapper repository. However, if you want to develop on BigSemantics Java modules, you need to set up a development environment for it:
@@ -133,7 +138,3 @@ Note that projects from different Git repositories do not depend on each other d
 * Clone the forked BigSemanticsCSharp project from GitHub. You may want to make sure that you are using the <a href="#Conventional_Folder_Layout">conventional folder layout</a>.
 
 * Include BigSemanticsCSharp solution and the [https://github.com/ecologylab/BigSemanticsWrapperRepository/tree/master/BigSemantics.GeneratedClassesCSharp BigSemantics.GeneratedClassesCSharp project] from BigSemanticsWrapperRepository in your Visual Studio solution.
-
-===Building a JavaScript Development Environment===
-
-TBD
