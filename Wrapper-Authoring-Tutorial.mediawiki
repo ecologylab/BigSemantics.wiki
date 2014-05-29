@@ -13,6 +13,8 @@ We assume you have already downloaded the Wrapper Repository and have set up the
 
 We recommend using the latest version Chrome to find xpath's for the information to be extracted. Installing a utility like the [https://chrome.google.com/webstore/detail/quick-javascript-switcher/geddoclleiomckbhadiaipdggiiccfje?hl=en Quick Javascript Switcher] to easily disable javascript is recommended, as our current extraction methods don't support information created by javascript.
 
+You should be familiar with the basics of [http://www.w3schools.com/xml/default.ASP xml] and [http://www.w3schools.com/XPath/ xpaths].
+
 ==Your First Wrapper==
 
 For this tutorial, we are going to make a wrapper for microcenter.com, an electronics store (due to potential changes in site layout, the xpaths used here may not work). 
@@ -59,7 +61,7 @@ In this case add
 ```
 ==Extracting Scalar Fields==
 
-Since we already have some great fields, let's talk about how to get information into them! Most data extraction is done with xpaths - see [http://www.w3schools.com/XPath/ here] for a great resource on using them.
+Since we already have some great fields, let's talk about how to get information into them! Most data extraction is done with xpaths.
 
 Open up [http://www.microcenter.com/product/433221/MacBook_Air_MD711LL-B_116_Laptop_Computer_-_Silver] in Chrome. Activate the web inspector by pressing CTRL+SHIFT+I. We are going to find ourselves a ''title''. 
 
