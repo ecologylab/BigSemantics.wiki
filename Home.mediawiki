@@ -11,10 +11,9 @@ Develop code with BigSemantics:
 *[/ecologylab/BigSemanticsWrapperRepository/wiki Wrappers]
 *[/ecologylab/BigSemanticsJavaScript/wiki HTML5 Web Applications]
 *[/ecologylab/BigSemanticsInteractiveWinRT/wiki C# Applications]
-*[/ecologylab/BigSemanticsJava/wiki Java Applications]
+*[/ecologylab/BigSemanticsJava/wiki Java Applications and Core]
 *[/ecologylab/TransSurfaceAndroid/wiki Java Android Applications]
 *[/ecologylab/BigSemanticsService/wiki BigSemantics Service (Java)]
-*[/ecologylab/BigSemanticsJavaBigSemantics Core (Java)]
 
 ===Meta-Metadata: Language for Authoring Wrappers===
 
