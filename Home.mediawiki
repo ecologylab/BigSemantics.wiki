@@ -31,10 +31,7 @@ The repository includes wrappers ranging from everyday services such as Amazon P
 [/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers meta-metadata language]
 are organized by '''inheritance''', in a hierarchical type system, making it easy to reuse and extend. 
 
-Click the following image to explore supported types and sources using our [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization].
 Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using MICE.
-
-[http://ecology-service.cse.tamu.edu/metametadata_ontology.html [[http://ecologylab.net/research/bigsemantics/images/types.svg|width=900px]]]
 
 The repository is distributed with BigSemantics and is also [https://github.com/ecologylab/BigSemanticsWrapperRepository hosted on GitHub].
 
@@ -42,8 +39,10 @@ The repository is distributed with BigSemantics and is also [https://github.com/
 
 Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using MICE.
 
-You can also use the [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization] to see what types and wrappers are available.
+Click the following image to explore supported types and sources using our [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization].
 
+
+[http://ecology-service.cse.tamu.edu/metametadata_ontology.html [[http://ecologylab.net/research/bigsemantics/images/types.svg|width=900px]]]
 
 
 ==Support==
