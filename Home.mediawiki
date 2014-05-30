@@ -31,8 +31,6 @@ The repository includes wrappers ranging from everyday services such as Amazon P
 [/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers meta-metadata language]
 are organized by '''inheritance''', in a hierarchical type system, making it easy to reuse and extend. 
 
-Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using MICE.
-
 The repository is distributed with BigSemantics and is also [https://github.com/ecologylab/BigSemanticsWrapperRepository hosted on GitHub].
 
 ===Supported Sites and Examples===
