@@ -29,6 +29,7 @@ For a specification of the data transformation available see [[Extraction Operat
 ==Semantic Actions==
 : Wrapper authors can specify semantic actions which will be performed on extracted metadata. BigSemantics supports semantic actions such as normalizing the input URL, branching on condition, looping, and "bridge functions" that connect to the applications and execute user defined tasks.
 
+See [[Semantics Actions]] for a specification of the available semantic actions.
 ==Presentation Semantics==
 : Presentation semantics are high level directives or CSS styles for guiding the presentation of extracted metadata. For example, MICE uses presentation semantics to change font, re-order or hide fields, and create navigation links when displaying metadata.
 
