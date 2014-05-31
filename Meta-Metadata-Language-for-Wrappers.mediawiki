@@ -12,6 +12,11 @@ Informative research papers include the
 
 Data structures are defined just as they are in object-oriented programming languages, like C++, Java, and C#. In contrast, the popular Semantic Web language RDF defines data models using "triples", which can be more difficult to understand for programmers.
 
+==Selecting a Wrapper==
+
+: Before we can extract metadata, we must first know which meta-metadata Wrapper should be used. Selectors allow us to selected a meta-metadata wrapper based on the target document's URL.
+
+See [Selectors] for a list of selection rules.
 ==Information Extraction==
 : For each metadata field, extraction rules can be specified on the corresponding field in the wrapper, to define where to find the relevant information from the source web page, and how to transform it. BigSemantics supports XPath and regular expressions for finding and transforming information.
 
