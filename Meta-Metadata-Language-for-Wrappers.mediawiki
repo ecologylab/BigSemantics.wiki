@@ -7,6 +7,7 @@ and the type system help us and interested developers curate wrappers, forming a
 Informative research papers include the
 [http://ecologylab.net/research/publications/metaMetadataCIKM.pdf 2010 CIKM paper] and the
 [http://ecologylab.net/research/publications/eics2014debi.pdf 2014 EICS paper]
+
 ==Data Model Definition==
 : Wrappers define the data models for different kinds of metadata, such as books or electronic products. Data models are strongly typed, consist of field declarations, and may be nested, cross-linked, or recursive. Defined data structures (i.e. types) can be reused by inheritance, like in object-oriented programming languages. 
 
@@ -16,7 +17,8 @@ Data structures are defined just as they are in object-oriented programming lang
 
 : Before we can extract metadata, we must first know which meta-metadata Wrapper should be used. Selectors allow us to selected a meta-metadata wrapper based on the target document's URL.
 
-See [Selectors] for a list of selection rules.
+See [[Selectors]] for a list of selection rules.
+
 ==Information Extraction==
 : For each metadata field, extraction rules can be specified on the corresponding field in the wrapper, to define where to find the relevant information from the source web page, and how to transform it. BigSemantics supports XPath and regular expressions for finding and transforming information.
 
