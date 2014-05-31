@@ -21,4 +21,4 @@ Data structures are defined just as they are in object-oriented programming lang
 ==Presentation Semantics==
 : Presentation semantics are high level directives or CSS styles for guiding the presentation of extracted metadata. For example, MICE uses presentation semantics to change font, re-order or hide fields, and create navigation links when displaying metadata.
 
-See [[Styles]] for a list of all presentation semantics we have available.
+See [[Presentation Semantics]] for a list of all presentation semantics we have available.
