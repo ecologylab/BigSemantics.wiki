@@ -22,7 +22,9 @@ See [[Data Fields]] for specific information on the types of fields available.
 See [[Selectors]] for a list of selection rules.
 
 ==Information Extraction==
-: For each metadata field, extraction rules can be specified on the corresponding field in the wrapper, to define where to find the relevant information from the source web page, and how to transform it. BigSemantics supports XPath and regular expressions for finding and transforming information.
+: For each metadata field, extraction rules can be specified on the corresponding field in the wrapper, to define where to find the relevant information from the source web page, and how to transform it. BigSemantics supports XPath and regular expressions for finding and transforming information. 
+
+For a specification of the data transformation available see [[Extraction Operations]].
 
 ==Semantic Actions==
 : Wrapper authors can specify semantic actions which will be performed on extracted metadata. BigSemantics supports semantic actions such as normalizing the input URL, branching on condition, looping, and "bridge functions" that connect to the applications and execute user defined tasks.
