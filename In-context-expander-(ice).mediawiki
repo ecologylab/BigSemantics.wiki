@@ -1,1 +1,0 @@
-The new ICE wiki page is located [https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE) HERE]
