@@ -1,54 +1,34 @@
 ==Overview==
 
-This page explains how to set up a development environment for BigSemantics. BigSemantics supports using and exchanging semantic data across multiple platforms and programming languages, therefore it is organized in multiple git repositories and projects.
+This page explains how to set up a development environment for BigSemantics. BigSemantics supports using and exchanging semantic data across multiple platforms and programming languages. The BigSemantics repository contains several git submodules in order to support multiple types of developement.
 
 To set up your environment:
 
-# Check out the wrapper repository;
-# Check out the core module and SDK, written in Java;
-# If you develop in languages other than Java, check out corresponding supporting libraries in those languages. Currently, we support Android, C#, and JavaScript clients.
+# Clone the BigSemantics repoository and all submodules (we'll show you how in the next section)
+
 
 ===Conventional Folder Layout===
 
-BigSemantics consists of different components written in different languages. To avoid verbose configurations, we use a conventional folder layout that we recommend you conform:
+BigSemantics consists of different components written in different languages. To avoid verbose configurations, use our submodules by cloning the code in the follow way:
 
 <pre>
-/GitHub (or any other folder as the root container)
-    /BigSemanticsWrapperRepository
-        /BigSemanticsWrappers
-        /BigSemanticsGeneratedClassesJava
-        ...
-    /BigSemanticsJava
-        /BigSemanticsCore
-        /BigSemanticsCybernekoWrapper
-        /BigSemanticsSDK
-        ...
-    /BigSemanticsCSharp
-        /Ecologylab.Semantics
-        /Ecologylab.Semantics.DotNet
-        /Ecologylab.Semantics.Test
-    /BigSemanticsService
-        /BigSemanticsService
-        /DownloaderInstance
-        ...
-    /BigSemanticsJavaScript
+git clone --recursive http://github.com/ecologylab/BigSemantics
 </pre>
 
-You may not use all the components shown above, but making sure that the components you do use are in that layout will help development.
 
 For each component, you may need to '''fork''' the corresponding project on GitHub first, if you want to make modifications.
 
-==What do I need to check out?==
+==What is each Submodules For?==
 
 Different components are needed for different scenarios:
 
-* If you need to develop new wrappers (for creating new schemas or supporting new information sources), you will need to check out the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project.
+* [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] supports the development of metadata wrappers.
 
-* If you want to develop on BigSemantics itself, for example changing the way wrappers are handled or adding a completely new method to extract metadata, you will need to check out the [http://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] project. If you work on wrappers in the same time, you will again need the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project.
+* [http://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] supports developing BigSemantics itself, for example by changing the way wrappers are handled or by adding a completely new method to extract metadata.
 
-* If you want to develop on the BigSemanticsService, you will need to check out the [http://github.com/ecologylab/BigSemanticsService BigSemanticsService] project. Note that if you only want to deploy your own BigSemantics service, you can simply use [[a pre-built war file]] and [[deploy it to a jetty installation]].
+* [http://github.com/ecologylab/BigSemanticsService BigSemanticsService] supports developing the service itself.
 
-* If you work with clients in a language other than Java, you will in general need to check out the corresponding project, such as [http://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp]. Again, If you work on wrappers in the same time, you will need the [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project.
+* [http://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp] supports building C# applications.
 
 ==Requirements and Optional Tools==
 
@@ -71,77 +51,37 @@ Optional but recommended:
 
 ===Fork and Clone the Wrapper Repository===
 
-In most cases, you want to start with forking and cloning the [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository], and trying out existing wrappers using a tool called MmTest. This gives you a sense of how BigSemantics works, and you can use existing or author new wrappers for use in your application.
+In most cases, you want to start with forking and cloning the [https://github.com/ecologylab/BigSemantics BigSemantics], and trying out existing wrappers using a tool called WrapperDev Assist. This gives you a sense of how BigSemantics works, and you can use existing or author new wrappers for use in your application.
 
-* Fork the [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] project.
+* Fork the [https://github.com/ecologylab/BigSemantics BigSemantics] project.
 
-** This creates your own personal copy of the BigSemantics wrapper repository, so that you can modify it.
+** This creates your own personal copy of the BigSemantics project.
 
 ** Use pull requests to share your changes with us and all the other BigSemantics users.
 
-* Clone the forked BigSemanticsWrapperRepository project (the copy of your own) to your local machine, using a Git client.
+* Clone the forked BigSemantics project (the copy of your own) to your local machine, using a Git client.
 
-** In command line, this can be done by <code># git clone https://github.com/<your_username>/BigSemanticsWrapperRepository</code>.
+** In command line, this can be done by <code># git clone --recusrive https://github.com/<your_username>/BigSemantics</code>.
 
-** In the GitHub application, you can do this by right clicking the BigSemanticsWrapperRepository repository and selecting ''Clone''. When the cloning is finished, you can right-click on the repository and click ''View in Explorer'' to view the files.
+** In the GitHub application, you can do this by right clicking the BigSemanticsWrapperrepository and selecting ''Clone'' with the "Recursive" option checked. When the cloning is finished, you can right-click on the repository and click ''View in Explorer'' to view the files.
 
-* In the cloned folder, you should see subfolders including BigSemanticsWrappers, BigSemanticsGeneratedClassesJava, and BigSemantics.GeneratedClassesCSharp.
+* In the cloned folder, you should see submodulesincluding BigSemanticsWrappersRepository, BigSemanticsService, ect.
 
-If you use Eclipse, you also want to import the cloned wrapper repository into an Eclipse workspace. This can be done by the following steps:
+If you use Eclipse, you also want to import the various projects into an Eclipse workspace. This can be done by the following steps:
 
 * Start Eclipse, and choose a folder as the workspace for the wrapper repository.
 
 * Select ''File'' -> ''Import'', and then select ''Existing Projects into Workspace'' from ''General'' in the tree view. Then click ''Next''.
 
 * In the dialog, choose ''Select root directory'', and use ''Browse'' to select the 
-BigSemanticsWrapperRepository folder you cloned from GitHub. Modules in that folder should be listed, including BigSemanticsWrappers and BigSemanticsGeneratedClasses. Select all of them and click ''Finish''.
+BigSemantics folder you cloned from GitHub. Modules in that folder should be listed, including BigSemanticsWrapperRepository. Select all of them and click ''Finish'' (you may safely exclude any which you will not use). 
 
-===Try BigSemantics for the First Time===
+===WrapperDev Assist: Your New Best Friend===
 
-BigSemantics provides a tool called MmTest for users to test wrappers. This tool can be exercised using an Ant build target:
+BigSemantics provides a tool called WrapperDev Assist for users to test wrappers. This tool can be exercised using an Ant build target:
 
-* To run it from the command line, change directory to the subfolder BigSemanticsWrappers, and type in: <code>ant mmtest</code>.
+* To run it from the command line, change directory to the subfolder BigSemanticsWrappers, and type in: <code>ant AssistApp</code>.
 
-* To run it from Eclipse, locate the Eclipse launch file "Run MmTest.launch" in project BigSemanticsWrappers, right click on it, and select ''Run As'' -> ''Run MmTest''.
+* To run it from Eclipse, locate the Eclipse launch file "Run AssistApp.launch" in project BigSemanticsWrapperRepository, right click on it, and select ''Run As'' -> ''Run AssistApp''.
 
-The MmTest tool extracts metadata from URLs listed in a file, '''MmTestURLs.lst''', in the same directory. You can change the contents of the file to try different URLs. The results are printed to the standard output, as well as a temporary XML file. The path of this temporary file depends on your machine configuration, and will be printed in the standard output.
-'''Note that in this file, a single line of double slashes (//) terminates the input, and all the lines after it will be ignored.'''
-
-
-==Specific Development Environments ==
-
-===Set up a Wrapper Development Environment===
-
-TBD
-
-===Set up a JavaScript Development Environment===
-
-TBD
-
-===Set up a Java (Java SE/EE, Android) Development Environment===
-
-In most cases, when you only want to use existing or author new wrappers, you only need the above wrapper repository. However, if you want to develop on BigSemantics Java modules, you need to set up a development environment for it:
-
-* Fork the [https://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] project.
-
-* Clone the forked BigSemanticsJava project from GitHub. You may want to make sure that you are using the <a href="#Conventional_Folder_Layout">conventional folder layout</a>.
-
-* If you use Eclipse, import projects in the cloned BigSemanticsJava folder into another Eclipse workspace, as you did with projects in BigSemanticsWrapperRepository.
-If you are developing with Java SE/EE, select BigSemanticsSunSpecifics but deselect BigSemanticsAndroidSpecifics; if you are developing with Android, select BigSemanticsAndroidSpecifics but deselect BigSemanticsSunSpecifics.
-Then click ''Finish''.
-
-* Wait for a few seconds for the workspace to compile. Eclipse should show no red 'x' or exclamatory mark in Package Explorer.
-
-Note that projects from different Git repositories do not depend on each other directly, which means if you developed new wrappers in BigSemanticsWrapperRepository, it won't automatically be made available to projects in BigSemanticsJava. To use your newly developed wrappers:
-
-* Use the ant script in project BigSemanticsWrappers to build the wrapper jar file: <code>$ ant</code>. The script will compile all the wrappers into metadata classes in Java, build two jar for wrappers and metadata classes respectively.
-
-* If you are using the conventional folder layout, the ant script will automatically copy the newly built jars so that they can be used by BigSemanticsJava projects. Otherwise, you will need to manually copy the built jars (BigSemanticsWrappers.jar and BigSemanticsGeneratedClassesJava.jar) to BigSemanticsJava/lib.
-
-===Set up a C# (Windows Store Apps) Development Environment===
-
-* Fork the [https://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp] project.
-
-* Clone the forked BigSemanticsCSharp project from GitHub. You may want to make sure that you are using the <a href="#Conventional_Folder_Layout">conventional folder layout</a>.
-
-* Include BigSemanticsCSharp solution and the [https://github.com/ecologylab/BigSemanticsWrapperRepository/tree/master/BigSemantics.GeneratedClassesCSharp BigSemantics.GeneratedClassesCSharp project] from BigSemanticsWrapperRepository in your Visual Studio solution.
+The WrapperDev Assist tool opens MICE in your browser. You can enter URL's in the field provided there to extract metadata from a page.
