@@ -2,9 +2,7 @@
 
 This page explains how to set up a development environment for BigSemantics. BigSemantics supports using and exchanging semantic data across multiple platforms and programming languages. The BigSemantics repository contains several git submodules in order to support multiple types of developement.
 
-To set up your environment:
-
-# Clone the BigSemantics repoository and all submodules (we'll show you how in the next section)
+To set up your environment, clone the BigSemantics repoository and all submodules (we'll show you how in the next section).
 
 
 ===Conventional Folder Layout===
