@@ -18,7 +18,7 @@ git clone --recursive http://github.com/ecologylab/BigSemantics
 
 For each component, you may need to '''fork''' the corresponding project on GitHub first, if you want to make modifications.
 
-==What is each Submodules For?==
+==What is each Submodule For?==
 
 Different components are needed for different scenarios:
 
