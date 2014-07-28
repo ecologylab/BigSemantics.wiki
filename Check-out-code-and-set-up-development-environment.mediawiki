@@ -106,5 +106,5 @@ Your newly authored wrappers or developed code will be in one of the submodules,
 ===Updating BigSemantics===
 
 Within the BigSemantics folder run:
-<pre> git pull 
+<pre>git pull 
 git submodule update --recursive</pre>
