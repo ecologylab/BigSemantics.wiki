@@ -87,8 +87,26 @@ BigSemantics provides a tool called WrapperDevAssist for wrapper authors to easi
 
 * To run it from Eclipse, locate the Eclipse launch file "AssistApp.launch" in project WrapperDevAssist, right click on it, and select ''Run As'' -> ''Run as AssistApp''.
 
-The WrapperDev Assist tool will compile all the wrappers into metadata classes, load the BigSemantics service, and open MICE interface in your default browser. You can enter URL's in the field provided there to extract metadata from a page.
+The WrapperDev Assist tool will compile all the wrappers into metadata classes, load the BigSemantics service, and open MICE interface in your default browser. You can enter URLs in the top-right input box to extract metadata from the target web page.
+
+===Committing Your Work===
+
+Your newly authored wrappers or developed code will be in one of the submodules, which makes the commit-and-push process a bit more complicated. Note that submodules are ''pointers'' to specific commits of the corresponding Git repository, instead of tracking the latest code. A workflow will be like the following:
+
+* Before you start working on a wrapper or feature in a submodule, you should create a local branch for that work.
+
+* When you finish development, commit your changes in the local branch.
+
+* Switch to the master branch, and merge in the local branch you just worked on. If you didn't create the local branch, you can use <code>git reflog</code> to find your previous commit, so that you can merge it in.
+
+* Push the master branch of the submodule.
+
+* Go to the umbrella BigSemantics folder. If you do <code>git status</code>, you should be able to see the updated submodule with comments like ''new commit''. You should do <code>git add -u<code> to include updated submodules, commit, and then push the change. This will update the BigSemantics repository to point to the right commits for submodules.
 
 ===Updating BigSemantics===
-First, within the BigSemantics folder, use <pre> git pull </pre>.
-Then, run <pre>git submodule update --recursive</pre>
+
+First, within the BigSemantics folder, use
+<pre> git pull </pre>
+
+Then, run
+<pre>git submodule update --recursive</pre>
