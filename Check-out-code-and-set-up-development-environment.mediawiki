@@ -100,7 +100,8 @@ Your newly authored wrappers or developed code will be in one of the submodules,
 
 * Push the master branch of the submodule.
 
-* Go to the umbrella BigSemantics folder. If you do <code>git status</code>, you should be able to see the updated submodule with comments like ''new commit''. You should do <code>git add -u<code> to include updated submodules, commit, and then push the change. This will update the BigSemantics repository to point to the right commits for submodules.
+* Go to the umbrella BigSemantics folder. If you do <code>git status</code>, you should be able to see the updated submodule with comments like ''new commit''. You should do <code>git add -u</code> to include updated submodules, commit, and then push the change. This will update the BigSemantics repository to point to the right commits for submodules.
+
 
 ===Updating BigSemantics===
 
