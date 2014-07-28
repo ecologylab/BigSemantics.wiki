@@ -84,3 +84,7 @@ BigSemantics provides a tool called WrapperDev Assist for users to test wrappers
 * To run it from Eclipse, locate the Eclipse launch file "Run AssistApp.launch" in project BigSemanticsWrapperRepository, right click on it, and select ''Run As'' -> ''Run AssistApp''.
 
 The WrapperDev Assist tool opens MICE in your browser. You can enter URL's in the field provided there to extract metadata from a page.
+
+===Updating BigSemantics===
+First, within the BigSemantics folder, use <pre> git pull </pre>.
+Then, run <pre>git submodule update --recursive</pre>
