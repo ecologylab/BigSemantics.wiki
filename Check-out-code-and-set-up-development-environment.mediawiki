@@ -1,18 +1,32 @@
 ==Overview==
 
-This page explains how to set up a development environment for BigSemantics. BigSemantics supports using and exchanging semantic data across multiple platforms and programming languages. The BigSemantics repository contains several git submodules in order to support multiple types of developement.
+This page explains how to set up a development environment for [https://github.com/ecologylab/BigSemantics/wiki BigSemantics]. A development environment is required for authoring new wrappers or developing new features for BigSemantics. The development environment uses [http://git-scm.com/book/en/Git-Tools-Submodules Git submodules] to include multiple components of BigSemantics that work together. 
 
-To set up your environment, clone the BigSemantics repoository and all submodules (we'll show you how in the next section).
+==Requirements and Optional Tools==
+
+Before you start, make sure that you have the following required tools:
+
+* '''A Git client'''. We use Git to manage our code. You can use any git client you prefer, including the git command line tools, the GitHub application ([http://windows.github.com for Windows], [http://mac.github.com for Mac]), or the [http://www.eclipse.org/egit/ EGit] plugin for Eclipse.
+
+* '''Java SE development environment (JDK)''' 1.7 or up. You can download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page]. Most of BigSemantics should work on JDK 1.6, but we only tested it on JDK 1.7.
+
+* '''Apache Ant'''. We use [http://ant.apache.org ant] to build components. Ant can be installed as command line tools, and if you use Eclipse it is already integrated.
+
+* '''Apache Maven'''. We use [http://maven.apache.org maven] to manage dependencies for some projects. Maven can be installed as command line tools. If you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. Visit [http://eclipse.org/m2e/download/ the m2e download page] for the latest address for the update site of m2e (note that the m2e download page itself is not the update site). To install m2e, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL of the update site you found from the previous link.
+
+Optional but recommended:
+
+* '''Eclipse'''. A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
 
 
-===Conventional Folder Layout===
 
-BigSemantics consists of different components written in different languages. To avoid verbose configurations, use our submodules by cloning the code in the follow way:
+===Checking Out the Code===
+
+The first step of setting up a BigSemantics development environment is to check out the latest code. To avoid verbose configurations, we use Git submodules to pull in individual components of BigSemantics. You can get all the components by:
 
 <pre>
 git clone --recursive http://github.com/ecologylab/BigSemantics
 </pre>
-
 
 For each component, you may need to '''fork''' the corresponding project on GitHub first, if you want to make modifications.
 
@@ -20,29 +34,16 @@ For each component, you may need to '''fork''' the corresponding project on GitH
 
 Different components are needed for different scenarios:
 
-* [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] supports the development of metadata wrappers.
+* [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] contains all the wrappers and generated metadata classes. It also includes a simple GUI interface to support authoring wrappers.
 
-* [http://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] supports developing BigSemantics itself, for example by changing the way wrappers are handled or by adding a completely new method to extract metadata.
+* [http://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] contains the basic BigSemantics architecture. If you want to change or extend the BigSemantics architecture, such as changing the way wrappers are handled or adding a completely new method to extract metadata, you will develop code in this Git repository.
 
-* [http://github.com/ecologylab/BigSemanticsService BigSemanticsService] supports developing the service itself.
+* [http://github.com/ecologylab/BigSemanticsService BigSemanticsService] contains code for the BigSemantics web service.
 
-* [http://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp] supports building C# applications.
+* [http://github.com/ecologylab/BigSemanticsJavaScript BigSemanticsJavaScript] supports building web applications that use BigSemnatics, using JavaScript. The [http://ecologylab.net/mice MICE] interface is built using this project, and can serve as an example for your web application.
 
-==Requirements and Optional Tools==
+* [http://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp] supports building C# applications that use BigSemnatics.
 
-The following tools are required:
-
-* '''A Git client'''. We use Git to manage our code. You can use any git client you prefer, including the git command line tools, the GitHub application ([http://windows.github.com for Windows], [http://mac.github.com for Mac]), or the [http://www.eclipse.org/egit/ EGit] plugin for Eclipse.
-
-* '''Java SE development environment (JDK)''' 1.7. You can download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page]. Most of BigSemantics should work on JDK 1.6, but we only test it on JDK 1.7.
-
-* '''Apache Maven'''. We use [http://maven.apache.org maven] to manage dependencies for some projects. Maven can be installed as command line tools, however, if you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. To install it, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL displayed in the "Update Sites" section in [http://eclipse.org/m2e/download/ the m2e download page].
-
-* '''Apache Ant'''. We use [http://ant.apache.org ant] to build components. Ant can be installed as command line tools, and if you use Eclipse it is already integrated.
-
-Optional but recommended:
-
-* '''Eclipse'''. A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
 
 
 ==Detailed Steps==
@@ -71,7 +72,8 @@ If you use Eclipse, you also want to import the various projects into an Eclipse
 
 * Select ''File'' -> ''Import'', and then select ''Existing Projects into Workspace'' from ''General'' in the tree view. Then click ''Next''.
 
-* In the dialog, choose ''Select root directory'', and use ''Browse'' to select the BigSemantics folder you cloned from GitHub. Modules in that folder should be listed, including BigSemanticsWrapperRepository. Select all sub-projects and include them all (you may only exclude the 'BigSemanticsAndroidSpecifics' and 'simplAndroidSpecifics'). If you do not include all projects (except the Android-specific projects) you will likely be unable to start development.
+* In the dialog, choose ''Select root directory'', and use ''Browse'' to select the 
+BigSemantics folder you cloned from GitHub. Modules in that folder should be listed, including BigSemanticsWrapperRepository. Select all of them and click ''Finish'' (you may safely exclude any which you will not use). 
 
 ===WrapperDev Assist: Your New Best Friend===
 
