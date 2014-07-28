@@ -8,7 +8,8 @@ BigSemantics provides a meta-metadata language for defining metadata types, a re
 Check out the [http://ecologylab.net/research/bigsemantics/ research papers] and [/ecologylab/BigSemantics/wiki/Background-for-Students background for students].<br/>
 Learn about the [/ecologylab/BigSemantics/wiki/BigSemantics-Software-Architecture software achitecture].
 
-Develop code with BigSemantics:
+===Developing BigSemantics===
+[https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Follow these instructions to set up development environment.]
 *[/ecologylab/BigSemanticsWrapperRepository/wiki Wrappers]
 *[/ecologylab/BigSemanticsJavaScript/wiki HTML5 Web Applications]
 *[/ecologylab/BigSemanticsInteractiveWinRT/wiki C# Applications]
