@@ -72,7 +72,7 @@ If you use Eclipse, you also want to import the various projects into an Eclipse
 * Select ''File'' -> ''Import'', and then select ''Existing Projects into Workspace'' from ''General'' in the tree view. Then click ''Next''.
 
 * In the dialog, choose ''Select root directory'', and use ''Browse'' to select the 
-BigSemantics folder you cloned from GitHub. Modules in that folder should be listed, including BigSemanticsWrapperRepository. Select all of them and click ''Finish'' (you may safely exclude any which you will not use). 
+BigSemantics folder you cloned from GitHub. Modules in that folder should be listed, including BigSemanticsWrapperRepository. Select all sub-projects and include them all (you may only exclude the 'BigSemanticsAndroidSpecifics' and 'simplAndroidSpecifics'). If you do not include projects WrapperDev Assist will fail to build correctly.
 
 ===WrapperDev Assist: Your New Best Friend===
 
