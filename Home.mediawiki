@@ -9,7 +9,9 @@ Check out the [http://ecologylab.net/research/bigsemantics/ research papers] and
 Learn about the [/ecologylab/BigSemantics/wiki/BigSemantics-Software-Architecture software achitecture].
 
 ===Developing BigSemantics===
-[https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Follow these instructions to set up development environment.]
+All BigSemantics projects are hosted inside one umbrella projects called 'BigSemantics.' [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Follow these instructions to set up development environment.]
+
+The following sources offer tutorials on common developement tasks with BigSemantics.
 *[/ecologylab/BigSemanticsWrapperRepository/wiki Wrappers]
 *[/ecologylab/BigSemanticsJavaScript/wiki HTML5 Web Applications]
 *[/ecologylab/BigSemanticsInteractiveWinRT/wiki C# Applications]
