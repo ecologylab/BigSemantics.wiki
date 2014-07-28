@@ -74,7 +74,7 @@ If you use Eclipse, you also want to import the various projects into an Eclipse
 
 * In the newly opened dialog, choose ''Select root directory'', and use ''Browse'' to select the BigSemantics folder you cloned from GitHub. Projects in that folder should be listed.
 
-* Select all the listed projects, except that you only need to select one between BigSemanticsSunSpecifics and BigSemanticsAndroidSpecifics, and one between simplSunSpecifics and simplAndroidSpecifics. If you are using BigSemantics on Android, select the ones with "Android" in its name, otherwise select the ones with "Sun" in its name.
+* To get started, we recommend including all projects.
 
 * Click ''Finish''. The projects should show in Eclipse's Project Explorer. It may take a minute for Eclipse to compile all the projects.
 
