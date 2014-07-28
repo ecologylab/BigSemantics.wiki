@@ -50,40 +50,44 @@ Different components are needed for different scenarios:
 
 ===Fork and Clone the Wrapper Repository===
 
-In most cases, you want to start with forking and cloning the [https://github.com/ecologylab/BigSemantics BigSemantics], and trying out existing wrappers using a tool called WrapperDev Assist. This gives you a sense of how BigSemantics works, and you can use existing or author new wrappers for use in your application.
+In most cases, you want to start with forking and cloning the [https://github.com/ecologylab/BigSemantics BigSemantics], and trying out existing wrappers using a tool called WrapperDev Assist. This gives you a sense of how BigSemantics works, and you can use existing wrappers, or author new wrappers for use in your application.
 
 * Fork the [https://github.com/ecologylab/BigSemantics BigSemantics] project.
 
 ** This creates your own personal copy of the BigSemantics project.
 
-** Use pull requests to share your changes with us and all the other BigSemantics users.
+** Use [https://help.github.com/articles/using-pull-requests pull requests] to share your changes with us and all the other BigSemantics users.
 
 * Clone the forked BigSemantics project (the copy of your own) to your local machine, using a Git client.
 
-** In command line, this can be done by <code># git clone --recusrive https://github.com/<your_username>/BigSemantics</code>.
+** In command line, this can be done by <code># git clone --recusrive https://github.com/<your_username>/BigSemantics.git</code>.
 
-** In the GitHub application, you can do this by right clicking the BigSemanticsWrapperrepository and selecting ''Clone'' with the "Recursive" option checked. When the cloning is finished, you can right-click on the repository and click ''View in Explorer'' to view the files.
+** In the GitHub application, you can do this by right clicking the BigSemantics repository under your GitHub user name, and selecting ''Clone'' with the "Recursive" option checked. When the cloning is finished, you can right-click on the repository and click ''View in Explorer'' to view the files.
 
-* In the cloned folder, you should see submodulesincluding BigSemanticsWrappersRepository, BigSemanticsService, ect.
+* In the cloned folder, you should see submodules (represented by subfolders) including BigSemanticsJava, BigSemanticsWrappersRepository, BigSemanticsService, and so on.
 
 If you use Eclipse, you also want to import the various projects into an Eclipse workspace. This can be done by the following steps:
 
-* Start Eclipse, and choose a folder as the workspace for the wrapper repository.
+* Start Eclipse, and choose a folder as the workspace for BigSemantics. We suggest that you use a different folder than the folder that contains the code.
 
 * Select ''File'' -> ''Import'', and then select ''Existing Projects into Workspace'' from ''General'' in the tree view. Then click ''Next''.
 
-* In the dialog, choose ''Select root directory'', and use ''Browse'' to select the 
-BigSemantics folder you cloned from GitHub. Modules in that folder should be listed, including BigSemanticsWrapperRepository. Select all of them and click ''Finish'' (you may safely exclude any which you will not use). 
+* In the newly opened dialog, choose ''Select root directory'', and use ''Browse'' to select the 
+BigSemantics folder you cloned from GitHub. Projects in that folder should be listed.
 
-===WrapperDev Assist: Your New Best Friend===
+* Select all the listed projects, except that you only need to select one between BigSemanticsSunSpecifics and BigSemanticsAndroidSpecifics, and one between simplSunSpecifics and simplAndroidSpecifics. If you are using BigSemantics on Android, select the ones with "Android" in its name, otherwise select the ones with "Sun" in its name.
 
-BigSemantics provides a tool called WrapperDev Assist for users to test wrappers. This tool can be exercised using an Ant build target:
+* Click ''Finish''. The projects should show in Eclipse's Project Explorer. It may take a minute for Eclipse to compile all the projects.
 
-* To run it from the command line, change directory to the subfolder BigSemanticsWrappers, and type in: <code>ant AssistApp</code>.
+===WrapperDevAssist: Your Best Friend===
 
-* To run it from Eclipse, locate the Eclipse launch file "Run AssistApp.launch" in project BigSemanticsWrapperRepository, right click on it, and select ''Run As'' -> ''Run AssistApp''.
+BigSemantics provides a tool called WrapperDevAssist for wrapper authors to easily see the results of authored or changed wrappers. This tool can be started either from Eclipse or using an Ant build target:
 
-The WrapperDev Assist tool opens MICE in your browser. You can enter URL's in the field provided there to extract metadata from a page.
+* To run it from the command line, change directory to the subfolder BigSemanticsWrapperRepository/WrapperDevAssist, and type in: <code>ant run-app</code>.
+
+* To run it from Eclipse, locate the Eclipse launch file "AssistApp.launch" in project WrapperDevAssist, right click on it, and select ''Run As'' -> ''Run as AssistApp''.
+
+The WrapperDev Assist tool will compile all the wrappers into metadata classes, load the BigSemantics service, and open MICE interface in your default browser. You can enter URL's in the field provided there to extract metadata from a page.
 
 ===Updating BigSemantics===
 First, within the BigSemantics folder, use <pre> git pull </pre>.
