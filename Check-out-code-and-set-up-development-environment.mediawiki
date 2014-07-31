@@ -40,17 +40,17 @@ If you are going to author new wrappers or write code for BigSemantics, but don'
 
 After forking those projects, you can get all the components of BigSemantics by:
 
-<code>
+```bash
 git clone --recursive http://github.com/<your-github-account-name>/BigSemantics
-</code>
+```
 
 After authoring new wrappers or developing new features for BigSemantics, use [https://help.github.com/articles/using-pull-requests pull requests] to share your changes with us and all the other BigSemantics users.
 
 If you do not need to push or already have push permission to BigSemantics, you can check out code using:
-<code>
-git clone --recursive http://github.com/ecologylab/BigSemantics
-</code>
 
+```bash
+git clone --recursive http://github.com/ecologylab/BigSemantics
+```
 
 
 
@@ -92,7 +92,9 @@ Once you have finished wrapper authoring or feature development, you should comm
 
 * Since submodule does not track any specific branch, your work is not in a detached commit. You should create a local branch to point to this commit, to prevent losing it:
 
-<code>git checkout -b <branch-name></code>
+```bash
+git checkout -b <branch-name>
+```
 
 We recommend a meaningful branch name, such as ''wrapper_for_urbanspoon'' or ''cache_bug_fix''.
 
@@ -102,11 +104,15 @@ We recommend a meaningful branch name, such as ''wrapper_for_urbanspoon'' or ''c
 
 * Delete the local branch created before:
 
-  <code>git branch -d <branch-name></code>
+```bash
+git branch -d <branch-name>
+```
 
 * Go to the umbrella BigSemantics folder. If you do <code>git status</code>, you should be able to see the updated submodule with comments like ''new commit''. Include all updated submodules:
 
-<code>git add -u</code>
+```sh
+git add -u
+```
 
 Then commit and push. This will update the BigSemantics repository to point to the right commits for submodules.
 
@@ -116,7 +122,7 @@ If you are working with your fork of BigSemantics, use [https://help.github.com/
 
 To update BigSemantics and all submodules to latest code, within the umbrella BigSemantics folder run:
 
-<code>
+```sh
 git pull 
 git submodule update --recursive
-</code>
+```
