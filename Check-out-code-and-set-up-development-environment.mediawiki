@@ -18,6 +18,8 @@ Optional but recommended:
 
 * '''Eclipse (J2EE version)'''. A good IDE can make you more productive. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
 
+* '''A merge tool'''. This will be useful when conflicts happen. We recommend you install [http://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools P4Merge] or [https://sourcegear.com/diffmerge/ DiffMerge]. If you have TortoiseSVN or TortoiseGit installed, TortoiseMerge will be another choice.
+
 
 
 ==Forking Projects and Checking Out the Code==
