@@ -2,69 +2,59 @@
 
 This page explains how to set up a development environment for [https://github.com/ecologylab/BigSemantics/wiki BigSemantics]. A development environment is required for authoring new wrappers or developing new features for BigSemantics. The development environment uses [http://git-scm.com/book/en/Git-Tools-Submodules Git submodules] to include multiple components of BigSemantics that work together. 
 
-==Requirements and Optional Tools==
+==Required and Optional Tools==
 
 Before you start, make sure that you have the following required tools:
 
-* '''A Git client'''. We use Git to manage our code. You can use any git client you prefer, including the git command line tools, the GitHub application ([http://windows.github.com for Windows], [http://mac.github.com for Mac]), or the [http://www.eclipse.org/egit/ EGit] plugin for Eclipse.
+* '''A Git client'''. We use Git to manage our code. We recommend the [http://git-scm.com/downloads Git command line tool], or the [http://www.sourcetreeapp.com/ SourceTree GUI tool]. You can use any other git client you prefer, as long as it supports submodules.
 
 * '''Java SE development environment (JDK)''' 1.7 or up. You can download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page]. Most of BigSemantics should work on JDK 1.6, but we only tested it on JDK 1.7.
 
-* '''Apache Ant'''. We use [http://ant.apache.org ant] to build components. Ant can be installed as command line tools, and if you use Eclipse it is already integrated.
+* '''Apache Ant'''. We use [http://ant.apache.org ant] to build components. Ant can be installed as a command line tool. if you use Eclipse it is already integrated.
 
-* '''Apache Maven'''. We use [http://maven.apache.org maven] to manage dependencies for some projects. Maven can be installed as command line tools. If you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. Visit [http://eclipse.org/m2e/download/ the m2e download page] for the latest address for the update site of m2e (note that the m2e download page itself is not the update site). To install m2e, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL of the update site you found from the previous link.
+* '''Apache Maven'''. We use [http://maven.apache.org maven] to manage dependencies for some projects. Maven can be installed as a command line tool. If you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. Visit [http://eclipse.org/m2e/download/ the m2e download page] for the latest address for the update site of m2e (note that the m2e download page itself is not the update site). To install m2e, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL of the update site you found from the previous link.
 
 Optional but recommended:
 
-* '''Eclipse'''. A good IDE can increase your productivity. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
+* '''Eclipse (J2EE version)'''. A good IDE can make you more productive. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
 
 
 
-===Checking Out the Code===
+==Forking Projects and Checking Out the Code==
 
-The first step of setting up a BigSemantics development environment is to check out the latest code. To avoid verbose configurations, we use Git submodules to pull in individual components of BigSemantics. You can get all the components by:
+If you are going to author new wrappers or write code for BigSemantics, but don't have push permission to BigSemantics, you will need to fork the following projects before checking out the code. Otherwise, skip to the subsection of checking out the latest code.
 
-<pre>
+* [https://github.com/ecologylab/BigSemantics BigSemantics] is the umbrella project that pulls all the other components in one environment.
+
+* [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] contains all the wrappers and generated metadata classes. It also includes a simple GUI interface to support authoring wrappers.
+
+* [https://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] contains the basic BigSemantics architecture. If you want to change or extend the BigSemantics architecture, such as changing the way wrappers are handled or adding a completely new method to extract metadata, you will develop code in this Git repository.
+
+* [https://github.com/ecologylab/BigSemanticsService BigSemanticsService] contains code for the BigSemantics web service.
+
+* [https://github.com/ecologylab/BigSemanticsJavaScript BigSemanticsJavaScript] supports building web applications that use BigSemnatics, using JavaScript. The [http://ecologylab.net/mice MICE] interface is built using this project, and can serve as an example for your web application.
+
+* [https://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp] supports building C# applications that use BigSemnatics.
+
+===Checking Out the Latest Code===
+
+After forking those projects, you can get all the components of BigSemantics by:
+
+<code>
+git clone --recursive http://github.com/<your-github-account-name>/BigSemantics
+</code>
+
+After authoring new wrappers or developing new features for BigSemantics, use [https://help.github.com/articles/using-pull-requests pull requests] to share your changes with us and all the other BigSemantics users.
+
+If you do not need to push or already have push permission to BigSemantics, you can check out code using:
+<code>
 git clone --recursive http://github.com/ecologylab/BigSemantics
-</pre>
-
-For each component, you may need to '''fork''' the corresponding project on GitHub first, if you want to make modifications.
-
-==What is each Submodule For?==
-
-Different components are needed for different scenarios:
-
-* [http://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] contains all the wrappers and generated metadata classes. It also includes a simple GUI interface to support authoring wrappers.
-
-* [http://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] contains the basic BigSemantics architecture. If you want to change or extend the BigSemantics architecture, such as changing the way wrappers are handled or adding a completely new method to extract metadata, you will develop code in this Git repository.
-
-* [http://github.com/ecologylab/BigSemanticsService BigSemanticsService] contains code for the BigSemantics web service.
-
-* [http://github.com/ecologylab/BigSemanticsJavaScript BigSemanticsJavaScript] supports building web applications that use BigSemnatics, using JavaScript. The [http://ecologylab.net/mice MICE] interface is built using this project, and can serve as an example for your web application.
-
-* [http://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp] supports building C# applications that use BigSemnatics.
+</code>
 
 
 
-==Detailed Steps==
 
-===Fork and Clone the Wrapper Repository===
-
-In most cases, you want to start with forking and cloning the [https://github.com/ecologylab/BigSemantics BigSemantics], and trying out existing wrappers using a tool called WrapperDev Assist. This gives you a sense of how BigSemantics works, and you can use existing wrappers, or author new wrappers for use in your application.
-
-* Fork the [https://github.com/ecologylab/BigSemantics BigSemantics] project.
-
-** This creates your own personal copy of the BigSemantics project.
-
-** Use [https://help.github.com/articles/using-pull-requests pull requests] to share your changes with us and all the other BigSemantics users.
-
-* Clone the forked BigSemantics project (the copy of your own) to your local machine, using a Git client.
-
-** In command line, this can be done by <code># git clone --recusrive https://github.com/<your_username>/BigSemantics.git</code>.
-
-** In the GitHub application, you can do this by right clicking the BigSemantics repository under your GitHub user name, and selecting ''Clone'' with the "Recursive" option checked. When the cloning is finished, you can right-click on the repository and click ''View in Explorer'' to view the files.
-
-* In the cloned folder, you should see submodules (represented by subfolders) including BigSemanticsJava, BigSemanticsWrappersRepository, BigSemanticsService, and so on.
+==Importing Projects Into Eclipse==
 
 If you use Eclipse, you also want to import the various projects into an Eclipse workspace. This can be done by the following steps:
 
@@ -74,11 +64,13 @@ If you use Eclipse, you also want to import the various projects into an Eclipse
 
 * In the newly opened dialog, choose ''Select root directory'', and use ''Browse'' to select the BigSemantics folder you cloned from GitHub. Projects in that folder should be listed.
 
-* To get started, we recommend including all projects.
+* To get started, we recommend including all projects, except simplAndroidSpecifics and BigSemanticsAndroidSpecifics if you are not using BigSemantics on Android devices.
 
 * Click ''Finish''. The projects should show in Eclipse's Project Explorer. It may take a minute for Eclipse to compile all the projects.
 
-===WrapperDevAssist: Your Best Friend===
+
+
+==WrapperDevAssist: Your Best Friend==
 
 BigSemantics provides a tool called WrapperDevAssist for wrapper authors to easily see the results of authored or changed wrappers. This tool can be started either from Eclipse or using an Ant build target:
 
@@ -86,9 +78,11 @@ BigSemantics provides a tool called WrapperDevAssist for wrapper authors to easi
 
 * To run it from Eclipse, locate the Eclipse launch file "AssistApp.launch" in project WrapperDevAssist, right click on it, and select ''Run As'' -> ''Run as AssistApp''.
 
-The WrapperDev Assist tool will compile all the wrappers into metadata classes, load the BigSemantics service, and open MICE interface in your default browser. You can enter URLs in the top-right input box to extract metadata from the target web page.
+The WrapperDev Assist tool will compile all the wrappers into metadata classes, load the BigSemantics Service, and open a MICE interface in your default browser. You can enter URLs in the top-right input box to extract and present metadata from the target web page.
 
-===Committing Your Work===
+
+
+==Committing Your Work==
 
 Your newly authored wrappers or developed code will be in one of the submodules, which makes the commit-and-push process a bit more complicated. Note that submodules are ''pointers'' to specific commits of the corresponding Git repository, instead of tracking the latest code. A workflow will be like the following:
 
@@ -103,8 +97,11 @@ Your newly authored wrappers or developed code will be in one of the submodules,
 * Go to the umbrella BigSemantics folder. If you do <code>git status</code>, you should be able to see the updated submodule with comments like ''new commit''. You should do <code>git add -u</code> to include updated submodules, commit, and then push the change. This will update the BigSemantics repository to point to the right commits for submodules.
 
 
-===Updating BigSemantics===
+==Updating BigSemantics==
 
 Within the BigSemantics folder run:
-<pre>git pull 
-git submodule update --recursive</pre>
+
+<code>
+git pull 
+git submodule update --recursive
+</code>
