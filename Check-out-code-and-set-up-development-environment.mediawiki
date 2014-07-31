@@ -70,9 +70,13 @@ If you use Eclipse, you also want to import the various projects into an Eclipse
 
 
 
-==WrapperDevAssist: Your Best Friend==
+==Work Flow==
 
-BigSemantics provides a tool called WrapperDevAssist for wrapper authors to easily see the results of authored or changed wrappers. This tool can be started either from Eclipse or using an Ant build target:
+===WrapperDevAssist: See BigSemantics in Action===
+
+BigSemantics provides a tool called WrapperDevAssist for wrapper authors to see their changes in action from their development environment. After authoring new wrappers or developing new features for BigSemantics, you can run this tool to launch BigSemantics and inspect the results.
+
+WrapperDevAssist can be started either from Eclipse or using an Ant build target:
 
 * To run it from the command line, change directory to the subfolder BigSemanticsWrapperRepository/WrapperDevAssist, and type in: <code>ant run-app</code>.
 
@@ -80,26 +84,37 @@ BigSemantics provides a tool called WrapperDevAssist for wrapper authors to easi
 
 The WrapperDev Assist tool will compile all the wrappers into metadata classes, load the BigSemantics Service, and open a MICE interface in your default browser. You can enter URLs in the top-right input box to extract and present metadata from the target web page.
 
+===Committing Your Work===
 
+Once you have finished wrapper authoring or feature development, you should commit and push your work. You will need to do so for all the affected submodules, as well as the umbrella BigSemantics Git repository. Submodules are ''pointers'' to specific commits of the corresponding Git repository, instead of tracking the latest code. Thus, we recommend you follow these steps to make sure that your work is not lost:
 
-==Committing Your Work==
+* Commit your work in corresponding submodule. For example, if you authored new wrappers, your modifications will be in the project BigSemanticsWrappers which belongs to the BigSemanticsWrapperRepository submodule.
 
-Your newly authored wrappers or developed code will be in one of the submodules, which makes the commit-and-push process a bit more complicated. Note that submodules are ''pointers'' to specific commits of the corresponding Git repository, instead of tracking the latest code. A workflow will be like the following:
+* Since submodule does not track any specific branch, your work is not in a detached commit. You should create a local branch to point to this commit, to prevent losing it:
 
-* Before you start working on a wrapper or feature in a submodule, you should create a local branch for that work.
+  <code>git checkout -b <branch-name></code>
 
-* When you finish development, commit your changes in the local branch.
+  We recommend a meaningful branch name, such as ''wrapper_for_urbanspoon'' or ''cache_bug_fix''.
 
-* Switch to the master branch, and merge in the local branch you just worked on. If you didn't create the local branch, you can use <code>git reflog</code> to find your previous commit, so that you can merge it in.
+* Switch to the master branch, pull down the latest code, and merge in the local branch you just created. You might need to merge conflicts if any.
 
-* Push the master branch of the submodule.
+* Push the master branch of the submodule to Github.
 
-* Go to the umbrella BigSemantics folder. If you do <code>git status</code>, you should be able to see the updated submodule with comments like ''new commit''. You should do <code>git add -u</code> to include updated submodules, commit, and then push the change. This will update the BigSemantics repository to point to the right commits for submodules.
+* Delete the local branch created before:
 
+  <code>git branch -d <branch-name></code>
 
-==Updating BigSemantics==
+* Go to the umbrella BigSemantics folder. If you do <code>git status</code>, you should be able to see the updated submodule with comments like ''new commit''. Include all updated submodules:
 
-Within the BigSemantics folder run:
+  <code>git add -u</code>
+
+  Then commit and push. This will update the BigSemantics repository to point to the right commits for submodules.
+
+If you are working with your fork of BigSemantics, use [https://help.github.com/articles/using-pull-requests pull requests] to share your changes with us and all the other BigSemantics users.
+
+===Updating BigSemantics===
+
+To update BigSemantics and all submodules to latest code, within the umbrella BigSemantics folder run:
 
 <code>
 git pull 
