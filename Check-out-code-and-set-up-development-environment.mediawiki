@@ -98,6 +98,8 @@ git checkout -b <branch-name>
 
 We recommend a meaningful branch name, such as ''wrapper_for_urbanspoon'' or ''cache_bug_fix''.
 
+* Commit your work to the local branch.
+
 * Switch to the master branch, pull down the latest code, and merge in the local branch you just created. You might need to merge conflicts if any.
 
 * Push the master branch of the submodule to Github.
