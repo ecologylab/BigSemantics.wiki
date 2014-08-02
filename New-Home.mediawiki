@@ -1,0 +1,69 @@
+==BigSemantics Overview==
+
+''BigSemantics'' is a free and open-source software architecture for developing powerful applications that present interactive semantic information (<i>metadata</i>) from diverse information sources. Semantic information provides a summary of the underlying information resource, so that the user does not need to leave the current context or site to have a grasp on that resource.
+
+An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE)] which helps the user maintain context while exploring linked semantics. The MICE homepage shows semantic information for a CD on Amazon. Users can further expand linked information, such as related bestseller lists or items people also buy, in the same context.
+
+Here are some more examples:
+
+(todo)
+
+(todo: currently supported sites and examples)
+
+BigSemantics involves various components for different platforms and programming languages. You can use BigSemantics in HTML5+JavaScript web applications, Android applications, and desktop applications built with Java or C#. We are working on supporting more platforms.
+
+==Getting Started==
+
+
+===Checking out code
+
+
+ [/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics This wiki page] shows how you can use the MICE interface in your own web applications.
+
+BigSemantics provides a meta-metadata language for defining metadata types, a repository of meta-metadata types supporting a wide range of sources, runtime libraries for conveniently accessing and using semantics in different programming languages, and a web service that is available to the public.
+
+Check out the [http://ecologylab.net/research/bigsemantics/ research papers] and [/ecologylab/BigSemantics/wiki/Background-for-Students background for students].<br/>
+Learn about the [/ecologylab/BigSemantics/wiki/BigSemantics-Software-Architecture software achitecture].
+
+===Developing BigSemantics===
+All BigSemantics projects are hosted inside one umbrella projects called 'BigSemantics.' [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Follow these instructions to set up development environment.]
+
+The following sources offer tutorials on common developement tasks with BigSemantics.
+*[/ecologylab/BigSemanticsWrapperRepository/wiki Wrappers]
+*[/ecologylab/BigSemanticsJavaScript/wiki HTML5 Web Applications]
+*[/ecologylab/BigSemanticsInteractiveWinRT/wiki C# Applications]
+*[/ecologylab/BigSemanticsJava/wiki Java Applications and Core]
+*[/ecologylab/TransSurfaceAndroid/wiki Java Android Applications]
+*[/ecologylab/BigSemanticsService/wiki BigSemantics Service (Java)]
+
+===Meta-Metadata: Language for Authoring Wrappers===
+
+With BigSemantics, developers and other curators author application-independent, reusable code blocks called '''wrappers''', in the [/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers meta-metadata] language, to specify data models, extraction rules, presentation semantics, and semantic actions of metadata. The meta-metadata language supports representing nested, cross-linked, and recursive data models. For example, metadata for books can contain metadata for their authors, while metadata for authors can again contain metadata for their books.
+
+At runtime, BigSemantics (in the form of a library or a web service) extracts metadata from web pages using wrappers. To make semantics conveniently accessible from Java or C# programs, BigSemantics automatically generates native classes using data models defined in wrappers, which are called '''metadata classes'''. Extracted metadata is mapped to native Java or C# instances of metadata classes for use in program.
+
+===Wrapper Repository===
+
+The web is a heterogeneous and interconnected space of hypermedia.
+User tasks often require multiple metadata types and information sources.
+BigSemantics addresses this heterogeneity by providing a repository of meta-metadata wrappers supporting a wide range of types and sources, and a polymorphic type system that maximizes reuse.
+
+The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on. In the repository, wrappers written in the 
+[/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers meta-metadata language]
+are organized by '''inheritance''', in a hierarchical type system, making it easy to reuse and extend. 
+
+The repository is distributed with BigSemantics and is also [https://github.com/ecologylab/BigSemanticsWrapperRepository hosted on GitHub].
+
+===Supported Sites and Examples===
+
+Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using the exploratory browsing interface, [/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE) Metadata In-Context Expander (MICE)] .
+
+Click the following image to explore supported types and sources using our [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization].
+
+
+[http://ecology-service.cse.tamu.edu/metametadata_ontology.html [[http://ecologylab.net/research/bigsemantics/images/types.svg|width=900px]]]
+
+
+==Support==
+
+For general support, please contact us at <a href='&#109;a&#105;lto&#58;b%&#54;&#57;%67s&#101;ma%6Etic%73&#64;g%6F&#111;g&#37;&#54;Ce%&#54;7rou%70&#115;&#46;c&#111;&#37;6D'>&#98;igs&#101;mant&#105;cs&#64;go&#111;g&#108;egr&#111;&#117;p&#115;&#46;&#99;o&#109;</a>.
