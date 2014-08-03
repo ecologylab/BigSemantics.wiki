@@ -1,16 +1,18 @@
 ==BigSemantics Overview==
 
-''BigSemantics'' is a free and open-source software architecture for developing powerful applications that present interactive semantic information (<i>metadata</i>) from diverse information sources. Semantic information provides a summary of the underlying information resource, so that the user does not need to leave the current context or site to have a grasp on that resource.
+'''BigSemantics''' is a free and open-source software architecture for developing powerful applications that present interactive semantic information (<i>metadata</i>) from diverse information sources. Semantic information provides a summary of the underlying information resource that can be seen by the user without leaving the current context or site.
 
-An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE)] which helps the user maintain context while exploring linked semantics. The MICE homepage shows semantic information for a CD on Amazon. Users can further expand linked information, such as related bestseller lists or items people also buy, in the same context.
-
-Here are some more examples:
+An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE)] which helps the user maintain context while exploring linked semantic information. The MICE homepage shows semantic information for a CD on Amazon. Linked information, such as related bestseller lists or items people also buy, can be expanded in the same context. Some more examples:
 
 (todo)
 
-(todo: currently supported sites and examples)
+Currently, BigSemantics supports a wide range of web sites and services.
 
-BigSemantics involves various components for different platforms and programming languages. You can use BigSemantics in HTML5+JavaScript web applications, Android applications, and desktop applications built with Java or C#. We are working on supporting more platforms.
+However, the real power of BigSemantics is that it provides an easy-to-learn, declarative language for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site. Specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be reused through inheritance, for convenience to develop new wrappers. Learn about the meta-metadata language through a tutorial.
+
+BigSemantics provides a web service that can be used in thin cloud, mobile, and desktop applications. We also provide libraries in Java and C#, which can be used in Android and Windows devices.
+
+
 
 ==Getting Started==
 
