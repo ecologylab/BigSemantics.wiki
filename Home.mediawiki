@@ -1,6 +1,6 @@
 ==BigSemantics Overview==
 
-'''BigSemantics''' is a free and open-source software architecture for developing powerful applications that present interactive semantic information (<i>metadata</i>) from diverse information sources. Semantic information provides a summary of the underlying information resource that can be seen by the user without leaving the current context or site.
+'''BigSemantics''' is a free and open-source software architecture for developing powerful applications that present interactive semantic information (''metadata'') from diverse information sources. Semantic information provides a summary of the underlying information resource that can be seen by the user without leaving the current context or site.
 
 An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE)] which helps the user maintain context while exploring linked semantic information. The MICE homepage shows semantic information for a CD on Amazon. Linked information, such as related bestseller lists or items people also buy, can be expanded in the same context. Some more examples:
 
@@ -8,13 +8,13 @@ An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE
 * [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://dl.acm.org/citation.cfm?id=1121979 A scholarly paper from the ACM Digital Library]
 * [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://en.wikipedia.org/wiki/Pablo_Picasso A Wikipedia article]
 
-The [/ecologylab/BigSemantics/wiki/Home#getting-started Getting Started] section explains how you can use MICE in your own web application. Currently, BigSemantics supports [http://ecology-service.cse.tamu.edu/domain_type_examples.html a wide range of semantic types and web sites].
+The [/ecologylab/BigSemantics/wiki#getting-started Getting Started] section explains how you can use MICE in your own web application. Currently, BigSemantics supports [http://ecology-service.cse.tamu.edu/domain_type_examples.html a wide range of semantic types and web sites].
 
 ===Supporting New Sites: Meta-Metadata Language===
 
 The real power of BigSemantics is that it provides an easy-to-learn, declarative language called '''meta-metadata''' for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site.
 
-These specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be conveniently reused through inheritance, reducing the effort needed to develop new wrappers. BigSemantics comes with a repository of wrappers, [http://ecology-service.cse.tamu.edu/metametadata_ontology.html organized in a hierarchy]. Learn more about the meta-metadata language [/ecologylab/BigSemantics/wiki/Home#meta-metadata-language-for-authoring-wrappers in the Getting Started section].
+These specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be conveniently reused through inheritance, reducing the effort needed to develop new wrappers. BigSemantics comes with a repository of wrappers, [http://ecology-service.cse.tamu.edu/metametadata_ontology.html organized in a hierarchy]. Learn more about the meta-metadata language [/ecologylab/BigSemantics/wiki#meta-metadata-language-for-authoring-wrappers in the Getting Started section].
 
 [http://ecology-service.cse.tamu.edu/metametadata_ontology.html [[http://ecologylab.net/research/bigsemantics/images/types.svg|width=900px]]]
 
