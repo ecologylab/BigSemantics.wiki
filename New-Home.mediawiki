@@ -14,7 +14,7 @@ Currently, BigSemantics supports [http://ecology-service.cse.tamu.edu/domain_typ
 
 The real power of BigSemantics is that it provides an easy-to-learn, declarative language called '''meta-metadata''' for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site.
 
-These specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be reused through inheritance, for convenience to develop new wrappers. BigSemantics comes with a repository of wrappers, organized in a hierarchy. Click the following image to explore supported types and sources using our [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization]. Learn more about the meta-metadata language through a tutorial.
+These specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be conveniently reused through inheritance, reducing the effort needed to develop new wrappers. BigSemantics comes with a repository of wrappers, [http://ecology-service.cse.tamu.edu/metametadata_ontology.html organized in a hierarchy]. Learn more about the meta-metadata language [#meta-metadata-language-for-authoring-wrappers in the next section].
 
 [http://ecology-service.cse.tamu.edu/metametadata_ontology.html [[http://ecologylab.net/research/bigsemantics/images/types.svg|width=900px]]]
 
