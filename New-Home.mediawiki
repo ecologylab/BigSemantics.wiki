@@ -8,16 +8,21 @@ An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE
 
 Currently, BigSemantics supports a wide range of web sites and services.
 
-However, the real power of BigSemantics is that it provides an easy-to-learn, declarative language for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site. Specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be reused through inheritance, for convenience to develop new wrappers. Learn about the meta-metadata language through a tutorial.
+===Supporting New Sites: Meta-Metadata Language===
 
-BigSemantics provides a web service that can be used in thin cloud, mobile, and desktop applications. We also provide libraries in Java and C#, which can be used in Android and Windows devices.
+However, the real power of BigSemantics is that it provides an easy-to-learn, declarative language called ''meta-metadata'' for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site. Specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be reused through inheritance, for convenience to develop new wrappers. Learn about the meta-metadata language through a tutorial.
+
+===Supported Platforms===
+
+BigSemantics provides a web service that can be used in thin cloud, mobile, and desktop applications. It comes with a client library written in JavaScript. We also provide libraries in Java and C#, which can be used in native Android and Windows devices.
+
 
 
 
 ==Getting Started==
 
 
-===Checking out code
+===Checking Out Code and Building Development Environment===
 
 
  [/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics This wiki page] shows how you can use the MICE interface in your own web applications.
