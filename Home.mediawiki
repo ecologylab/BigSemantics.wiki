@@ -8,7 +8,7 @@ An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE
 * [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://dl.acm.org/citation.cfm?id=1121979 A scholarly paper from the ACM Digital Library]
 * [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://en.wikipedia.org/wiki/Pablo_Picasso A Wikipedia article]
 
-The [/ecologylab/BigSemantics/wiki#getting-started Getting Started section] explains how you can use MICE in your own web application. Currently, BigSemantics supports [http://ecology-service.cse.tamu.edu/domain_type_examples.html a wide range of semantic types and web sites].
+The [/ecologylab/BigSemantics/wiki#using-bigsemantics-in-web-applications Getting Started section] explains how you can use MICE in your own web application. Currently, BigSemantics supports [http://ecology-service.cse.tamu.edu/domain_type_examples.html a wide range of semantic types and web sites].
 
 ===Supporting New Sites: Meta-Metadata Language===
 
