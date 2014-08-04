@@ -10,7 +10,11 @@ Currently, BigSemantics supports a wide range of web sites and services.
 
 ===Supporting New Sites: Meta-Metadata Language===
 
-However, the real power of BigSemantics is that it provides an easy-to-learn, declarative language called ''meta-metadata'' for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site. Specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be reused through inheritance, for convenience to develop new wrappers. Learn about the meta-metadata language through a tutorial.
+However, the real power of BigSemantics is that it provides an easy-to-learn, declarative language called ''meta-metadata'' for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site. Specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be reused through inheritance, for convenience to develop new wrappers.
+
+BigSemantics comes with a repository of wrappers addressing a wide range of web sites and services. You can contribute your wrappers to the community through pull request.
+
+Learn about the meta-metadata language through a tutorial.
 
 ===Supported Platforms===
 
@@ -21,8 +25,12 @@ BigSemantics provides a web service that can be used in thin cloud, mobile, and 
 
 ==Getting Started==
 
+This section helps you get started with BigSemantics. First, you need to check out the code and build a development environment. Then, you might want to learn about developing new wrappers, using BigSemantics in your web applications, and hosting your own instance of the BigSemantics web service.
 
-===Checking Out Code and Building Development Environment===
+
+===Checking Out Code===
+
+All BigSemantics projects are hosted inside one umbrella projects called 'BigSemantics'. [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Follow these instructions to set up development environment.]
 
 
  [/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics This wiki page] shows how you can use the MICE interface in your own web applications.
@@ -33,7 +41,6 @@ Check out the [http://ecologylab.net/research/bigsemantics/ research papers] and
 Learn about the [/ecologylab/BigSemantics/wiki/BigSemantics-Software-Architecture software achitecture].
 
 ===Developing BigSemantics===
-All BigSemantics projects are hosted inside one umbrella projects called 'BigSemantics.' [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Follow these instructions to set up development environment.]
 
 The following sources offer tutorials on common developement tasks with BigSemantics.
 *[/ecologylab/BigSemanticsWrapperRepository/wiki Wrappers]
