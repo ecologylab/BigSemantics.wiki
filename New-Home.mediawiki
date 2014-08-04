@@ -21,7 +21,7 @@ These specifications are written in code blocks called '''wrappers''', each corr
 
 ===Supported Platforms===
 
-BigSemantics provides a web service that can be used in thin cloud, mobile, and desktop applications. It comes with a client library written in JavaScript. We also provide libraries in Java and C#, which can be used in native Android and Windows devices.
+BigSemantics provides a web service that can be used in thin cloud, mobile, and desktop applications. Libraries for working with the service are provided in JavaScript, Java, and C#. You can use BigSemantics in native Android or Windows devices. The architecture for processing wrappers and extracting semantic information was initially written in Java, and is being ported to C# and JavaScript. All code is open source.
 
 
 
@@ -33,7 +33,13 @@ This section helps you get started with BigSemantics. First, you need to check o
 
 ===Checking Out Code===
 
-All BigSemantics projects are hosted inside one umbrella projects called 'BigSemantics'. [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Follow these instructions to set up development environment.]
+All BigSemantics projects are hosted inside an umbrella project [/ecologylab/BigSemantics BigSemantics], in the form of git submodules. [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Follow these instructions to check out the code and set up development environment.]
+
+===Using BigSemantics in Web Applications===
+
+[/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics This wiki page] shows how you can use the MICE interface in your own web applications.
+
+[/ecologylab/BigSemanticsJavaScript/wiki HTML5 Web Applications]
 
 ===Meta-Metadata: Language for Authoring Wrappers===
 
@@ -43,22 +49,20 @@ At runtime, BigSemantics (in the form of a library or a web service) extracts me
 
 BigSemantics provides a meta-metadata language for defining metadata types, a repository of meta-metadata types supporting a wide range of sources, runtime libraries for conveniently accessing and using semantics in different programming languages, and a web service that is available to the public.
 
-
-===Using BigSemantics in Web Applications===
-
-[/ecologylab/BigSemantics/wiki/Developing-Web-Applications-using-BigSemantics This wiki page] shows how you can use the MICE interface in your own web applications.
+[/ecologylab/BigSemanticsWrapperRepository/wiki Wrappers]
 
 ===Developing BigSemantics===
 
 Learn about the [/ecologylab/BigSemantics/wiki/BigSemantics-Software-Architecture software achitecture].
 
-The following sources offer tutorials on common developement tasks with BigSemantics.
-*[/ecologylab/BigSemanticsWrapperRepository/wiki Wrappers]
-*[/ecologylab/BigSemanticsJavaScript/wiki HTML5 Web Applications]
-*[/ecologylab/BigSemanticsInteractiveWinRT/wiki C# Applications]
-*[/ecologylab/BigSemanticsJava/wiki Java Applications and Core]
-*[/ecologylab/TransSurfaceAndroid/wiki Java Android Applications]
-*[/ecologylab/BigSemanticsService/wiki BigSemantics Service (Java)]
+The following sources offer tutorials on common developement tasks with BigSemantics:
+
+* [/ecologylab/BigSemanticsJava/wiki Building Java Applications with BigSemantics]
+* [/ecologylab/TransSurfaceAndroid/wiki Building Android Applications with BigSemantics]
+* [/ecologylab/BigSemanticsInteractiveWinRT/wiki Building C# Applications with BigSemantics]
+* [/ecologylab/BigSemanticsService/wiki Using the BigSemantics Service (in Java) and Deploying Your own Instance]
+* [/ecologylab/BigSemanticsJava/wiki/Core Extending the Core of BigSemantics: Wrappers, Type System, and Extraction]
+
 
 ==Publications and Useful Links==
 
