@@ -21,7 +21,7 @@ These specifications are written in code blocks called '''wrappers''', each corr
 
 ===Supported Platforms===
 
-BigSemantics provides a web service that can be used in cloud, mobile, and desktop applications. Libraries for working with the service are provided in JavaScript, Java, and C#. You can also use BigSemantics in native Android or Windows devices. The architecture for processing wrappers and extracting semantic information was initially written in Java, and is being ported to C# and JavaScript.
+BigSemantics provides a web service that can be used in cloud, mobile, and desktop applications. Libraries for working with the service are provided in JavaScript, Java, and C#. You can also use BigSemantics in native apps for Android or Windows devices. The architecture for processing wrappers and extracting semantic information was initially written in Java, and is being ported to C# and JavaScript.
 
 
 
