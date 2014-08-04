@@ -4,7 +4,9 @@
 
 An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE)] which helps the user maintain context while exploring linked semantic information. The MICE homepage shows semantic information for a CD on Amazon. Linked information, such as related bestseller lists or items people also buy, can be expanded in the same context. Some more examples:
 
-(todo)
+* [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://www.imdb.com/title/tt1707386 A movie on IMDb]
+* [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://dl.acm.org/citation.cfm?id=1121979 A scholarly paper from the ACM Digital Library]
+* [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://en.wikipedia.org/wiki/Pablo_Picasso A Wikipedia article]
 
 Currently, BigSemantics supports a wide range of web sites and services. Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using the exploratory browsing interface, [/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE) Metadata In-Context Expander (MICE)].
 
