@@ -42,7 +42,7 @@ All BigSemantics projects are hosted inside an umbrella project [/ecologylab/Big
 
 ===Meta-Metadata: Language for Authoring Wrappers===
 
-With BigSemantics, developers and other curators author application-independent, reusable code blocks called '''wrappers''', in the [/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers meta-metadata] language, to specify data models, extraction rules, and presentation semantics of metadata. Data models, extraction rules, and presentation semantics all together constitute metadata types. BigSemantics comes with a repository of wrappers supporting a wide range of types and sources.
+With BigSemantics, developers and other curators author application-independent, reusable code blocks called '''wrappers''', in the '''meta-metadata''' language, to specify data models, extraction rules, and presentation semantics of metadata. Data models, extraction rules, and presentation semantics all together constitute metadata types. BigSemantics comes with a repository of wrappers supporting a wide range of types and sources.
 
 The meta-metadata language supports representing nested, cross-linked, and recursive data models. For example, metadata for books can contain metadata for their authors, while metadata for authors can again contain metadata for their books.
 
