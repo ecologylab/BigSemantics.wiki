@@ -8,17 +8,16 @@ An example is the [http://ecologylab.net/mice Metadata In-Context Expander (MICE
 * [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://dl.acm.org/citation.cfm?id=1121979 A scholarly paper from the ACM Digital Library]
 * [http://ecologylab.net/research/bigsemantics/MICE/index.html?url=http://en.wikipedia.org/wiki/Pablo_Picasso A Wikipedia article]
 
-Currently, BigSemantics supports a wide range of web sites and services. Check out [http://ecology-service.cse.tamu.edu/domain_type_examples.html the table of examplary sites, wrappers, and interactive semantics]. In the table, click on the link to see BigSemantics in action, using the exploratory browsing interface, [/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE) Metadata In-Context Expander (MICE)].
+Currently, BigSemantics supports [http://ecology-service.cse.tamu.edu/domain_type_examples.html a wide range of semantic types and web sites].
 
 ===Supporting New Sites: Meta-Metadata Language===
 
-However, the real power of BigSemantics is that it provides an easy-to-learn, declarative language called ''meta-metadata'' for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site. Specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be reused through inheritance, for convenience to develop new wrappers.
+The real power of BigSemantics is that it provides an easy-to-learn, declarative language called '''meta-metadata''' for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site.
 
-BigSemantics comes with a repository of wrappers addressing a wide range of web sites and services. You can contribute your wrappers to the community through pull request. Click the following image to explore supported types and sources using our [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization].
+These specifications are written in code blocks called '''wrappers''', each corresponding to a type of entities (such as ''product'') and a source of information (such as Amazon). Common semantic types can be reused through inheritance, for convenience to develop new wrappers. BigSemantics comes with a repository of wrappers, organized in a hierarchy. Click the following image to explore supported types and sources using our [http://ecology-service.cse.tamu.edu/metametadata_ontology.html interactive ontology visualization]. Learn more about the meta-metadata language through a tutorial.
 
 [http://ecology-service.cse.tamu.edu/metametadata_ontology.html [[http://ecologylab.net/research/bigsemantics/images/types.svg|width=900px]]]
 
-Learn about the meta-metadata language through a tutorial.
 
 ===Supported Platforms===
 
