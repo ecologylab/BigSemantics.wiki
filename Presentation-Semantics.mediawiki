@@ -62,7 +62,7 @@ Our meta-metadata wrappers allow for the inclusion of presentation information (
 ```
 
 ;concatenates_to
-* Concatenates the metadata field to the specified field. You can concatenate more than one field to the same metadata field.
+* Concatenates the metadata field to the specified field. You can concatenate any number of metadata fields.
 
 ```xml
  <scalar name="num_following" label="following" label_at="bottom" concatenates_to="num_tweets">
