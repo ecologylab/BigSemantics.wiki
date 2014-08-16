@@ -51,6 +51,35 @@ Our meta-metadata wrappers allow for the inclusion of presentation information (
  </scalar>
 ```
 
+;label_at
+* Allows positioning the label w.r.t. the value of a metadata field. ''label_at'' attribute values are: ''left'' (default), ''right'', ''top'', ''bottom''.
+
+```xml
+ <scalar name="num_tweets" label="tweets" label_at="bottom">
+   <xpath>//table[@class='stats js-mini-profile-stats ']//td[1]/a/strong</xpath>
+   <xpath>//ul[@class='ProfileNav-list']/li[1]//span[@class='ProfileNav-value']</xpath>
+ </scalar>
+```
+
+;concatenates_to
+* Concatenates the metadata field to the specified field. You can concatenate more than one field to the same metadata field.
+
+```xml
+ <scalar name="num_following" label="following" label_at="bottom" concatenates_to="num_tweets">
+   <xpath>//table[@class='stats js-mini-profile-stats ']//td[2]/a/strong</xpath>
+   <xpath>//ul[@class='ProfileNav-list']/li[3]//span[@class='ProfileNav-value']</xpath>
+ </scalar>
+```
+
+;hide_label
+* A boolean value. Allows hiding the label of a metadata field. 
+
+```xml
+ <scalar name="title" hide_label="true">
+   <xpath>//div[@id='breadcrumbs']/ul/li[last()]</xpath>
+ </scalar>
+```
+
 ;hide
 * When true, the data for a field is extracted, but the field is not displayed.
 ```xml
