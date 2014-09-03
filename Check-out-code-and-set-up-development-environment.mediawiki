@@ -76,6 +76,8 @@ If you use Eclipse, you also want to import the various projects into an Eclipse
 
 ===WrapperDevAssist: See BigSemantics in Action===
 
+<b>Note: WrapperDevAssist needs to run on a JDK instead of a JRE.</b>
+
 BigSemantics provides a tool called WrapperDevAssist for wrapper authors to see their changes in action from their development environment. After authoring new wrappers or developing new features for BigSemantics, you can run this tool to launch BigSemantics and inspect the results.
 
 WrapperDevAssist can be started either from Eclipse or using an Ant build target:
