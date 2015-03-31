@@ -20,7 +20,7 @@ Optional but recommended:
 
 * '''A merge tool'''. This will be useful when conflicts happen. We recommend you install [http://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools P4Merge] or [https://sourcegear.com/diffmerge/ DiffMerge]. If you have TortoiseSVN or TortoiseGit installed, TortoiseMerge will be another choice.
 
-
+IMPORTANT: You may also need to add the javac to the system path variable (google "Change environment variables" for your specific OS). Add the path to the 'bin' folder in the jdk downloaded before (ie. C:\Program Files\Java\jdk1.7.0_67\bin). If you are running Eclipse, you will need to restart the application before beginning. 
 
 ==Forking Projects and Checking Out the Code==
 
