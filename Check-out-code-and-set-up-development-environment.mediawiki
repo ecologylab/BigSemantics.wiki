@@ -72,21 +72,25 @@ If you use Eclipse, you also want to import the various projects into an Eclipse
 
 
 
-==Work Flow==
+==Workflows==
 
-===WrapperDevAssist: See BigSemantics in Action===
+===Authoring Wrappers and Seeing Changes in Action===
 
-<b>Note: WrapperDevAssist needs to run on a JDK instead of a JRE.</b>
+BigSemantics provides convenience tools for you to see changes you made in action while you author new wrappers or edit existing wrappers.
 
-BigSemantics provides a tool called WrapperDevAssist for wrapper authors to see their changes in action from their development environment. After authoring new wrappers or developing new features for BigSemantics, you can run this tool to launch BigSemantics and inspect the results.
+The basic workflow is through Eclipse:
 
-WrapperDevAssist can be started either from Eclipse or using an Ant build target:
+* Set up the development environment, as previously explained in this Wiki page.
+* Author new wrappers or make changes to existing wrappers.
+* Stop any running BigSemantics service process. If the process was started in Eclipse, you can just press the red Stop button in Eclipse's Console view.
+* In Eclipse, run BigSemanticsSDK/CompileToJava.launch, by right click on the file and choose Run As -> Java Application.
+* Refresh BigSemanticsGeneratedClassesJava by right clicking that project in Eclipse and choose Refresh. (This step is necessary because the last step may change files in BigSemanticsGeneratedClassesJava, but in many cases Eclipse fails to automatically detect these file system changes.)
+* Run BigSemanticsService/RunService.launch. A new BigSemantics service process will be spawned in Eclipse.
+* As the Console output says, point your browser to http://localhost:8080/static/houseMICE to see the MICE interface, with which you can test your changes to wrappers.
 
-* To run it from the command line, change directory to the subfolder BigSemanticsWrapperRepository/WrapperDevAssist, and type in: <code>ant run-app</code>.
+If you don't want to use Eclipse, or you want to run the service on a server, you can use the Ant target <code>update-and-run-service</code> in <code>BigSemanticsService/build.xml</code>.
 
-* To run it from Eclipse, locate the Eclipse launch file "AssistApp.launch" in project WrapperDevAssist, right click on it, and select ''Run As'' -> ''Run as AssistApp''.
-
-The WrapperDev Assist tool will compile all the wrappers into metadata classes, load the BigSemantics Service, and open a MICE interface in your default browser. You can enter URLs in the top-right input box to extract and present metadata from the target web page.
+Another workflow involving the browser extension will be released soon.
 
 ===Committing Your Work===
 
