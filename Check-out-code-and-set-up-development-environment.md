@@ -12,7 +12,7 @@ Before you start, make sure that you have installed the following required tools
 
 * **Apache Ant**. We use [Ant](http://ant.apache.org) to build components. Ant can be installed as a command line tool. If you use Eclipse, it is already integrated.
 
-* **Apache Maven**. We use [Maven](http://maven.apache.org) to manage dependencies for some projects. Maven can be installed as a command line tool. If you use Eclipse, we recommend the *m2e* plugin for better integration with Eclipse. Visit [the m2e download page](http://eclipse.org/m2e/download/) for the latest address for the update site of m2e (note that the m2e download page itself is not the update site). To install m2e, open Eclipse's ''Install New Software'' dialogue from the "Help" menu, and paste the URL of the update site you found from the previous link.
+* **Apache Maven**. We use [Maven](http://maven.apache.org) to manage dependencies for some projects. Maven can be installed as a command line tool. If you use Eclipse, we recommend the *m2e* plugin for better integration with Eclipse. Visit [the m2e download page](http://eclipse.org/m2e/download/) for the latest address for the update site of m2e (note that the m2e download page itself is not the update site). To install m2e, open Eclipse's 'Install New Software' dialogue from the 'Help' menu, and paste the URL of the update site you found from the previous link.
 
 Optional but recommended:
 
@@ -20,7 +20,7 @@ Optional but recommended:
 
 * **A merge tool**. This will be useful when conflicts happen. We recommend you install [P4Merge](http://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools) or [DiffMerge](https://sourcegear.com/diffmerge/). If you have TortoiseSVN or TortoiseGit installed, TortoiseMerge will be another choice.
 
-IMPORTANT: You may also need to add <code>javac</code> to the system path variable (Google "Change environment variables" for your specific OS). Add the 'bin' folder of your JDK installation (i.e. C:\Program Files\Java\jdk1.7.0_67\bin) to your PATH. You may need to restart running applications for it to take effect. 
+IMPORTANT: You may also need to add <code>javac</code> to the system path variable (Google 'Change environment variables' for your specific OS). Add the 'bin' folder of your JDK installation (i.e. <code>C:\Program Files\Java\jdk1.7.0_67\bin</code>) to your <code>PATH</code>. You may need to restart running applications for it to take effect. 
 
 ## Forking Projects and Checking Out the Code
 
@@ -28,13 +28,13 @@ If you are going to author new wrappers or write code for BigSemantics, but don'
 
 * [BigSemantics](https://github.com/ecologylab/BigSemantics) is the umbrella project that pulls all the other components in one environment.
 
-* [BigSemanticsWrapperRepository](https://github.com/ecologylab/BigSemanticsWrapperRepository) contains all the wrappers and generated metadata classes. It also includes a simple GUI interface to support authoring wrappers.
+* [BigSemanticsWrapperRepository](https://github.com/ecologylab/BigSemanticsWrapperRepository) contains all the wrappers and generated metadata classes.
 
 * [BigSemanticsJava](https://github.com/ecologylab/BigSemanticsJava) contains the basic BigSemantics architecture. If you want to change or extend the BigSemantics architecture, such as changing the way wrappers are handled or adding a completely new method to extract metadata, you will develop code in this Git repository.
 
 * [BigSemanticsService](https://github.com/ecologylab/BigSemanticsService) contains code for the BigSemantics web service.
 
-* [BigSemanticsJavaScript](https://github.com/ecologylab/BigSemanticsJavaScript) supports building web applications that use BigSemnatics, using JavaScript. The [MICE](http://ecologylab.net/mice) interface is built using this project, and can serve as an example for your web application.
+* [BigSemanticsJavaScript](https://github.com/ecologylab/BigSemanticsJavaScript) supports building web applications that use BigSemnatics, using JavaScript. The [MICE interface](http://ecologylab.net/mice) is built using this project, and can serve as an example for your web application.
 
 * [BigSemanticsCSharp](https://github.com/ecologylab/BigSemanticsCSharp) supports building C# applications that use BigSemnatics.
 
@@ -62,13 +62,13 @@ If you use Eclipse, you also want to import the various projects into an Eclipse
 
 * Start Eclipse, and choose a folder as the workspace for BigSemantics. We suggest that you use a different folder than the folder that contains the code.
 
-* Select ''File'' -> ''Import'', and then select ''Existing Projects into Workspace'' from ''General'' in the tree view. Then click ''Next''.
+* Select 'File' -> 'Import', and then select 'Existing Projects into Workspace' from 'General' in the tree view. Then click 'Next'.
 
-* In the newly opened dialog, choose ''Select root directory'', and use ''Browse'' to select the BigSemantics folder you cloned from GitHub. Projects in that folder should be listed.
+* In the newly opened dialog, choose 'Select root directory', and use 'Browse' to select the BigSemantics folder you cloned from GitHub. Projects in that folder should be listed.
 
 * To get started, we recommend including all projects, except <code>simplAndroidSpecifics</code> and <code>BigSemanticsAndroidSpecifics</code> if you are not using BigSemantics on Android devices.
 
-* Click ''Finish''. The projects should show in Eclipse's Project Explorer. It may take a minute for Eclipse to compile all the projects.
+* Click 'Finish'. The projects should show in Eclipse's Project Explorer. It may take a minute for Eclipse to compile all the projects.
 
 
 
@@ -83,7 +83,7 @@ The basic workflow is through Eclipse:
 * Set up the development environment, as previously explained in this Wiki page.
 * Author new wrappers or make changes to existing wrappers.
 * Stop any running BigSemantics service process. If the process was started in Eclipse, you can just press the red Stop button in Eclipse's Console view.
-* In Eclipse, run <code>BigSemanticsSDK/CompileToJava.launch</code>, by right click on the file and choose Run As -> Java Application.
+* In Eclipse, run <code>BigSemanticsSDK/CompileToJava.launch</code>, by right click on the file and choose 'Run As' -> 'Java Application'.
 * Refresh <code>BigSemanticsGeneratedClassesJava</code> by right clicking that project in Eclipse and choose Refresh. (This step is necessary because the previous step may change files in <code>BigSemanticsGeneratedClassesJava</code>, but in many cases Eclipse fails to automatically detect these changes in file system.)
 * Run <code>BigSemanticsService/RunService.launch</code>. A new BigSemantics service process will be spawned, and you should be able to see its output in Eclipse's Console view.
 * As the Console output says, point your browser to <code>http://localhost:8080/static/houseMICE</code> to see the [MICE interface](http://ecologylab.net/mice), with which you can test your changes to wrappers.
@@ -94,7 +94,7 @@ The same workflows can be used when you author wrappers in browser using our Chr
 
 ### Committing Your Work
 
-Once you have finished wrapper authoring or feature development, you should commit and push your work. You will need to do so for all the affected submodules, as well as the umbrella BigSemantics Git repository. Submodules are ''pointers'' to specific commits of the corresponding Git repository, instead of tracking the latest code. Thus, we recommend you follow these steps to make sure that your work is not lost:
+Once you have finished wrapper authoring or feature development, you should commit and push your work. You will need to do so for all the affected submodules, as well as the umbrella BigSemantics Git repository. Submodules are 'pointers' to specific commits of the corresponding Git repository, instead of tracking the latest code. Thus, we recommend you follow these steps to make sure that your work is not lost:
 
 * Commit your work in corresponding submodule. For example, if you authored new wrappers, your modifications will be in the project BigSemanticsWrappers which belongs to the BigSemanticsWrapperRepository submodule.
 
@@ -104,7 +104,7 @@ Once you have finished wrapper authoring or feature development, you should comm
 git checkout -b <branch-name>
 ```
 
-We recommend a meaningful branch name, such as ''wrapper_for_urbanspoon'' or ''cache_bug_fix''.
+We recommend a meaningful branch name, such as 'wrapper_for_urbanspoon' or 'cache_bug_fix'.
 
 * Commit your work to the local branch.
 
@@ -118,7 +118,7 @@ We recommend a meaningful branch name, such as ''wrapper_for_urbanspoon'' or ''c
 git branch -d <branch-name>
 ```
 
-* Go to the umbrella BigSemantics folder. If you do <code>git status</code>, you should be able to see the updated submodule with comments like ''new commit''. Include all updated submodules:
+* Go to the umbrella BigSemantics folder. If you do <code>git status</code>, you should be able to see the updated submodule with comments like 'new commit'. Include all updated submodules:
 
 ```sh
 git add -u
@@ -126,7 +126,7 @@ git add -u
 
 Then commit and push. This will update the BigSemantics repository to point to the right commits for submodules.
 
-If you are working with your fork of BigSemantics, use [https://help.github.com/articles/using-pull-requests pull requests] to share your changes with us and all the other BigSemantics users.
+If you are working with your fork of BigSemantics, use [pull requests](https://help.github.com/articles/using-pull-requests) to share your changes with us and all the other BigSemantics users.
 
 ### Updating BigSemantics
 
