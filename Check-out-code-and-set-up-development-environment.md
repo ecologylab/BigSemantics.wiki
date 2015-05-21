@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 This page explains how to set up a development environment for [BigSemantics](https://github.com/ecologylab/BigSemantics/wiki). A development environment is required for authoring new wrappers or developing new features for BigSemantics. The development environment uses [Git submodules](http://git-scm.com/book/en/Git-Tools-Submodules) to include multiple components of BigSemantics that work together. 
 
