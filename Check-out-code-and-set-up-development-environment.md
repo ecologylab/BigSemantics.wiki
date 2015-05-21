@@ -1,44 +1,44 @@
-==Overview==
+# Overview
 
-This page explains how to set up a development environment for [https://github.com/ecologylab/BigSemantics/wiki BigSemantics]. A development environment is required for authoring new wrappers or developing new features for BigSemantics. The development environment uses [http://git-scm.com/book/en/Git-Tools-Submodules Git submodules] to include multiple components of BigSemantics that work together. 
+This page explains how to set up a development environment for [BigSemantics](https://github.com/ecologylab/BigSemantics/wiki). A development environment is required for authoring new wrappers or developing new features for BigSemantics. The development environment uses [Git submodules](http://git-scm.com/book/en/Git-Tools-Submodules) to include multiple components of BigSemantics that work together. 
 
-==Required and Optional Tools==
+## Required and Optional Tools
 
 Before you start, make sure that you have installed the following required tools:
 
-* '''A Git client'''. We use Git to manage our code. We recommend the [http://git-scm.com/downloads Git command line tool], or the [http://www.sourcetreeapp.com/ SourceTree GUI tool]. You can use any other git client you prefer, as long as it supports submodules.
+* '''A Git client'''. We use Git to manage our code. We recommend the [Git command line tool](http://git-scm.com/downloads), or the [SourceTree GUI tool](http://www.sourcetreeapp.com/). You can use any other git client you prefer, as long as it supports submodules.
 
-* '''Java SE development environment (JDK)''' 1.7 or up. You can download the latest version of JDK from [http://www.oracle.com/technetwork/java/javase/downloads/index.html this page]. Most of BigSemantics should work on JDK 1.6, but we only tested it on JDK 1.7.
+* '''Java SE development environment (JDK)''' 1.7 or up. You can download the latest version of JDK from [this page](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-* '''Apache Ant'''. We use [http://ant.apache.org ant] to build components. Ant can be installed as a command line tool. if you use Eclipse it is already integrated.
+* '''Apache Ant'''. We use [Ant](http://ant.apache.org) to build components. Ant can be installed as a command line tool. If you use Eclipse, it is already integrated.
 
-* '''Apache Maven'''. We use [http://maven.apache.org maven] to manage dependencies for some projects. Maven can be installed as a command line tool. If you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. Visit [http://eclipse.org/m2e/download/ the m2e download page] for the latest address for the update site of m2e (note that the m2e download page itself is not the update site). To install m2e, open Eclipse's "Install New Software" from the "Help" menu, and paste the URL of the update site you found from the previous link.
+* '''Apache Maven'''. We use [Maven](http://maven.apache.org) to manage dependencies for some projects. Maven can be installed as a command line tool. If you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. Visit [the m2e download page](http://eclipse.org/m2e/download/) for the latest address for the update site of m2e (note that the m2e download page itself is not the update site). To install m2e, open Eclipse's "Install New Software" dialogue from the "Help" menu, and paste the URL of the update site you found from the previous link.
 
 Optional but recommended:
 
-* '''Eclipse (J2EE version)'''. A good IDE can make you more productive. In the lab we prefer to use [http://eclipse.org/ Eclipse] (the J2EE version). Some parts of the tutorials will be Eclipse specific.
+* '''Eclipse (J2EE version)'''. A good IDE can make you more productive. In the lab we prefer to use [Eclipse](http://eclipse.org/) (***the J2EE version***). Some parts of the tutorials will be Eclipse specific.
 
-* '''A merge tool'''. This will be useful when conflicts happen. We recommend you install [http://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools P4Merge] or [https://sourcegear.com/diffmerge/ DiffMerge]. If you have TortoiseSVN or TortoiseGit installed, TortoiseMerge will be another choice.
+* '''A merge tool'''. This will be useful when conflicts happen. We recommend you install [P4Merge](http://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools) or [DiffMerge](https://sourcegear.com/diffmerge/). If you have TortoiseSVN or TortoiseGit installed, TortoiseMerge will be another choice.
 
-IMPORTANT: You may also need to add the javac to the system path variable (google "Change environment variables" for your specific OS). Add the path to the 'bin' folder in the jdk downloaded before (ie. C:\Program Files\Java\jdk1.7.0_67\bin). If you are running Eclipse, you will need to restart the application before beginning. 
+IMPORTANT: You may also need to add <code>javac</code> to the system path variable (Google "Change environment variables" for your specific OS). Add the 'bin' folder of your JDK installation (i.e. C:\Program Files\Java\jdk1.7.0_67\bin) to your PATH. You may need to restart running applications for it to take effect. 
 
-==Forking Projects and Checking Out the Code==
+## Forking Projects and Checking Out the Code
 
 If you are going to author new wrappers or write code for BigSemantics, but don't have push permission to BigSemantics, you will need to fork the following projects before checking out the code. Otherwise, skip to the subsection of checking out the latest code.
 
-* [https://github.com/ecologylab/BigSemantics BigSemantics] is the umbrella project that pulls all the other components in one environment.
+* [BigSemantics](https://github.com/ecologylab/BigSemantics) is the umbrella project that pulls all the other components in one environment.
 
-* [https://github.com/ecologylab/BigSemanticsWrapperRepository BigSemanticsWrapperRepository] contains all the wrappers and generated metadata classes. It also includes a simple GUI interface to support authoring wrappers.
+* [BigSemanticsWrapperRepository](https://github.com/ecologylab/BigSemanticsWrapperRepository) contains all the wrappers and generated metadata classes. It also includes a simple GUI interface to support authoring wrappers.
 
-* [https://github.com/ecologylab/BigSemanticsJava BigSemanticsJava] contains the basic BigSemantics architecture. If you want to change or extend the BigSemantics architecture, such as changing the way wrappers are handled or adding a completely new method to extract metadata, you will develop code in this Git repository.
+* [BigSemanticsJava](https://github.com/ecologylab/BigSemanticsJava) contains the basic BigSemantics architecture. If you want to change or extend the BigSemantics architecture, such as changing the way wrappers are handled or adding a completely new method to extract metadata, you will develop code in this Git repository.
 
-* [https://github.com/ecologylab/BigSemanticsService BigSemanticsService] contains code for the BigSemantics web service.
+* [BigSemanticsService](https://github.com/ecologylab/BigSemanticsService) contains code for the BigSemantics web service.
 
-* [https://github.com/ecologylab/BigSemanticsJavaScript BigSemanticsJavaScript] supports building web applications that use BigSemnatics, using JavaScript. The [http://ecologylab.net/mice MICE] interface is built using this project, and can serve as an example for your web application.
+* [BigSemanticsJavaScript](https://github.com/ecologylab/BigSemanticsJavaScript) supports building web applications that use BigSemnatics, using JavaScript. The [MICE](http://ecologylab.net/mice) interface is built using this project, and can serve as an example for your web application.
 
-* [https://github.com/ecologylab/BigSemanticsCSharp BigSemanticsCSharp] supports building C# applications that use BigSemnatics.
+* [BigSemanticsCSharp](https://github.com/ecologylab/BigSemanticsCSharp) supports building C# applications that use BigSemnatics.
 
-===Checking Out the Latest Code===
+### Checking Out the Latest Code
 
 After forking those projects, you can get all the components of BigSemantics by:
 
@@ -46,7 +46,7 @@ After forking those projects, you can get all the components of BigSemantics by:
 git clone --recursive http://github.com/<your-github-account-name>/BigSemantics
 ```
 
-After authoring new wrappers or developing new features for BigSemantics, use [https://help.github.com/articles/using-pull-requests pull requests] to share your changes with us and all the other BigSemantics users.
+After authoring new wrappers or developing new features for BigSemantics, use [pull requests](https://help.github.com/articles/using-pull-requests) to share your changes with us and all the other BigSemantics users.
 
 If you do not need to push or already have push permission to BigSemantics, you can check out code using:
 
@@ -56,7 +56,7 @@ git clone --recursive http://github.com/ecologylab/BigSemantics
 
 
 
-==Importing Projects Into Eclipse==
+## Importing Projects Into Eclipse
 
 If you use Eclipse, you also want to import the various projects into an Eclipse workspace. This can be done by the following steps:
 
@@ -66,15 +66,15 @@ If you use Eclipse, you also want to import the various projects into an Eclipse
 
 * In the newly opened dialog, choose ''Select root directory'', and use ''Browse'' to select the BigSemantics folder you cloned from GitHub. Projects in that folder should be listed.
 
-* To get started, we recommend including all projects, except simplAndroidSpecifics and BigSemanticsAndroidSpecifics if you are not using BigSemantics on Android devices.
+* To get started, we recommend including all projects, except <code>simplAndroidSpecifics</code> and <code>BigSemanticsAndroidSpecifics</code> if you are not using BigSemantics on Android devices.
 
 * Click ''Finish''. The projects should show in Eclipse's Project Explorer. It may take a minute for Eclipse to compile all the projects.
 
 
 
-==Workflows==
+## Workflows
 
-===Authoring Wrappers and Seeing Changes in Action===
+### Authoring Wrappers and Seeing Changes in Action
 
 BigSemantics provides convenience tools for you to see changes you made in action while you author new or edit existing wrappers.
 
@@ -86,15 +86,13 @@ The basic workflow is through Eclipse:
 * In Eclipse, run <code>BigSemanticsSDK/CompileToJava.launch</code>, by right click on the file and choose Run As -> Java Application.
 * Refresh <code>BigSemanticsGeneratedClassesJava</code> by right clicking that project in Eclipse and choose Refresh. (This step is necessary because the previous step may change files in <code>BigSemanticsGeneratedClassesJava</code>, but in many cases Eclipse fails to automatically detect these changes in file system.)
 * Run <code>BigSemanticsService/RunService.launch</code>. A new BigSemantics service process will be spawned, and you should be able to see its output in Eclipse's Console view.
-* As the Console output says, point your browser to <code>http://localhost:8080/static/houseMICE</code> to see the MICE interface, with which you can test your changes to wrappers.
+* As the Console output says, point your browser to <code>http://localhost:8080/static/houseMICE</code> to see the [MICE interface](http://ecologylab.net/mice), with which you can test your changes to wrappers.
 
 If you don't want to use Eclipse, or you want to run the service on a server, you can use the Ant target <code>update-and-run-service</code> in <code>BigSemanticsService/build.xml</code>. The steps are similar to above, except that you run the Ant target instead of running the two launch files.
 
-
 The same workflows can be used when you author wrappers in browser using our Chrome extension.
 
-
-===Committing Your Work===
+### Committing Your Work
 
 Once you have finished wrapper authoring or feature development, you should commit and push your work. You will need to do so for all the affected submodules, as well as the umbrella BigSemantics Git repository. Submodules are ''pointers'' to specific commits of the corresponding Git repository, instead of tracking the latest code. Thus, we recommend you follow these steps to make sure that your work is not lost:
 
@@ -130,7 +128,7 @@ Then commit and push. This will update the BigSemantics repository to point to t
 
 If you are working with your fork of BigSemantics, use [https://help.github.com/articles/using-pull-requests pull requests] to share your changes with us and all the other BigSemantics users.
 
-===Updating BigSemantics===
+### Updating BigSemantics
 
 To update BigSemantics and all submodules to latest code, within the umbrella BigSemantics folder run:
 
