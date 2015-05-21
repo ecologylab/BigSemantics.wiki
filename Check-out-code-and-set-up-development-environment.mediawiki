@@ -90,7 +90,9 @@ The basic workflow is through Eclipse:
 
 If you don't want to use Eclipse, or you want to run the service on a server, you can use the Ant target <code>update-and-run-service</code> in <code>BigSemanticsService/build.xml</code>. The steps are similar to above, except that you run the Ant target instead of running the two launch files.
 
+
 The same workflows can be used when you author wrappers in browser using our Chrome extension.
+
 
 ===Committing Your Work===
 
