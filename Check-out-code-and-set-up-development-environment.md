@@ -10,15 +10,15 @@ Before you start, make sure that you have installed the following required tools
 
 * **Java SE development environment (JDK)** 1.7 or up. You can download the latest version of JDK from [this page](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-* '''Apache Ant'''. We use [Ant](http://ant.apache.org) to build components. Ant can be installed as a command line tool. If you use Eclipse, it is already integrated.
+* **Apache Ant**. We use [Ant](http://ant.apache.org) to build components. Ant can be installed as a command line tool. If you use Eclipse, it is already integrated.
 
-* '''Apache Maven'''. We use [Maven](http://maven.apache.org) to manage dependencies for some projects. Maven can be installed as a command line tool. If you use Eclipse, we recommend the '''m2e''' plugin for better integration with Eclipse. Visit [the m2e download page](http://eclipse.org/m2e/download/) for the latest address for the update site of m2e (note that the m2e download page itself is not the update site). To install m2e, open Eclipse's "Install New Software" dialogue from the "Help" menu, and paste the URL of the update site you found from the previous link.
+* **Apache Maven**. We use [Maven](http://maven.apache.org) to manage dependencies for some projects. Maven can be installed as a command line tool. If you use Eclipse, we recommend the *m2e* plugin for better integration with Eclipse. Visit [the m2e download page](http://eclipse.org/m2e/download/) for the latest address for the update site of m2e (note that the m2e download page itself is not the update site). To install m2e, open Eclipse's ''Install New Software'' dialogue from the "Help" menu, and paste the URL of the update site you found from the previous link.
 
 Optional but recommended:
 
-* '''Eclipse (J2EE version)'''. A good IDE can make you more productive. In the lab we prefer to use [Eclipse](http://eclipse.org/) (***the J2EE version***). Some parts of the tutorials will be Eclipse specific.
+* **Eclipse (J2EE version)**. A good IDE can make you more productive. In the lab we prefer to use [Eclipse](http://eclipse.org/) (**the J2EE version**). Some parts of the tutorials will be Eclipse specific.
 
-* '''A merge tool'''. This will be useful when conflicts happen. We recommend you install [P4Merge](http://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools) or [DiffMerge](https://sourcegear.com/diffmerge/). If you have TortoiseSVN or TortoiseGit installed, TortoiseMerge will be another choice.
+* **A merge tool**. This will be useful when conflicts happen. We recommend you install [P4Merge](http://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools) or [DiffMerge](https://sourcegear.com/diffmerge/). If you have TortoiseSVN or TortoiseGit installed, TortoiseMerge will be another choice.
 
 IMPORTANT: You may also need to add <code>javac</code> to the system path variable (Google "Change environment variables" for your specific OS). Add the 'bin' folder of your JDK installation (i.e. C:\Program Files\Java\jdk1.7.0_67\bin) to your PATH. You may need to restart running applications for it to take effect. 
 
