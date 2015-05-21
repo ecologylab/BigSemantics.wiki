@@ -6,9 +6,9 @@ This page explains how to set up a development environment for [BigSemantics](ht
 
 Before you start, make sure that you have installed the following required tools:
 
-* '''A Git client'''. We use Git to manage our code. We recommend the [Git command line tool](http://git-scm.com/downloads), or the [SourceTree GUI tool](http://www.sourcetreeapp.com/). You can use any other git client you prefer, as long as it supports submodules.
+* **A Git client**. We use Git to manage our code. We recommend the [Git command line tool](http://git-scm.com/downloads), or the [SourceTree GUI tool](http://www.sourcetreeapp.com/). You can use any other git client you prefer, as long as it supports submodules.
 
-* '''Java SE development environment (JDK)''' 1.7 or up. You can download the latest version of JDK from [this page](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+* **Java SE development environment (JDK)** 1.7 or up. You can download the latest version of JDK from [this page](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
 * '''Apache Ant'''. We use [Ant](http://ant.apache.org) to build components. Ant can be installed as a command line tool. If you use Eclipse, it is already integrated.
 
