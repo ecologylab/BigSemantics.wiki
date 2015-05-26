@@ -86,11 +86,13 @@ The basic workflow is through Eclipse:
 * In Eclipse, run <code>BigSemanticsSDK/CompileToJava.launch</code>, by right click on the file and choose 'Run As' -> 'Java Application'.
 * Refresh <code>BigSemanticsGeneratedClassesJava</code> by right clicking that project in Eclipse and choose Refresh. (This step is necessary because the previous step may change files in <code>BigSemanticsGeneratedClassesJava</code>, but in many cases Eclipse fails to automatically detect these changes in file system.)
 * Run <code>BigSemanticsService/RunService.launch</code>. A new BigSemantics service process will be spawned, and you should be able to see its output in Eclipse's Console view.
-* As the Console output says, point your browser to <code>http://localhost:8080/static/houseMICE</code> to see the [MICE interface](http://ecologylab.net/mice), with which you can test your changes to wrappers.
+
+To see extraction results for your targeted page:
+
+* Point your browser to <code>http://localhost:8080/static/houseMICE</code>, which shows the [MICE interface](http://ecologylab.net/mice). You can input the URL to the targeted page into the interface to see extraction results. This applies to most static websites.
+* If your targeted page contains dynamic content that you want to extract, you can use our Chrome extension instead of the MICE interface. The extension allows you to see extraction results on the currently open browser tab, and is able to extract dynamic content.
 
 If you don't want to use Eclipse, or you want to run the service on a server, you can use the Ant target <code>update-and-run-service</code> in <code>BigSemanticsService/build.xml</code>. The steps are similar to above, except that you run the Ant target instead of running the two launch files.
-
-The same workflows can be used when you author wrappers in browser using our Chrome extension.
 
 ### Committing Your Work
 
