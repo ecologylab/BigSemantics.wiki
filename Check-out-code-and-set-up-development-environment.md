@@ -85,7 +85,7 @@ The basic workflow is through Eclipse:
 * Stop any running BigSemantics service process. If the process was started in Eclipse, you can just press the red Stop button in Eclipse's Console view.
 * In Eclipse, run <code>BigSemanticsSDK/CompileToJava.launch</code>, by right click on the file and choose 'Run As' -> 'Java Application'.
 * Refresh <code>BigSemanticsGeneratedClassesJava</code> by right clicking that project in Eclipse and choose Refresh. (This step is necessary because the previous step may change files in <code>BigSemanticsGeneratedClassesJava</code>, but in many cases Eclipse fails to automatically detect these changes in file system.)
-* Run <code>BigSemanticsService/RunService.launch</code>. If a BigSemantics service process is already running, kill it before running the launch file. A new BigSemantics service process will be spawned, and you should be able to see its output in Eclipse's Console view.
+* Run <code>BigSemanticsService/RunService.launch</code>. A new BigSemantics service process will be spawned, and you should be able to see its output in Eclipse's Console view.
 * As the Console output says, point your browser to <code>http://localhost:8080/static/houseMICE</code> to see the [MICE interface](http://ecologylab.net/mice), with which you can test your changes to wrappers.
 
 If you don't want to use Eclipse, or you want to run the service on a server, you can use the Ant target <code>update-and-run-service</code> in <code>BigSemanticsService/build.xml</code>. The steps are similar to above, except that you run the Ant target instead of running the two launch files.
