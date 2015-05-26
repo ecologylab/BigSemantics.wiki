@@ -24,7 +24,19 @@ Our meta-metadata wrappers allow for the inclusion of presentation information (
 ```
 
 ;navigates_to
-* tbd
+* hyperlinks the metadata field to specified field.
+```xml
+<collection name="classifications">
+  <xpath>//span[@class='nested-value']/a[contains(@href,'classification')]</xpath>
+  <scalar name="location" hide="true">
+    <xpath>./@href</xpath>
+    <match pattern="http://www.u(.*).htm" />
+  </scalar>
+  <scalar name="title" label="patent_class" navigates_to="location">
+    <xpath>.</xpath>
+  </scalar>
+</collection>
+```
 
 ;is_facet
 * tbd
