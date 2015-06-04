@@ -90,7 +90,7 @@ The basic workflow is through Eclipse:
 To see extraction results for your targeted page:
 
 * Point your browser to <code>http://localhost:8080/static/houseMICE</code>, which shows the [MICE interface](http://ecologylab.net/mice). You can input the URL to the targeted page into the interface to see extraction results. This applies to most static websites.
-* If your targeted page contains dynamic content that you want to extract, you can use our Chrome extension instead of the MICE interface. The extension allows you to see extraction results on the currently open browser tab, and is able to extract dynamic content.
+* If your targeted page contains dynamic content that you want to extract, you can use [our Chrome extension](https://chrome.google.com/webstore/detail/beta-ideamache-extension/hjkedpbldlakhmdijnagklamhmgcikha) instead of the MICE interface. The extension allows you to see extraction results on the currently open browser tab, and is able to extract dynamic content. Note that you will need to change the options of the extension to make it use the local instance of BigSemantics service: use <code>localhost</code> as the host name, <code>8080</code> as the port number, and <code>8443</code> as the secure port number.
 
 If you don't want to use Eclipse, or you want to run the service on a server, you can use the Ant target <code>update-and-run-service</code> in <code>BigSemanticsService/build.xml</code>. The steps are similar to above, except that you run the Ant target instead of running the two launch files.
 
