@@ -10,7 +10,7 @@ An example is the [Metadata In-Context Expander (MICE)](http://ecologylab.net/mi
 
 The [Getting Started section](#using-bigsemantics-in-web-applications) explains how you can use MICE in your own web application. BigSemantics supports [a wide range of semantic types and web sites](http://api.ecologylab.net/static/bsjs/mmdOntoVis/domain_type_examples.html). In the next section, we will explain how you can easily extend BigSemantics to support new web sites that are useful to your application.
 
-## Supporting New Sites: Meta-Metadata Language
+### Supporting New Sites: Meta-Metadata Language
 
 The real power of BigSemantics is that it provides an easy-to-learn, declarative language called **meta-metadata** for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site.
 
@@ -19,7 +19,7 @@ These specifications are written in code blocks called **wrappers**, each corres
 [<img src="http://ecologylab.net/research/bigsemantics/images/types.svg" width="800"/>](http://api.ecologylab.net/static/bsjs/mmdOntoVis/metametadata_ontology.html)
 
 
-## Supported Platforms
+### Supported Platforms
 
 BigSemantics provides a web service that can be used in web, mobile, and desktop applications. Libraries for working with the service are provided in JavaScript, Java, and C#, and can be used in native Android or WindowsRT applications.
 
@@ -32,17 +32,17 @@ The core BigSemantics architecture is originally written in Java, and is being p
 This section helps you get started on using BigSemantics in your own application.
 
 
-## Checking Out Code
+### Checking Out Code
 
 All BigSemantics projects are hosted inside an umbrella project [BigSemantics](/ecologylab/BigSemantics), in the form of git submodules. You should follow [this step-by-step guide](/ecologylab/BigSemantics/Check-out-code-and-set-up-development-environment) to checkout the code and set up a development environment for using and developing with BigSemantics. The guide also explains how you can share your work on wrappers or other parts of BigSemantics to the community through pull requests.
 
 
-## Using BigSemantics in Web Applications
+### Using BigSemantics in Web Applications
 
 [BigSemanticsJavaScript](/ecologylab/BigSemanticsJavaScript) provides a library that you can use to work with BigSemantics in your own web application. The library is structured in a way that you can choose to use the MICE interface components and styles, or develop your own.
 
 
-## Meta-Metadata: Language for Authoring Wrappers
+### Meta-Metadata: Language for Authoring Wrappers
 
 With BigSemantics, developers and other curators author application-independent, reusable code blocks called **wrappers**, in the **meta-metadata** language, to specify data models, extraction rules, and presentation semantics of metadata. Data models, extraction rules, and presentation semantics are integrated together in wrappers to constitute metadata types. BigSemantics comes with a repository of wrappers supporting a wide range of types and sources.
 
@@ -53,14 +53,14 @@ At runtime, BigSemantics (in the form of a library or a web service) extracts me
 Learn about [how to use the meta-metadata language to author wrappers for any web sites](/ecologylab/BigSemanticsWrapperRepository/wiki). The tutorial walks through data model definitions, information extraction, and metadata presentation in details, as well as useful tools to assist development. Developers with object oriented programming experiences will find it easy to understand and use.
 
 
-## BigSemantics Service
+### BigSemantics Service
 
 BigSemantics comes with [a web service](/ecologylab/BigSemanticsService/wiki) that eases use in different types of applications. Once hosted, it can be accessed through HTTP with [a simple, RESTful API](/ecologylab/BigSemanticsService/wiki/API).
 
 We host a BigSemantics service instance that can be accessed freely by the public (without guarantee of availability). You can host your own instance by following the guide.
 
 
-## Developing with BigSemantics
+### Developing with BigSemantics
 
 The following sources offer tutorials on developing with BigSemantics in other languages or platforms:
 
@@ -72,12 +72,12 @@ You are welcomed to contribute to BigSemantics! The software architecture is ill
 
 
 
-==Publications and Useful Links==
+# Publications and Useful Links
 
 Check out the [research papers](http://ecologylab.net/research/bigsemantics/) and [background for students](/ecologylab/BigSemantics/wiki/Background-for-Students).
 
 
 
-==Support==
+# Support
 
 For general support, please contact us at <a href='&#109;a&#105;lto&#58;b%&#54;&#57;%67s&#101;ma%6Etic%73&#64;g%6F&#111;g&#37;&#54;Ce%&#54;7rou%70&#115;&#46;c&#111;&#37;6D'>&#98;igs&#101;mant&#105;cs&#64;go&#111;g&#108;egr&#111;&#117;p&#115;&#46;&#99;o&#109;</a>.
