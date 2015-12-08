@@ -1,6 +1,6 @@
 # BigSemantics Overview
 
-**BigSemantics** is a free and open-source software architecture for developing powerful applications that present explorable semantic information (*metadata*) from diverse information sources. Semantic information provides a summary of the underlying information resource that can be seen by the user without leaving the current context.
+**BigSemantics** is a free and open-source software architecture for developing powerful applications that derive and present explorable semantic information (*metadata*) from diverse information sources. Semantics summarize underlying information resources, for exploration within a unified context.
 
 An example is the [Metadata In-Context Expander (MICE)](http://ecologylab.net/mice) which helps the user maintain context while exploring linked semantic information. The MICE homepage shows semantic information for a CD on Amazon. Linked information, such as related bestseller lists or items people also buy, can be expanded in the same context. Some more examples:
 
