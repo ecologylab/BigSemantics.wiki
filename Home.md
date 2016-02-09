@@ -74,7 +74,7 @@ You are welcomed to contribute to BigSemantics! The software architecture is ill
 
 # Publications and Useful Links
 
-Check out the [research papers](http://ecologylab.net/research/bigsemantics/) and [background for students](/ecologylab/BigSemantics/wiki/Background-for-Students).
+Check out the [research papers](http://ecologylab.net/research/bigsemantics/) and [background for students](/ecologylab/BigSemantics/wiki/Background-for-Students). A useful page for viewing and comparing metadata for website is the [IdeaMACHE Dropzone](http://ideamache.ecologylab.net/static/dropzone/).
 
 
 
