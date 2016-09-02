@@ -34,7 +34,7 @@ This section helps you get started on using BigSemantics in your own application
 
 ### Checking Out Code
 
-All BigSemantics projects are hosted inside an umbrella project [BigSemantics](/ecologylab/BigSemantics), in the form of git submodules. You should follow [this step-by-step guide](/ecologylab/BigSemantics/Check-out-code-and-set-up-development-environment) to checkout the code and set up a development environment for using and developing with BigSemantics. The guide also explains how you can share your work on wrappers or other parts of BigSemantics to the community through pull requests.
+All BigSemantics projects are hosted inside an umbrella project [BigSemantics](/ecologylab/BigSemantics), in the form of git submodules. You should follow [this step-by-step guide](https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment) to checkout the code and set up a development environment for using and developing with BigSemantics. The guide also explains how you can share your work on wrappers or other parts of BigSemantics to the community through pull requests.
 
 
 ### Using BigSemantics in Web Applications
