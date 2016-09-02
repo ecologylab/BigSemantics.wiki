@@ -14,9 +14,9 @@ The [Getting Started section](#using-bigsemantics-in-web-applications) explains 
 
 The real power of BigSemantics is that it provides an easy-to-learn, declarative language called **meta-metadata** for developers to specify what semantic information they need and how it should be presented for any web sites that are useful to their application. No special HTML tags are needed from the source web site.
 
-These specifications are written in code blocks called **wrappers**, each corresponding to a type of entities (such as <code>product</code>) and a source of information (such as Amazon). Common semantic types can be conveniently reused through inheritance, reducing the effort needed to develop new wrappers. BigSemantics comes with a repository of wrappers, [organized in a hierarchy](http://api.ecologylab.net/static/bsjs/mmdOntoVis/metametadata_ontology.html). Learn more about the meta-metadata language [in the Getting Started section](#meta-metadata-language-for-authoring-wrappers).
+These specifications are written in code blocks called **wrappers**, each corresponding to a type of entities (such as <code>product</code>) and a source of information (such as Amazon). Common semantic types can be conveniently reused through inheritance, reducing the effort needed to develop new wrappers. BigSemantics comes with a repository of wrappers, [organized in a hierarchy](http://ecologylab.net/research/bigsemantics/MICE/metametadata_ontology.html). Learn more about the meta-metadata language [in the Getting Started section](#meta-metadata-language-for-authoring-wrappers).
 
-[<img src="http://ecologylab.net/research/bigsemantics/images/types.svg" width="800"/>](http://api.ecologylab.net/static/bsjs/mmdOntoVis/metametadata_ontology.html)
+[<img src="http://ecologylab.net/research/bigsemantics/images/types.svg" width="800"/>](http://ecologylab.net/research/bigsemantics/MICE/metametadata_ontology.html)
 
 
 ### Supported Platforms
